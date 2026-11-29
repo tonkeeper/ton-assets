@@ -28,7 +28,8 @@ jobs:
     permissions:
       contents: write
     env:
-      TON_ASSETS_OFFLINE: ''   # اضبطه '1' إذا أردت بناءً بلا شبكة
+      # Pull-request checks are deterministic; branch pushes may refresh upstream APIs.
+      TON_ASSETS_OFFLINE: ${{ github.event_name == 'pull_request' && '1' || '' }}
     steps:
       - name: Check out repository code
         uses: actions/checkout@v7

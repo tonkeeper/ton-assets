@@ -5,6 +5,8 @@ import json, re, sys, glob, os
 from collections import Counter
 import yaml
 
+from utlis import normalize_address
+
 HEX = re.compile(r"^-?\d+:[0-9a-f]{64}$")
 ALLOWED_KEYS = {"symbol","name","address","description","image","social",
                 "websites","decimals","coinmarketcap","coingecko"}
@@ -15,15 +17,11 @@ BLACKLIST_B64 = {
 errs, warns = [], []
 
 def norm(a):
-    import base64
-    a = str(a).strip()
-    if ":" in a:
-        return a.lower()
-    if len(a) == 48:
-        raw = base64.urlsafe_b64decode(a)
-        wc = raw[1] - 256 if raw[1] == 255 else raw[1]
-        return "%d:%s" % (wc, raw[2:34].hex())
-    return None
+    """Return a validated canonical raw address, or None for malformed input."""
+    try:
+        return normalize_address(a, to_raw=True).lower()
+    except (TypeError, ValueError):
+        return None
 
 BL = {norm(x) for x in BLACKLIST_B64}
 
@@ -41,9 +39,9 @@ for f in ["accounts.json", "jettons.json", "collections.json"]:
             errs.append(f"{f}[{i}]: ليس كائناً")
             continue
         a = str(x.get("address", "")).strip()
-        if not HEX.match(a):
-            errs.append(f"{f}[{i}]: عنوان غير صالح '{a}'")
         n = norm(a)
+        if not HEX.fullmatch(a) or n is None:
+            errs.append(f"{f}[{i}]: عنوان غير صالح '{a}'")
         if n in BL:
             errs.append(f"{f}[{i}]: عنوان محظور (قائمة سوداء): {a}")
         if f == "jettons.json":
@@ -72,16 +70,24 @@ def yaml_addrs(pattern, label):
     out = set()
     for p in sorted(glob.glob(pattern)):
         try:
-            d = yaml.safe_load(open(p, encoding="utf-8"))
+            with open(p, encoding="utf-8") as source:
+                d = yaml.safe_load(source)
         except Exception as e:
             errs.append(f"{label}/{os.path.basename(p)}: yaml تالف — {e}")
             continue
         items = d if isinstance(d, list) else ([d] if d else [])
-        for x in items:
-            if isinstance(x, dict) and x.get("address"):
-                n = norm(x["address"])
-                if n:
-                    out.add(n)
+        for index, x in enumerate(items):
+            if not isinstance(x, dict):
+                errs.append(f"{label}/{os.path.basename(p)}[{index}]: يجب أن يكون العنصر كائناً")
+                continue
+            if not x.get("address"):
+                errs.append(f"{label}/{os.path.basename(p)}[{index}]: العنوان مفقود")
+                continue
+            n = norm(x["address"])
+            if n is None:
+                errs.append(f"{label}/{os.path.basename(p)}[{index}]: عنوان غير صالح '{x['address']}'")
+            else:
+                out.add(n)
     return out
 
 for pattern, jsonfile in [("jettons/*.yaml", "jettons.json"),
