@@ -1,6 +1,14 @@
+"""Render the interactive TonAPI review page and update its blacklist CSV."""
+
 import csv
+import html
+import re
+from pathlib import Path
+from urllib.parse import urlsplit
 
 from to_review.models import AssetData
+
+TO_REVIEW_DIR = Path(__file__).resolve().parent
 
 ROW_TEMPLATE = """
       <tr class="row{i}">
@@ -8,16 +16,18 @@ ROW_TEMPLATE = """
         <td class="address"><a href="{link}" class="address{i}">{address}</a></td>
         <td class="category"><input type="text" class="category{i}" name="category{i}" placeholder="Enter category" value="{category}"></td>
         <td class="name"><input type="text" class="name{i}" name="name{i}" placeholder="Enter name" value="{name}"></td>
-        <td class="website"><a href="website" class="website{i}">{website}</a></td>
+        <td class="website website{i}">{website}</td>
         <td class="description"><input type="text" class="description{i}" name="description{i}" placeholder="Enter description" value="{description}"></td>
         <td class="accept"><input type="checkbox" class="accept{i}" name="{i}"></td>
       </tr>
 """
+
 PAGE_TEMPLATE = """
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>To review</title>
   <style>
     body {{
@@ -84,7 +94,7 @@ PAGE_TEMPLATE = """
         text-align: center;
     }}
     #floating-button {{
-      max-width: 120px;
+      max-width: 160px;
       position: fixed;
       top: 3px;
       right: 10px;
@@ -97,7 +107,6 @@ PAGE_TEMPLATE = """
       cursor: pointer;
       z-index: 1000;
     }}
-    
     #floating-button:hover {{
       background-color: #0056b3;
     }}
@@ -124,58 +133,61 @@ PAGE_TEMPLATE = """
   <button id="floating-button" onclick="handleGenerateButtonClick()">Generate YAMLs</button>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
   <script>
+      const yamlQuote = (value) => JSON.stringify(String(value == null ? "" : value));
+
       function handleGenerateButtonClick() {{
           const checkboxes = document.querySelectorAll('input[type="checkbox"]');
-          const groupedData = {{}};
-          groupedData["skiplist"] = [];
+          if (checkboxes.length === 0) {{
+              alert("No rows to export.");
+              return;
+          }}
+
+          const acceptedGroups = new Map();
+          const skippedAddresses = [];
           checkboxes.forEach((checkbox) => {{
               const idx = checkbox.name;
               const address = document.querySelector(`.address${{idx}}`).textContent.trim();
               if (checkbox.checked) {{
-                  const name = document.querySelector(`.name${{idx}}`).value.trim();
-                  const website = document.querySelector(`.website${{idx}}`).textContent.trim()
-                  const description = document.querySelector(`.description${{idx}}`).value.trim()
-                  if (!groupedData[name]) {{
-                      groupedData[name] = [];
+                  const name = document.querySelector(`.name${{idx}}`).value.trim() || "unnamed";
+                  const website = document.querySelector(`.website${{idx}}`).textContent.trim();
+                  const description = document.querySelector(`.description${{idx}}`).value.trim();
+                  if (!acceptedGroups.has(name)) {{
+                      acceptedGroups.set(name, []);
                   }}
-
-                  groupedData[name].push({{ address, name, website, description }});
+                  acceptedGroups.get(name).push({{ address, name, website, description }});
                   document.querySelector(`.row${{idx}}`).style.backgroundColor = "lightgrey";
               }} else {{
-                  groupedData["skiplist"].push(address);
+                  skippedAddresses.push(address);
                   document.querySelector(`.row${{idx}}`).style.backgroundColor = "white";
               }}
           }});
 
-          if (Object.keys(groupedData).length === 0) {{
-              alert("No rows selected.");
-              return;
-          }}
-
           const zip = new JSZip();
-          for (const [name, entries] of Object.entries(groupedData)) {{
-              let content = "";
-              let filename = "";
-              if (name === "skiplist") {{
-                content = entries.join("\\n")
-                filename = "skip_list.csv";
-              }} else {{
-                content = entries.map(item => {{
+          zip.file("skip_list.csv", skippedAddresses.join("\\n"));
+          const usedFilenames = new Set(["skip_list.csv"]);
+          for (const [name, entries] of acceptedGroups.entries()) {{
+              const content = entries.map((item) => {{
                   const lines = [];
-                  lines.push(`- address: "${{item.address}}"\\n`);
-                  lines.push(`  name: "${{item.name}}"\\n`);
+                  lines.push("- address: " + yamlQuote(item.address) + "\\n");
+                  lines.push("  name: " + yamlQuote(item.name) + "\\n");
                   if (item.description !== "") {{
-                    lines.push(`  description: "${{item.description}}"\\n`);
+                    lines.push("  description: " + yamlQuote(item.description) + "\\n");
                   }}
                   if (item.website !== "") {{
-                    lines.push(`  websites:\\n    - "${{item.website}}"\\n`);
+                    lines.push("  websites:\\n    - " + yamlQuote(item.website) + "\\n");
                   }}
-                  return lines.join("")
-                }}).join("");
+                  return lines.join("");
+              }}).join("");
 
-                filename = `${{name.replace(/\\s+/g, '_').toLowerCase()}}.yaml`;
+              const slug = name.toLowerCase()
+                  .replace(/[^a-z0-9_-]+/g, "_")
+                  .replace(/^_+|_+$/g, "") || "assets";
+              let filename = `${{slug}}.yaml`;
+              let suffix = 2;
+              while (usedFilenames.has(filename)) {{
+                  filename = `${{slug}}-${{suffix++}}.yaml`;
               }}
-
+              usedFilenames.add(filename);
               zip.file(filename, content);
           }}
 
@@ -187,6 +199,7 @@ PAGE_TEMPLATE = """
               document.body.appendChild(a);
               a.click();
               document.body.removeChild(a);
+              window.setTimeout(() => URL.revokeObjectURL(url), 1000);
           }});
       }}
   </script>
@@ -194,27 +207,75 @@ PAGE_TEMPLATE = """
 </html>
 """
 
-def generate_to_review_html(assets: list[AssetData]):
-    with open("to_review.html", "w") as html:
-        rows = ""
-        for i in range(len(assets)):
-            asset = assets[i]
-            rows += ROW_TEMPLATE.format(
+
+def _website_markup(value: str) -> str:
+    """Escape website metadata and link only to explicit HTTP(S) URLs."""
+    website = str(value or "").strip()
+    escaped_text = html.escape(website, quote=True)
+    if not website:
+        return ""
+
+    candidate = website
+    if candidate.startswith("//"):
+        candidate = "https:" + candidate
+    elif not re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:", candidate):
+        candidate = "https://" + candidate
+
+    try:
+        parsed = urlsplit(candidate)
+        if parsed.scheme.lower() not in {"http", "https"} or not parsed.hostname:
+            return escaped_text
+    except ValueError:
+        return escaped_text
+
+    href = html.escape(candidate, quote=True)
+    return (
+        f'<a href="{href}" target="_blank" rel="noopener noreferrer">'
+        f"{escaped_text}</a>"
+    )
+
+
+def generate_to_review_html(assets: list[AssetData], output_path=TO_REVIEW_DIR / "to_review.html"):
+    """Write a review page with HTML-escaped fields and safe website links."""
+    output_path = Path(output_path)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    rows = []
+    for i, asset in enumerate(assets):
+        rows.append(
+            ROW_TEMPLATE.format(
                 i=i,
-                link=asset.link,
-                address=asset.address,
-                category=asset.category,
-                name=asset.name,
-                website=asset.website,
-                description=asset.description,
+                link=html.escape(str(asset.link), quote=True),
+                address=html.escape(str(asset.address), quote=True),
+                category=html.escape(str(asset.category), quote=True),
+                name=html.escape(str(asset.name), quote=True),
+                website=_website_markup(asset.website),
+                description=html.escape(str(asset.description), quote=True),
             )
+        )
 
-        page = PAGE_TEMPLATE.format(rows=rows)
+    output_path.write_text(PAGE_TEMPLATE.format(rows="".join(rows)), encoding="utf-8")
 
-        html.write(page)
 
-def add_blacklist(assets: list[AssetData]):
-    with open("blacklist.csv", "a") as csvfile:
-        writer = csv.writer(csvfile)
-        for asset in assets:
-            writer.writerow([asset.address])
+def add_blacklist(assets: list[AssetData], blacklist_path=TO_REVIEW_DIR / "blacklist.csv"):
+    """Persist a clean, ordered list of unique blacklist addresses."""
+    blacklist_path = Path(blacklist_path)
+    blacklist_path.parent.mkdir(parents=True, exist_ok=True)
+    addresses = []
+    existing = set()
+    if blacklist_path.exists():
+        with blacklist_path.open("r", encoding="utf-8", newline="") as source:
+            for row in csv.reader(source):
+                address = row[0].strip() if row else ""
+                if address and address not in existing:
+                    existing.add(address)
+                    addresses.append(address)
+
+    for asset in assets:
+        address = str(asset.address).strip()
+        if address and address not in existing:
+            existing.add(address)
+            addresses.append(address)
+
+    with blacklist_path.open("w", encoding="utf-8", newline="") as output:
+        writer = csv.writer(output, lineterminator="\n")
+        writer.writerows([[address] for address in addresses])

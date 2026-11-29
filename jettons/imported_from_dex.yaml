@@ -263,7 +263,7 @@
   name: Chillcoin
   symbol: CHILL
 - address: 0:a7d4bdc316ce7b4708100d5f6ac9a34f25e45c9214a7f0ff739ec724e9e3dd3a
-  name: "\u0427\u041C\u041E\u041D\u042F"
+  name: ЧМОНЯ
   symbol: CHMONYA
 - address: 0:3a258cf71ae11d301c2b46f617eb516e1a76b8e605320c1c6ab1e2e6ba6ca098
   name: Chonketha
@@ -512,7 +512,7 @@
   name: GEMSTON
   symbol: GEMSTON
 - address: 0:2dc88b8efb6c746e9fe2990872387553e7e5f1f0af2d76ab069040fe04c13dba
-  name: "\u26FD\uFE0FGasGod"
+  name: ⛽️GasGod
   symbol: GG
 - address: 0:f49edd96d58c0915d310f86231e2382e35bbdb8d2f9a337da3396ee14d0b39f2
   name: Grabscape governance token
@@ -578,7 +578,7 @@
   name: GroypUtya
   symbol: GUTYA
 - address: 0:7c1502a42e054432a7ed50103b9b53926acdfcf81f046bf716aefb04a4c33ee1
-  name: "\u041A\u0440\u043E\u043A\u043E\u0434\u0438\u043B \u0413\u0435\u043D\u0430"
+  name: Крокодил Гена
   symbol: Gena
 - address: 0:9ed70fe73b45bf01bb18369db2888578b2b2c663eff06ebf45573c1b2d2964c2
   name: Hao Pup
@@ -692,8 +692,8 @@
   name: Nikolai Durov
   symbol: KOT
 - address: 0:26be9d55aebd33636fbe493747fb45ff98fe62083eb5a76bcd5496301e58019e
-  name: "kot\xE9 "
-  symbol: "KOT\xC9"
+  name: 'koté '
+  symbol: KOTÉ
 - address: 0:1a57b43d334beb3b91df2ab3cd9d09de5c1f92f51c819de30d797e0acc408862
   name: MrKrabs
   symbol: KRABS
@@ -722,7 +722,7 @@
   name: LIAR
   symbol: LIAR
 - address: 0:ff2a93b6fa215e1cf4f8745d2eafd13488016db367f08694762a3c009982a971
-  name: "\u0416\u042E"
+  name: ЖЮ
   symbol: LIFEYT
 - address: 0:b20e17004b0226f3e795553ccc10449801e43b7adb5ab1fb865d41b5b640f054
   name: Lucky TON
@@ -1214,7 +1214,7 @@
   name: Slowpoke
   symbol: SLOW
 - address: 0:5254ac3714ada8fda149c8c6dd75d4c340a2e0be86d52332f0c7ca3d4f0a24b2
-  name: "Sushi\u2019n\u2019Girls"
+  name: Sushi’n’Girls
   symbol: SNG
 - address: 0:87ae1701195565adef278019712ed7ed7b7ece1ac5de2529854a60012fcc78e1
   name: The Open SOFT
@@ -1343,8 +1343,7 @@
   name: TON HAMSTER
   symbol: THAMSTER
 - address: 0:c0186c5ecfdb534ff2a0e7f0fd72ac58be634f1863f6c6c1f9b9b8de91eb3137
-  name: "THANK YOU! \u0421\u041F\u0410\u0421\u0418\u0411\u041E! \u8C22\u8C22 \u0634\
-    \u0643\u0631\u0627 \xA1GRACIAS! MERCI!"
+  name: THANK YOU! СПАСИБО! 谢谢 شكرا ¡GRACIAS! MERCI!
   symbol: THANKS
 - address: 0:9a5c0db77ba21156ceb22aa8ca4a5fc5197ab56e722de37505b5214e18fe1653
   name: Things Regular Token
@@ -1542,7 +1541,7 @@
   name: Vincere
   symbol: VC
 - address: 0:1398564a476ffb0b1e1962cfe6463d8405ddfb909358bfcbb73e954f645be16e
-  name: "VEREM - Verified Emeralds \u2122"
+  name: VEREM - Verified Emeralds ™
   symbol: VEREM
 - address: 0:f49a2c6d7edc3be8551c574365d2842608f6c9f3a0d42c635be360353cec590a
   name: VIP Coin
@@ -1560,7 +1559,7 @@
   name: Virtuals Worlds
   symbol: VWS
 - address: 0:dd0a16bf2be67dee52a5e7df4ed060c0b74a72d9952ea27b385ae7fce6daba35
-  name: "Du Rove\u2019s Wall"
+  name: Du Rove’s Wall
   symbol: WALL
 - address: 0:8303360ca7c202b97389c200022e1c0a47dab33e1ad8bd5b3c9af301f762860c
   name: VTONTAKTE
@@ -1695,50 +1694,50 @@
   name: Ton Whales liquid staking token
   symbol: wsTON
 - address: 0:e9b73b1efbe02d9f8843b767469774f100dd0093ab5a61712234a3a0ec40226c
-  name: "\xC6rly\U0001F54A\uFE0FBirds"
-  symbol: "\xC6"
+  name: Ærly🕊️Birds
+  symbol: Æ
 - address: 0:1af36ac901d023a51e4dec4ba7aa9292cdd0e470250245b037ed7424bc4abf7a
-  name: "\u0411\u043E\u0431\u043E \u043C\u0435\u0434\u0432\u0435\u0434\u044C"
-  symbol: "\u0411\u041E\u0411\u041E"
+  name: Бобо медведь
+  symbol: БОБО
 - address: 0:2d08cce9caa9925630a1dba09f76a2a3dca8af1cd7d7a2fe7245803875d6e3e4
-  name: "\u0411\u0430\u0444\u0444\u0438"
-  symbol: "\u0411\u0430\u0444\u0444\u0438"
+  name: Баффи
+  symbol: Баффи
 - address: 0:23a038e03c2de782980cb47052f1ad6d50a73850b649e7256886763be7393e09
-  name: "\u0412\u041E\u041B\u041A"
-  symbol: "\u0412\u041E\u041B\u041A"
+  name: ВОЛК
+  symbol: ВОЛК
 - address: 0:f66f9932ff01df9d825e6f01381bba0759aa28b2bf2a383eb3219d02a70086d3
-  name: "\u0412\u041E\u041B\u041A"
-  symbol: "\u0412\u041E\u041B\u041A"
+  name: ВОЛК
+  symbol: ВОЛК
 - address: 0:a908838ce793a7d61b7fb8acd70d738dc558c10f562a30e2211eae9e87ea0237
-  name: "\u0417\u0430\u0439\u0447\u0438\u043A"
-  symbol: "\u0417\u0430\u0439\u0447\u0438\u043A"
+  name: Зайчик
+  symbol: Зайчик
 - address: 0:0e278ca7b05da8bfb0bde28823319a6ebe73b1d0e677861b8af67047cf73c61f
-  name: "\u041C\u041B\u0410\u041B\u041B\u0410\u0410"
-  symbol: "\u041C\u041B\u0410\u041B\u041B\u0410\u0410"
+  name: МЛАЛЛАА
+  symbol: МЛАЛЛАА
 - address: 0:0e193322e584958ba6b3433aab39cdf5f39ae950600aa24cf418ebdbaa3f1ebe
-  name: "\u0423\u043C\u043A\u0430 (UMKA)"
-  symbol: "\u0423\u041C\u041A\u0410"
+  name: Умка (UMKA)
+  symbol: УМКА
 - address: 0:957c2a220f5221b1029a570a7bc68007006c38684029edd1385630ec095ffc86
-  name: "\u0428\u0430\u0439\u043B\u0443\u0448\u0430\u0439"
-  symbol: "\u0428\u0430\u0439\u043B\u0443\u0448\u0430\u0439"
+  name: Шайлушай
+  symbol: Шайлушай
 - address: 0:dae7ec8ede6d0fa22b80683b51b8d9bf33f9d43240355f7a7d7302978e4dbae8
-  name: "\u0428\u0430\u043F\u043E\u043A\u043B\u044F\u043A"
-  symbol: "\u0428\u0430\u043F\u043E\u043A\u043B\u044F\u043A"
+  name: Шапокляк
+  symbol: Шапокляк
 - address: 0:8723c7ea218f6330882e41324f8e6f3f1ff641219d9c9d5f31e258067397b898
-  name: "\u041A\u043E\u0442 \u041C\u0430\u0442\u0440\u043E\u0441\u043A\u0438\u043D"
-  symbol: "\u043C\u0430\u0442\u0440\u043E\u0441\u043A\u0438\u043D"
+  name: Кот Матроскин
+  symbol: матроскин
 - address: 0:905737d037268c177108eaed19b7b51672deaee90545de7fa73d406ed07aa979
-  name: "\u043C\u0430\u0442\u0440\u0451\u0448\u043A\u0430"
-  symbol: "\u043C\u0430\u0442\u0440\u0451\u0448\u043A\u0430"
+  name: матрёшка
+  symbol: матрёшка
 - address: 0:01c45623198e2ab98476c124a5b6263b99ff4b00d222aed93fbbff88f5e88246
-  name: "\u0447\u0435\u0431\u0443\u0440\u0430\u0448\u043A\u0430"
-  symbol: "\u0447\u0435\u0431\u0443\u0440\u0430\u0448\u043A\u0430"
+  name: чебурашка
+  symbol: чебурашка
 - address: 0:2652d2278ec66d9c946988e3b21e89898879add8b4daaedd358a0324d148e395
-  name: "\u0628\u0627\u0641\u0644 \u062F\u0648\u0631\u0648\u0641"
-  symbol: "\u0628\u0627\u0641\u0644 \u062F\u0648\u0631\u0648\u0641"
+  name: بافل دوروف
+  symbol: بافل دوروف
 - address: 0:e597ba8665e0ed04daec57d275107361b4b60e397f53bb2dfc6c2ada3cbda120
-  name: "\u8001\u5B50"
-  symbol: "\u8001\u5B50"
+  name: 老子
+  symbol: 老子
 - address: 0:c10d5cd47e6b52d4c46548f4870c64e5c14a12b93418054ece7fee26315e3707
-  name: "\u9E2D\u9E2D Token"
-  symbol: "\u9E2D\u9E2D"
+  name: 鸭鸭 Token
+  symbol: 鸭鸭

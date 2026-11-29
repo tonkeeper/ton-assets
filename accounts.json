@@ -216,6 +216,14 @@
   "name": "pKTON"
  },
  {
+  "address": "0:dfbd5be8497fdc0c9fcbdfc676864840ddf8ad6423d6d5657d9b0e8270d6c8ac",
+  "name": "Tonkeeper battery"
+ },
+ {
+  "address": "0:8f2d840ec05d118f98459a057b1fcab535c57b9371222be15667fee932ceaf53",
+  "name": "battery.ton"
+ },
+ {
   "address": "0:a3935861f79daf59a13d6d182e1640210c02f98e3df18fda74b8f5ab141abf18",
   "name": "Getgems Marketplace"
  },
@@ -385,15 +393,15 @@
  },
  {
   "address": "0:f2b307d584694eb9ee3f6bd70056e0d23f495d58fe778cada32fda977cf58685",
-  "name": "USD\u20ae - pTON Farm NFT collection"
+  "name": "USD₮ - pTON Farm NFT collection"
  },
  {
   "address": "0:f1c60dfec9bb6c5be028e306747b5e21f031c9340d54697d944f5b26a22086b5",
-  "name": "EVAA - USD\u20ae Farm NFT collection"
+  "name": "EVAA - USD₮ Farm NFT collection"
  },
  {
   "address": "0:b6938cd48e97ada4aeec9703180713f8486a9b5bc4bd9be841fd9c1cc48aef2d",
-  "name": "STON - USD\u20ae Farm NFT collection"
+  "name": "STON - USD₮ Farm NFT collection"
  },
  {
   "address": "0:cc040478fb333180d8a15b7d7ebf744e5ee9889a3128a8e3224b0911763cc861",
@@ -470,6 +478,10 @@
  {
   "address": "0:a5b03f281aefe1eea0943b3b2fccf4956aff5f9a56d2db1e681a787068f508a0",
   "name": "Split Proxy"
+ },
+ {
+  "address": "0:310569f85cd583d93c98c59de87d28c6965f5412eb43a4d4e80313226f8bd4c7",
+  "name": "Thermos"
  },
  {
   "address": "0:b113a994b5024a16719f69139328eb759596c38a25f59028b146fecdc3621dfe",
@@ -815,7 +827,7 @@
  },
  {
   "address": "0:ec899ba58909ff15351ec8255a561a2396363b2e68a6754b492b54a7b464f37d",
-  "name": "Khabib\u2019s Papakhas"
+  "name": "Khabib’s Papakhas"
  },
  {
   "address": "0:8db26a47a91498fc3c67ca1e8fd0c30eef370005ff2c56f1b4c2bdb8e690733b",
@@ -935,7 +947,7 @@
  },
  {
   "address": "0:fd8a466aeb13e02a3ce67411b41b44bcd11bd42636f0807acf6570ca73fc2c13",
-  "name": "Durov\u2019s Caps"
+  "name": "Durov’s Caps"
  },
  {
   "address": "0:198ee50999b3fe578472a308dec61edb21c74daeba23af458a4a9760801d336e",
@@ -984,6 +996,11 @@
  {
   "address": "0:cb75aef5e46a1c3f5b180e409e70f84eede14db0dbc0443e29ba66c649a9fdeb",
   "name": "Surge Boards"
+ },
+ {
+  "address": "0:ed53bc999e5a4af69a3f9c3de5376f7d90c487e1528f331e716dbe85903d5112",
+  "image": "https://cdn.joincommunity.xyz/clicker/moneta.png",
+  "name": "Notcoin"
  },
  {
   "address": "-1:a491d63f07ba7eefb4cb9f685484ce9089d5abaec97c15858222f04ca592a9ac",
@@ -1990,10 +2007,6 @@
   "name": "TON Coin Pool Rewards"
  },
  {
-  "address": "0:94a7cf34ef6a4b5063500975d70c524cdc2e6ff465d38d5ee8bb7dcc8f7af45e",
-  "name": "TON Coin Pool Withdraw 1"
- },
- {
   "address": "0:16ea0cec59cfb3a98ed9f6baaec7178e03863a40c074f6c91c0570e79ee2f710",
   "name": "TON Coin Pool Withdraw 2"
  },
@@ -2064,11 +2077,6 @@
  {
   "address": "0:2363d23750a06ac544ccd6c0786122a9a88d2445a80d28e04230525f905c3280",
   "name": "Scammer"
- },
- {
-  "address": "0:ed53bc999e5a4af69a3f9c3de5376f7d90c487e1528f331e716dbe85903d5112",
-  "image": "https://cdn.joincommunity.xyz/clicker/moneta.png",
-  "name": "Notcoin Royalty"
  },
  {
   "address": "0:10413c964272d399ead2d0659062b158b4ba201ae5c05bf906e60c3ee74455a4",
