@@ -103,6 +103,9 @@
 - address: 0:0e1c17318fabf8e38fbd3907e00f46e5811489777629160acacccee8deb80a41
   name: BABEL of the INTERNET
   symbol: BABEL
+- address: 0:a09e9330b7c314b9d1b280fb273689ebc13f77f128b1d9f6eea8300a715e427f
+  name: Baby Terminator
+  symbol: BABYTERMI
 - address: 0:b15dc2ee0e8ece2f292cfa218e0c60a93d38b91bd621ab70d5c298d3579df17e
   name: BIG BALLS BIRDS
   symbol: BALLS
@@ -403,6 +406,9 @@
 - address: 0:9215fed57111de6c7b9b14ec8ef60b96a27515641bd134799d4ebda1ee3e1cd0
   name: DRAGONZ LAND
   symbol: DRAGONZ
+- address: 0:2658456be820ea946999e854da53ec67f2eaf1913c2b28072fc54b7e19baf9c8
+  name: DRAM
+  symbol: DRAM
 - address: 0:65e65b1043d6295705284e571d7ac5408e2a9af968a6896dbd1700c7720024c6
   name: DRFT Coin
   symbol: DRFT
@@ -421,6 +427,9 @@
 - address: 0:0e931d4c7648833210c6c33f1366e304df084642ab15a5946b4d216aa48c051c
   name: 'Paul Duroff '
   symbol: DUROFF
+- address: 0:8160bf5935799507a2732e9c23ec7f82c3eb3a1d1524aa8c641d72ff9288f221
+  name: Dictator
+  symbol: Dictator
 - address: 0:4eebb6c10088255bf699af2269c03648ed947f27f6bb2ee85eb64d2b23ffc401
   name: Earnigram
   symbol: EARNI
@@ -520,6 +529,9 @@
 - address: 0:2dc88b8efb6c746e9fe2990872387553e7e5f1f0af2d76ab069040fe04c13dba
   name: ⛽️GasGod
   symbol: GG
+- address: 0:26b466210c941aab4dafa0a150f6c0b718f72e5ea2b5a2204d00a5b2ef6c4101
+  name: Gift Gram
+  symbol: GGRAM
 - address: 0:f49edd96d58c0915d310f86231e2382e35bbdb8d2f9a337da3396ee14d0b39f2
   name: Grabscape governance token
   symbol: GGT
@@ -667,6 +679,9 @@
 - address: 0:264f6d90d9a3f22de4cf9a4cdb082d280e83ac2f14e349b4765ef5a5b5be3d16
   name: Steamy Julia
   symbol: JULIA
+- address: -1:bf7e01ea11ccc2b302e99c112822f832aee254be7fd00ede5046379c63cc3796
+  name: Jury Token
+  symbol: JURY
 - address: 0:bc16864c941719859e8fafdb071b21f3905bfdcb60795fdb4deb546fb9c2d1cc
   name: JVault Token
   symbol: JVT
@@ -721,6 +736,9 @@
 - address: 0:8f8eefbd24dd1f2b8053a0ebc0e9a3dd0724790a6cab346a9e321b91cf7e5913
   name: Lets Fuckin Go
   symbol: LFGO
+- address: 0:03fdc24e01d66c6236de4958151218f90cff56cb0d5f3023e19d52d88ad867d3
+  name: LIAR
+  symbol: LIAR
 - address: 0:ff2a93b6fa215e1cf4f8745d2eafd13488016db367f08694762a3c009982a971
   name: ЖЮ
   symbol: LIFEYT
@@ -1303,6 +1321,9 @@
 - address: 0:715de91762ac613a8864307e6aaa9626777f4ed98604925be097618826c1badb
   name: TeleBTC
   symbol: TELEBTC
+- address: 0:2654edbe01d5e180fdcb2bdc04a6a4f3fdff83e383521aca37a8a536ac1681bc
+  name: Telecat
+  symbol: TELECAT
 - address: 0:26f87ef64ba34c68edca10fee31573e7ba9b203b4b3e9a080e296f3d974f7c94
   name: telegram.dog
   symbol: TELEDOG
@@ -1528,6 +1549,9 @@
 - address: 0:5a0a05303a873a80708d967fe82736f4995b3bf581bbc18a1abe1fa8d48b5a9d
   name: Utya
   symbol: UTYA
+- address: 0:1c8124ed5789551d371861969f872ba50f981bea1873491c1c0d12aa094198c2
+  name: UTYAN
+  symbol: UTYAN
 - address: 0:61f570024f407ad14f10e3c5678f2a82c73c69338a00d1cf2ba8ab7887bd3293
   name: UXLINK Token
   symbol: UXLINK
