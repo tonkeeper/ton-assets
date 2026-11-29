@@ -18,30 +18,6 @@ Name           | Address
 [.ton DNS](https://tonviewer.com/0:b774d95eb20543f186c06b371ab88ad704f7e256130caf96189368a7d0cb6ccf) | EQC3dNlesgVD8YbAazcauIrXBPfiVhMMr5YYk2in0Mtsz0Bz
 [TON Believers Fund](https://tonviewer.com/0:ed1691307050047117b998b561d8de82d31fbf84910ced6eb5fc92e7485ef8a7) | EQDtFpEwcFAEcRe5mLVh2N6C0x-_hJEM7W61_JLnSF74p4q2
 [Tonstakers](https://tonviewer.com/0:a45b17f28409229b78360e3290420f13e4fe20f90d7e2bf8c4ac6703259e22fa) | EQCkWxfyhAkim3g2DjKQQg8T5P4g-Q1-K_jErGcDJZ4i-vqR
-[Tonkeeper battery](https://tonviewer.com/0:dfbd5be8497fdc0c9fcbdfc676864840ddf8ad6423d6d5657d9b0e8270d6c8ac) | EQDfvVvoSX_cDJ_L38Z2hkhA3fitZCPW1WV9mw6CcNbIrH-Q
-[TONAPI gas proxy](https://tonviewer.com/0:9b8ab637507230b99de26a55ea6d9cd4fef0cffcaafe2d1f15e835d5f5d38a43) | EQCbirY3UHIwuZ3ialXqbZzU_vDP_Kr-LR8V6DXV9dOKQ8FP
-[TONAPI gas proxy](https://tonviewer.com/0:1c06b78eb4c0c014b51308221f6263643746fe7be60b4831a8409051cba0306f) | EQAcBreOtMDAFLUTCCIfYmNkN0b-e-YLSDGoQJBRy6Awb5-J
-[TONAPI gas proxy](https://tonviewer.com/0:0bc884e676ba3dcaabe75cea71c38d6691ed0d6a89cfd95d2772c32f7be01262) | EQALyITmdro9yqvnXOpxw41mke0NaonP2V0ncsMve-ASYkcP
-[TONAPI gas proxy](https://tonviewer.com/0:f33f5a1e309236c21fd412b9d522e24a6a6ef3745c01f7ec7d731bc0f844c334) | EQDzP1oeMJI2wh_UErnVIuJKam7zdFwB9-x9cxvA-ETDNHCs
-[TONAPI gas proxy](https://tonviewer.com/0:e3b375a5f71ea17bec125d3a88f6483575ee909b16010eefed9b64fe9b0d64e5) | EQDjs3Wl9x6he-wSXTqI9kg1de6QmxYBDu_tm2T-mw1k5Vq3
-[TONAPI gas proxy](https://tonviewer.com/0:73727a419e7d7f1ae1c455e58ee432f26e3a75b31078f99cedcac403f47619be) | EQBzcnpBnn1_GuHEVeWO5DLybjp1sxB4-ZztysQD9HYZvqIA
-[TONAPI gas proxy](https://tonviewer.com/0:d5a60826d1d4f157085d2bc751d037c61f1fe2d55322cd5bc0297456c513dd69) | EQDVpggm0dTxVwhdK8dR0DfGHx_i1VMizVvAKXRWxRPdaXzW
-[TONAPI gas proxy](https://tonviewer.com/0:a1809e9a6f64adde7f0f485742968433a621a4f3b5e1c5920a7077d7b63c3411) | EQChgJ6ab2St3n8PSFdCloQzpiGk87XhxZIKcHfXtjw0ESn_
-[TONAPI gas proxy](https://tonviewer.com/0:c6f5916443f6f707139b108edce317ea52a8c4c5e5afaf9a3c6e93d64685d95d) | EQDG9ZFkQ_b3BxObEI7c4xfqUqjExeWvr5o8bpPWRoXZXRbw
-[TONAPI gas proxy](https://tonviewer.com/0:695a70302a23c2b4a1b987a85efa97ecbb9d1595e6f3fe95259290e04b54cf1f) | EQBpWnAwKiPCtKG5h6he-pfsu50Vlebz_pUlkpDgS1TPHy97
-[TONAPI gas proxy](https://tonviewer.com/0:3bd3aad670168c4b1c6ec9bd29fdd65b139670b71d39c653fb5882430e1db58e) | EQA706rWcBaMSxxuyb0p_dZbE5Zwtx05xlP7WIJDDh21jvlD
-[TONAPI gas proxy](https://tonviewer.com/0:2fa8b698bd32c65e8c936341804a7acdea1f92e3d366be4b0e243debc3dc1260) | EQAvqLaYvTLGXoyTY0GASnrN6h-S49NmvksOJD3rw9wSYKjz
-[TONAPI gas proxy](https://tonviewer.com/0:463b36b05b642dcd8e7892796b4bf3e5aa67f1c73eec76d4be6fc2e0bcddb391) | EQBGOzawW2QtzY54knlrS_Plqmfxxz7sdtS-b8LgvN2zkUP6
-[TONAPI gas proxy](https://tonviewer.com/0:b6eacb041642f30b424d2f6f58795e6e932acefffa779326f1c256347820b4cd) | EQC26ssEFkLzC0JNL29YeV5ukyrO__p3kybxwlY0eCC0zUsI
-[TONAPI gas proxy](https://tonviewer.com/0:87116a10bfc9cc340b837eb03b059ee162aaef9b6fa22dc9e435b3e73a173df9) | EQCHEWoQv8nMNAuDfrA7BZ7hYqrvm2-iLcnkNbPnOhc9-UQi
-[TONAPI gas proxy](https://tonviewer.com/0:51b3631fe3f915981f4114cdeb1237e850b7fae43055b13dbcdc96e50f1c16ce) | EQBRs2Mf4_kVmB9BFM3rEjfoULf65DBVsT283JblDxwWzgho
-[TON Foundation](https://tonviewer.com/0:059a3528654a8a14404660510c6effa6eb5b054ad8007d447c27a8490f0514d3) | EQAFmjUoZUqKFEBGYFEMbv-m61sFStgAfUR8J6hJDwUU09iT
-[Hipo Treasury](https://tonviewer.com/0:8bc991cfe177bc7e9721433efa3befd199485a55cffd040a06c89af026b71bcf) | EQCLyZHP4Xe8fpchQz76O-_RmUhaVc_9BAoGyJrwJrcbz2eZ
-[Telegram](https://tonviewer.com/0:8c397c43f9ff0b49659b5d0a302b1a93af7ccc63e5f5c0c4f25a9dc1f8b47ab3) | EQCMOXxD-f8LSWWbXQowKxqTr3zMY-X1wMTyWp3B-LR6s3Va
-[battery.ton](https://tonviewer.com/0:8f2d840ec05d118f98459a057b1fcab535c57b9371222be15667fee932ceaf53) | EQCPLYQOwF0Rj5hFmgV7H8q1NcV7k3EiK-FWZ_7pMs6vU2N2
-[Tonkeeper battery refunds](https://tonviewer.com/0:7251e83282040cfd2387cf677b2864f7f021720fa040cda543a9194119442cea) | EQByUegyggQM_SOHz2d7KGT38CFyD6BAzaVDqRlBGUQs6lck
-[Zero Address](https://tonviewer.com/0:0000000000000000000000000000000000000000000000000000000000000000) | EQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM9c
-[Blackhole Address](https://tonviewer.com/-1:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) | Ef___________________________________________7Sg
 [TONAPI main gas proxy](https://tonviewer.com/0:7ae5056c3fd9406f9bbbe7c7089cd4c40801d9075486cbedb7ce12df119eacf1) | EQB65QVsP9lAb5u758cInNTECAHZB1SGy-23zhLfEZ6s8aLF
 [TONAPI gas proxy](https://tonviewer.com/0:e065d735fc349ad0d8674033798b99af76f8dce671a9c49d4fe9164e644a6a52) | EQDgZdc1_DSa0NhnQDN5i5mvdvjc5nGpxJ1P6RZOZEpqUjCj
 [TONAPI gas proxy](https://tonviewer.com/0:0dc09ed193e47757057ed6eee7fb0677719f31bd8828113ed52d47abf23447da) | EQANwJ7Rk-R3VwV-1u7n-wZ3cZ8xvYgoET7VLUer8jRH2lsx
@@ -59,22 +35,59 @@ Name           | Address
 [TONAPI gas proxy](https://tonviewer.com/0:2ae6b1f8033693865134e098f0380b9580c00169b412d2c5be85abf5001753f1) | EQAq5rH4AzaThlE04JjwOAuVgMABabQS0sW-hav1ABdT8VXN
 [TONAPI gas proxy](https://tonviewer.com/0:93b37955923cf99faeb772929fa75d92bf00db01aa92fd66174d904852a1bf90) | EQCTs3lVkjz5n663cpKfp12SvwDbAaqS_WYXTZBIUqG_kDBP
 [TONAPI gas proxy](https://tonviewer.com/0:89009a16daa89aa2f9969ba0a6c98a7a692e94731d34fcb530fc25c5857a5d7b) | EQCJAJoW2qiaovmWm6CmyYp6aS6Ucx00_LUw_CXFhXpdeyyt
+[TONAPI gas proxy (old)](https://tonviewer.com/0:9b8ab637507230b99de26a55ea6d9cd4fef0cffcaafe2d1f15e835d5f5d38a43) | EQCbirY3UHIwuZ3ialXqbZzU_vDP_Kr-LR8V6DXV9dOKQ8FP
+[TONAPI gas proxy (old)](https://tonviewer.com/0:1c06b78eb4c0c014b51308221f6263643746fe7be60b4831a8409051cba0306f) | EQAcBreOtMDAFLUTCCIfYmNkN0b-e-YLSDGoQJBRy6Awb5-J
+[TONAPI gas proxy (old)](https://tonviewer.com/0:0bc884e676ba3dcaabe75cea71c38d6691ed0d6a89cfd95d2772c32f7be01262) | EQALyITmdro9yqvnXOpxw41mke0NaonP2V0ncsMve-ASYkcP
+[TONAPI gas proxy (old)](https://tonviewer.com/0:f33f5a1e309236c21fd412b9d522e24a6a6ef3745c01f7ec7d731bc0f844c334) | EQDzP1oeMJI2wh_UErnVIuJKam7zdFwB9-x9cxvA-ETDNHCs
+[TONAPI gas proxy (old)](https://tonviewer.com/0:e3b375a5f71ea17bec125d3a88f6483575ee909b16010eefed9b64fe9b0d64e5) | EQDjs3Wl9x6he-wSXTqI9kg1de6QmxYBDu_tm2T-mw1k5Vq3
+[TONAPI gas proxy (old)](https://tonviewer.com/0:73727a419e7d7f1ae1c455e58ee432f26e3a75b31078f99cedcac403f47619be) | EQBzcnpBnn1_GuHEVeWO5DLybjp1sxB4-ZztysQD9HYZvqIA
+[TONAPI gas proxy (old)](https://tonviewer.com/0:d5a60826d1d4f157085d2bc751d037c61f1fe2d55322cd5bc0297456c513dd69) | EQDVpggm0dTxVwhdK8dR0DfGHx_i1VMizVvAKXRWxRPdaXzW
+[TONAPI gas proxy (old)](https://tonviewer.com/0:a1809e9a6f64adde7f0f485742968433a621a4f3b5e1c5920a7077d7b63c3411) | EQChgJ6ab2St3n8PSFdCloQzpiGk87XhxZIKcHfXtjw0ESn_
+[TONAPI gas proxy (old)](https://tonviewer.com/0:c6f5916443f6f707139b108edce317ea52a8c4c5e5afaf9a3c6e93d64685d95d) | EQDG9ZFkQ_b3BxObEI7c4xfqUqjExeWvr5o8bpPWRoXZXRbw
+[TONAPI gas proxy (old)](https://tonviewer.com/0:695a70302a23c2b4a1b987a85efa97ecbb9d1595e6f3fe95259290e04b54cf1f) | EQBpWnAwKiPCtKG5h6he-pfsu50Vlebz_pUlkpDgS1TPHy97
+[TONAPI gas proxy (old)](https://tonviewer.com/0:3bd3aad670168c4b1c6ec9bd29fdd65b139670b71d39c653fb5882430e1db58e) | EQA706rWcBaMSxxuyb0p_dZbE5Zwtx05xlP7WIJDDh21jvlD
+[TONAPI gas proxy (old)](https://tonviewer.com/0:2fa8b698bd32c65e8c936341804a7acdea1f92e3d366be4b0e243debc3dc1260) | EQAvqLaYvTLGXoyTY0GASnrN6h-S49NmvksOJD3rw9wSYKjz
+[TONAPI gas proxy (old)](https://tonviewer.com/0:463b36b05b642dcd8e7892796b4bf3e5aa67f1c73eec76d4be6fc2e0bcddb391) | EQBGOzawW2QtzY54knlrS_Plqmfxxz7sdtS-b8LgvN2zkUP6
+[TONAPI gas proxy (old)](https://tonviewer.com/0:b6eacb041642f30b424d2f6f58795e6e932acefffa779326f1c256347820b4cd) | EQC26ssEFkLzC0JNL29YeV5ukyrO__p3kybxwlY0eCC0zUsI
+[TONAPI gas proxy (old)](https://tonviewer.com/0:87116a10bfc9cc340b837eb03b059ee162aaef9b6fa22dc9e435b3e73a173df9) | EQCHEWoQv8nMNAuDfrA7BZ7hYqrvm2-iLcnkNbPnOhc9-UQi
+[TONAPI gas proxy (old)](https://tonviewer.com/0:51b3631fe3f915981f4114cdeb1237e850b7fae43055b13dbcdc96e50f1c16ce) | EQBRs2Mf4_kVmB9BFM3rEjfoULf65DBVsT283JblDxwWzgho
+[TON Foundation](https://tonviewer.com/0:059a3528654a8a14404660510c6effa6eb5b054ad8007d447c27a8490f0514d3) | EQAFmjUoZUqKFEBGYFEMbv-m61sFStgAfUR8J6hJDwUU09iT
+[Hipo Treasury](https://tonviewer.com/0:8bc991cfe177bc7e9721433efa3befd199485a55cffd040a06c89af026b71bcf) | EQCLyZHP4Xe8fpchQz76O-_RmUhaVc_9BAoGyJrwJrcbz2eZ
+[Telegram](https://tonviewer.com/0:8c397c43f9ff0b49659b5d0a302b1a93af7ccc63e5f5c0c4f25a9dc1f8b47ab3) | EQCMOXxD-f8LSWWbXQowKxqTr3zMY-X1wMTyWp3B-LR6s3Va
 [battery.ton](https://tonviewer.com/0:f007c6257ea5ff6d83b870619290825851c82a9628fa7e1b84c040212c0a692d) | EQDwB8YlfqX_bYO4cGGSkIJYUcgqlij6fhuEwEAhLAppLbEV
+[Tonkeeper battery refunds](https://tonviewer.com/0:7251e83282040cfd2387cf677b2864f7f021720fa040cda543a9194119442cea) | EQByUegyggQM_SOHz2d7KGT38CFyD6BAzaVDqRlBGUQs6lck
+[Zero Address](https://tonviewer.com/0:0000000000000000000000000000000000000000000000000000000000000000) | EQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM9c
+[Blackhole Address](https://tonviewer.com/-1:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) | Ef___________________________________________7Sg
 [Tonkeeper Pro Subscriptions](https://tonviewer.com/0:b16a061860c9f389d4ef41fdfdaa7914bc09167db9f5377b5ea95c504ed76b77) | EQCxagYYYMnzidTvQf39qnkUvAkWfbn1N3teqVxQTtdrdyu1
 [Stakee](https://tonviewer.com/0:f6ff877dd4ce1355b101572045f09d54c29309737eb52ca542cfa6c195f7cc5b) | EQD2_4d91M4TVbEBVyBF8J1UwpMJc361LKVCz6bBlffMW05o
 [KTON](https://tonviewer.com/0:3d1f01190ffb4e35f573ea5252d0f54a479be2122106ca3f40b907b01905675c) | EQA9HwEZD_tONfVz6lJS0PVKR5viEiEGyj9AuQewGQVnXPg0
 [pKTON](https://tonviewer.com/0:ec5b63fa9ee3f5ce8a4aa0d882623db186a0da9f4701b942d0f0c1f8a3b741b7) | EQDsW2P6nuP1zopKoNiCYj2xhqDan0cBuULQ8MH4o7dBt_7a
+[Tonkeeper battery](https://tonviewer.com/0:dfbd5be8497fdc0c9fcbdfc676864840ddf8ad6423d6d5657d9b0e8270d6c8ac) | EQDfvVvoSX_cDJ_L38Z2hkhA3fitZCPW1WV9mw6CcNbIrH-Q
+[battery.ton](https://tonviewer.com/0:8f2d840ec05d118f98459a057b1fcab535c57b9371222be15667fee932ceaf53) | EQCPLYQOwF0Rj5hFmgV7H8q1NcV7k3EiK-FWZ_7pMs6vU2N2
 [Getgems Marketplace](https://tonviewer.com/0:a3935861f79daf59a13d6d182e1640210c02f98e3df18fda74b8f5ab141abf18) | EQCjk1hh952vWaE9bRguFkAhDAL5jj3xj9p0uPWrFBq_GEMS
 [Getgems Sales](https://tonviewer.com/0:584ee61b2dff0837116d0fcb5078d93964bcbe9c05fd6a141b1bfca5d6a43e18) | EQBYTuYbLf8INxFtD8tQeNk5ZLy-nAX9ahQbG_yl1qQ-GEMS
+[Getgems Deployer](https://tonviewer.com/0:39d63083e48f46452ff8a04cd0d3733a90c8be299aa5951b62741759b2c17e0e) | EQA51jCD5I9GRS_4oEzQ03M6kMi-KZqllRtidBdZssF-DjDh
+[Predict with Polymarket](https://tonviewer.com/0:14dc367ff89be34cc53b466bc28b1eab1cf373e10ab2023aed40da9b7473e5f6) | EQAU3DZ_-JvjTMU7RmvCix6rHPNz4QqyAjrtQNqbdHPl9uU2
 [Disintar Marketplace](https://tonviewer.com/0:eb2eaf97ea32993470127208218748758a88374ad2bbd739fc75c9ab3a3f233d) | EQDrLq-X6jKZNHAScgghh0h1iog3StK71zn8dcmrOj8jPWRA
 [OTC Market](https://tonviewer.com/0:4d695da777df8e1839965cd8a9e928b3b328321ab85dec243e86427ac66edbe8) | EQBNaV2nd9-OGDmWXNip6SizsygyGrhd7CQ-hkJ6xm7b6NhC
 [Megaton Finance](https://tonviewer.com/0:16709d273b75ad3654a652329caafe3bdf9602be246abbb2cc349a0f5ec74754) | EQAWcJ0nO3WtNlSmUjKcqv4735YCviRqu7LMNJoPXsdHVLC9
 [Megaton Finance Dex](https://tonviewer.com/0:310b71b340182396f5ba08903081a1ef6ab4df571a3ca7b05effa44c4a3b0f92) | EQAxC3GzQBgjlvW6CJAwgaHvarTfVxo8p7Be_6RMSjsPki6s
 [TONCO](https://tonviewer.com/0:bffadd270a738531da7b13ba8fc403826c2586173f9ede9c316fab53bc59ac86) | EQC_-t0nCnOFMdp7E7qPxAOCbCWGFz-e3pwxb6tTvFmshjt5
 [Marketapp Marketplace](https://tonviewer.com/0:9a9cb80adfbd1662f5108766d73355ac2c03304fda1d25a479670e34efcd72b3) | EQCanLgK370WYvUQh2bXM1WsLAMwT9odJaR5Zw40781ysx2O
+[Marketapp](https://tonviewer.com/0:43960e970e99380d320f1ddd74c7328cc087d6cb41b2e518136fc56e9abd8ea1) | EQBDlg6XDpk4DTIPHd10xzKMwIfWy0Gy5RgTb8Vumr2OoSES
+[Marketapp](https://tonviewer.com/0:98080fb8ee500ba6cf74c6814520f5739ceb221e5595285ddc1030a12a03f725) | EQCYCA-47lALps90xoFFIPVznOsiHlWVKF3cEDChKgP3JYEf
+[Marketapp Proxy](https://tonviewer.com/0:a9c1ad2fea5bc6034d6e2867ec5b508ad4d779f5a3bfc551461873f2ec94e084) | EQCpwa0v6lvGA01uKGfsW1CK1Nd59aO_xVFGGHPy7JTghHTB
+[Marketapp Deployer](https://tonviewer.com/0:53191a57801de242aef8a4735c9cacc553f4b88f85869ee6ce89860b53924538) | EQBTGRpXgB3iQq74pHNcnKzFU_S4j4WGnubOiYYLU5JFOHwU
+[Marketapp Deployer](https://tonviewer.com/0:972a76f260b4fb256e8800fdba51f2fe3585d6e2c4359e197a16e1e6dad034a4) | EQCXKnbyYLT7JW6IAP26UfL-NYXW4sQ1nhl6FuHm2tA0pFFw
+[Marketapp Gift Sender](https://tonviewer.com/0:e58d0685ac8e90a05c34bef9fa18375bb7ea090b7834197061a2cfaf4b6aa0e4) | EQDljQaFrI6QoFw0vvn6GDdbt-oJC3g0GXBhos-vS2qg5HZk
+[Marketapp Gift Minter](https://tonviewer.com/0:3b06ded9a845f2a6a92c151fa511d03fa01d317fa78f9bd1fb68169c257083a1) | EQA7Bt7ZqEXypqksFR-lEdA_oB0xf6ePm9H7aBacJXCDoW9u
+[Marketapp](https://tonviewer.com/0:4483994e05102418850e57a99952731d55bbe2820683f7680e9266af7752ba1d) | EQBEg5lOBRAkGIUOV6mZUnMdVbviggaD92gOkmavd1K6HYFT
+[Marketapp](https://tonviewer.com/0:740a95ba1cd4ca6d1a0ce2ef00b22a55f15ab66176b6e4ef00eae7fc99d15678) | EQB0CpW6HNTKbRoM4u8AsipV8Vq2YXa25O8A6uf8mdFWeDf6
+[Marketapp Username Minter](https://tonviewer.com/0:5fe608aa92b3c7d6700945f3f7962679c106e7856a6eebf8d3f0f85034b38165) | EQBf5giqkrPH1nAJRfP3liZ5wQbnhWpu6_jT8PhQNLOBZXyQ
+[Fragment Gift Minter](https://tonviewer.com/0:158136239adb15dd59df90c641f9efd312cfeb8664f218f4c3e5fce9d95e6c07) | EQAVgTYjmtsV3VnfkMZB-e_TEs_rhmTyGPTD5fzp2V5sBwm6
 [Portals Marketplace](https://tonviewer.com/0:04f3c1c795ac8905e31734362b149875ab9522ae5383ab7abb2e10da5da8ba82) | EQAE88HHlayJBeMXNDYrFJh1q5UirlODq3q7LhDaXai6goHn
 [Portals Marketplace](https://tonviewer.com/0:b39ec4a1b09985a39e11d46c06ce66c7239cdee20cb185d7fd18a5020b1ee402) | EQCznsShsJmFo54R1GwGzmbHI5ze4gyxhdf9GKUCCx7kAp4M
-[Thermos](https://tonviewer.com/0:310569f85cd583d93c98c59de87d28c6965f5412eb43a4d4e80313226f8bd4c7) | EQAxBWn4XNWD2TyYxZ3ofSjGll9UEutDpNToAxMib4vUxw1J
+[Thermos](https://tonviewer.com/0:b11bd57b048536a04b8029d45ec3fc74376dc43d1af8156aedceb11ffb7d0a1a) | EQCxG9V7BIU2oEuAKdRew_x0N23EPRr4FWrtzrEf-30KGnoo
 [DeDust HYDRA vault](https://tonviewer.com/0:6f7d004e411ba20c4a87383c5e35e46ce51d9961dec72e8f7dd136898ed5473f) | EQBvfQBOQRuiDEqHODxeNeRs5R2ZYd7HLo990TaJjtVHP6W3
 [DeDust MY vault](https://tonviewer.com/0:b19d154e5d4e12a73decbd99bfc924f56c167939e43d4db3589d0636eaaaaf66) | EQCxnRVOXU4Spz3svZm_yST1bBZ5OeQ9TbNYnQY26qqvZmnD
 [DeDust USDT vault](https://tonviewer.com/0:18aa8e2eed51747dae033c079b93883d941cad8f65459f2ee9cd7474b6b8ed5d) | EQAYqo4u7VF0fa4DPAebk4g9lBytj2VFny7pzXR0trjtXQaO
@@ -98,20 +111,6 @@ Name           | Address
 [STON - USD₮ Farm NFT collection](https://tonviewer.com/0:b6938cd48e97ada4aeec9703180713f8486a9b5bc4bd9be841fd9c1cc48aef2d) | EQC2k4zUjpetpK7slwMYBxP4SGqbW8S9m-hB_ZwcxIrvLVFr
 [DeDust COCOON vault](https://tonviewer.com/0:cc040478fb333180d8a15b7d7ebf744e5ee9889a3128a8e3224b0911763cc861) | EQDMBAR4-zMxgNihW31-v3ROXumImjEoqOMiSwkRdjzIYWZZ
 [ARKENSTON NFT](https://tonviewer.com/0:1340f782c2d33343dbb9e274e350d70ae27ff45514b13ce39138b7ff204d0e53) | EQATQPeCwtMzQ9u54nTjUNcK4n_0VRSxPOOROLf_IE0OU3XK
-[Getgems Deployer](https://tonviewer.com/0:39d63083e48f46452ff8a04cd0d3733a90c8be299aa5951b62741759b2c17e0e) | EQA51jCD5I9GRS_4oEzQ03M6kMi-KZqllRtidBdZssF-DjDh
-[Predict with Polymarket](https://tonviewer.com/0:14dc367ff89be34cc53b466bc28b1eab1cf373e10ab2023aed40da9b7473e5f6) | EQAU3DZ_-JvjTMU7RmvCix6rHPNz4QqyAjrtQNqbdHPl9uU2
-[Marketapp](https://tonviewer.com/0:43960e970e99380d320f1ddd74c7328cc087d6cb41b2e518136fc56e9abd8ea1) | EQBDlg6XDpk4DTIPHd10xzKMwIfWy0Gy5RgTb8Vumr2OoSES
-[Marketapp](https://tonviewer.com/0:98080fb8ee500ba6cf74c6814520f5739ceb221e5595285ddc1030a12a03f725) | EQCYCA-47lALps90xoFFIPVznOsiHlWVKF3cEDChKgP3JYEf
-[Marketapp Proxy](https://tonviewer.com/0:a9c1ad2fea5bc6034d6e2867ec5b508ad4d779f5a3bfc551461873f2ec94e084) | EQCpwa0v6lvGA01uKGfsW1CK1Nd59aO_xVFGGHPy7JTghHTB
-[Marketapp Deployer](https://tonviewer.com/0:53191a57801de242aef8a4735c9cacc553f4b88f85869ee6ce89860b53924538) | EQBTGRpXgB3iQq74pHNcnKzFU_S4j4WGnubOiYYLU5JFOHwU
-[Marketapp Deployer](https://tonviewer.com/0:972a76f260b4fb256e8800fdba51f2fe3585d6e2c4359e197a16e1e6dad034a4) | EQCXKnbyYLT7JW6IAP26UfL-NYXW4sQ1nhl6FuHm2tA0pFFw
-[Marketapp Gift Sender](https://tonviewer.com/0:e58d0685ac8e90a05c34bef9fa18375bb7ea090b7834197061a2cfaf4b6aa0e4) | EQDljQaFrI6QoFw0vvn6GDdbt-oJC3g0GXBhos-vS2qg5HZk
-[Marketapp Gift Minter](https://tonviewer.com/0:3b06ded9a845f2a6a92c151fa511d03fa01d317fa78f9bd1fb68169c257083a1) | EQA7Bt7ZqEXypqksFR-lEdA_oB0xf6ePm9H7aBacJXCDoW9u
-[Marketapp](https://tonviewer.com/0:4483994e05102418850e57a99952731d55bbe2820683f7680e9266af7752ba1d) | EQBEg5lOBRAkGIUOV6mZUnMdVbviggaD92gOkmavd1K6HYFT
-[Marketapp](https://tonviewer.com/0:740a95ba1cd4ca6d1a0ce2ef00b22a55f15ab66176b6e4ef00eae7fc99d15678) | EQB0CpW6HNTKbRoM4u8AsipV8Vq2YXa25O8A6uf8mdFWeDf6
-[Marketapp Username Minter](https://tonviewer.com/0:5fe608aa92b3c7d6700945f3f7962679c106e7856a6eebf8d3f0f85034b38165) | EQBf5giqkrPH1nAJRfP3liZ5wQbnhWpu6_jT8PhQNLOBZXyQ
-[Fragment Gift Minter](https://tonviewer.com/0:158136239adb15dd59df90c641f9efd312cfeb8664f218f4c3e5fce9d95e6c07) | EQAVgTYjmtsV3VnfkMZB-e_TEs_rhmTyGPTD5fzp2V5sBwm6
-[Thermos](https://tonviewer.com/0:b11bd57b048536a04b8029d45ec3fc74376dc43d1af8156aedceb11ffb7d0a1a) | EQCxG9V7BIU2oEuAKdRew_x0N23EPRr4FWrtzrEf-30KGnoo
 [STON.fi DEX](https://tonviewer.com/0:9220c181a6cfeacd11b7b8f62138df1bb9cc82b6ed2661d2f5faee204b3efb20) | EQCSIMGBps_qzRG3uPYhON8bucyCtu0mYdL1-u4gSz77IBa3
 [Getgems Gift Minter](https://tonviewer.com/0:c708deda737561ae355fca014b23a274d47278da0832cd542f94d2dddbe1de96) | EQDHCN7ac3VhrjVfygFLI6J01HJ42ggyzVQvlNLd2-HelndX
 [Omniston Escrow Minter](https://tonviewer.com/0:26361fa7cb81ae8058afdca9adc29431537ea6cf03b6524302be1372cee07d1c) | EQAmNh-ny4GugFiv3KmtwpQxU36mzwO2UkMCvhNyzuB9HHuf
@@ -129,6 +128,8 @@ Name           | Address
 [Omniston DEX Bridge](https://tonviewer.com/0:f2b67835de3f05e44ac5e635365f7ab14d8bdd8836db0baa89c6b157a92779e2) | EQDytng13j8F5ErF5jU2X3qxTYvdiDbbC6qJxrFXqSd54mkB
 [Omniston DEX Bridge](https://tonviewer.com/0:651fce7150d484a87867287cee91d5a1fc58f85b19e5a8bba4893de0e6adb068) | EQBlH85xUNSEqHhnKHzukdWh_Fj4WxnlqLukiT3g5q2waOkg
 [Split Proxy](https://tonviewer.com/0:a5b03f281aefe1eea0943b3b2fccf4956aff5f9a56d2db1e681a787068f508a0) | EQClsD8oGu_h7qCUOzsvzPSVav9fmlbS2x5oGnhwaPUIoKl1
+[Thermos](https://tonviewer.com/0:310569f85cd583d93c98c59de87d28c6965f5412eb43a4d4e80313226f8bd4c7) | EQAxBWn4XNWD2TyYxZ3ofSjGll9UEutDpNToAxMib4vUxw1J
+[Tether USD](https://tonviewer.com/0:b113a994b5024a16719f69139328eb759596c38a25f59028b146fecdc3621dfe) | EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs
 [Morgenshtern](https://tonviewer.com/0:91d73056e035232f09aaf8242a1d51eea98b6a5bebbf8ac0c9e521d02a1a4bdb) | EQCR1zBW4DUjLwmq-CQqHVHuqYtqW-u_isDJ5SHQKhpL2wQV
 [Morgenshtern Private](https://tonviewer.com/0:a90da09563b6740a4b7f68ca09fbdb76b0035cc101450a16e2e79b985ebbb38a) | EQCpDaCVY7Z0Ckt_aMoJ-9t2sANcwQFFChbi55uYXruzilrn
 [Telegram Team](https://tonviewer.com/0:2ecf5e47d591eb67fa6c56b02b6bb1de6a530855e16ad3082eaa59859e8d5fdc) | EQAuz15H1ZHrZ_psVrAra7HealMIVeFq0wguqlmFno1f3EJj
@@ -138,8 +139,6 @@ Name           | Address
 [Fragment](https://tonviewer.com/0:43512860d54980cf24d59868a30e679927fb1373c10964db7500edcdf690abc4) | EQBDUShg1UmAzyTVmGijDmeZJ_sTc8EJZNt1AO3N9pCrxPAN
 [Fragment](https://tonviewer.com/0:e6f3d8824f46b1efbab9afc684793428c55fed69b46a15a49be69a29bc49e530) | EQDm89iCT0ax77q5r8aEeTQoxV_tabRqFaSb5popvEnlMLNb
 [Pavel Durov](https://tonviewer.com/0:d8cd999fb2b1b384e6ca254c3883375e23111a8b78c015b886286c31bf11e29d) | EQDYzZmfsrGzhObKJUw4gzdeIxEai3jAFbiGKGwxvxHinaPP
-[Notcoin](https://tonviewer.com/0:ed53bc999e5a4af69a3f9c3de5376f7d90c487e1528f331e716dbe85903d5112) | EQDtU7yZnlpK9po_nD3lN299kMSH4VKPMx5xbb6FkD1REsF3
-[Tether USD](https://tonviewer.com/0:b113a994b5024a16719f69139328eb759596c38a25f59028b146fecdc3621dfe) | EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs
 [Pavel Durov](https://tonviewer.com/0:a355d7c7de45bb6845a5dd525798cca23cd518ca601b9c6a932493ae82292b79) | EQCjVdfH3kW7aEWl3VJXmMyiPNUYymAbnGqTJJOugikreUkI
 [Snoop Doggs](https://tonviewer.com/0:28270ec1a4e7010f7cbdbe832e110faa852dcae20b4cfba11e3cbc64ce4f224a) | EQAoJw7BpOcBD3y9voMuEQ-qhS3K4gtM-6EePLxkzk8iSifX
 [Lol Pops](https://tonviewer.com/0:bace389df2f24d116a9c5e4d745e3b1d0cb44a6dc3d9cdb1eeb2e116e85a2439) | EQC6zjid8vJNEWqcXk10XjsdDLRKbcPZzbHusuEW6FokOWIm
@@ -256,6 +255,7 @@ Name           | Address
 [Timeless Books](https://tonviewer.com/0:b6d76763aead208254178bc312157d5b730e0b1f0dc4b3ada52afb75959cf3b1) | EQC212djrq0gglQXi8MSFX1bcw4LHw3Es62lKvt1lZzzsYuF
 [Vice Creams](https://tonviewer.com/0:dcd3c631cd95ad94a028852c9b35cde45c09003cfb47721fa363f13a28c4376f) | EQDc08YxzZWtlKAohSybNc3kXAkAPPtHch-jY_E6KMQ3b1mn
 [Surge Boards](https://tonviewer.com/0:cb75aef5e46a1c3f5b180e409e70f84eede14db0dbc0443e29ba66c649a9fdeb) | EQDLda715GocP1sYDkCecPhO7eFNsNvARD4pumbGSan96wvZ
+[Notcoin](https://tonviewer.com/0:ed53bc999e5a4af69a3f9c3de5376f7d90c487e1528f331e716dbe85903d5112) | EQDtU7yZnlpK9po_nD3lN299kMSH4VKPMx5xbb6FkD1REsF3
 
 
 ## NFT collections
@@ -289,6 +289,7 @@ Name           | Address
 [JVault locks](https://tonviewer.com/0:921518859bfaa3bfb5ba4bdc6323b658d9725e71485de15ca62e096c384f3c94) | EQCSFRiFm_qjv7W6S9xjI7ZY2XJecUhd4VymLglsOE88lMYH
 [KZH](https://tonviewer.com/0:da6b1b6663a0e4d18cc8574ccd9db5296e367dd9324706f3bbd9eb1cd2caf0bf) | EQDaaxtmY6Dk0YzIV0zNnbUpbjZ92TJHBvO72esc0srwv8K2
 [NFT Spaceship](https://tonviewer.com/0:b017bf8e4221c1c4a78f88114e016c331c34c51e4251f658a43aa4d8150734f0) | EQCwF7-OQiHBxKePiBFOAWwzHDTFHkJR9likOqTYFQc08OmS
+[Pickaxe Empire · Ancient Pass](https://tonviewer.com/0:0775136083d039a97a3dc90535f538363761a638358ae87f54f6d22925539a54) | EQAHdRNgg9A5qXo9yQU19Tg2N2GmODWK6H9U9tIpJVOaVO9x
 [Sleeping Giant](https://tonviewer.com/0:5f4465e4dcf29e1fdb3f86d1227515d8e78351f238077a7fff0be494b9a240fb) | EQBfRGXk3PKeH9s_htEidRXY54NR8jgHen__C-SUuaJA--3_
 [Spinners](https://tonviewer.com/0:192ad1dc37a9a16f385bcdc9ee8fef78af93fe859601284c10e3ff9d73ed8058) | EQAZKtHcN6mhbzhbzcnuj-94r5P-hZYBKEwQ4_-dc-2AWMqZ
 [Stellarium Worlds](https://tonviewer.com/0:9bfd0f65e9624c0043c80e3677a71329d0f515f6f40bcef171552e796770134d) | EQCb_Q9l6WJMAEPIDjZ3pxMp0PUV9vQLzvFxVS55Z3ATTbbJ
@@ -308,6 +309,8 @@ Name           | Address
 [Totemancer: Totems](https://tonviewer.com/0:5f4e1ae581d20d04f773562ff22e30a2a1866a73c5ce05881e3e096094b982c2) | EQBfThrlgdINBPdzVi_yLjCioYZqc8XOBYgePglglLmCwmrc
 [Unstoppable Tribe from ZarGates](https://tonviewer.com/0:463685d77d0474ec774386d92622ed688d34f07230741211d838c487dcfeec64) | EQBGNoXXfQR07HdDhtkmIu1ojTTwcjB0EhHYOMSH3P7sZGJR
 [Victor Unleashed](https://tonviewer.com/0:949eb7fedf26700c469a9ee5c3b7316da8d5aa29d435b1a0140fbae4c82b6234) | EQCUnrf-3yZwDEaanuXDtzFtqNWqKdQ1saAUD7rkyCtiNKFY
+[Victor's Company · Loss Voucher](https://tonviewer.com/0:5e8b15f899bb610e30a3783d4e599050d807d0c046ee787f70bb5b62c2d2ed67) | EQBeixX4mbthDjCjeD1OWZBQ2AfQwEbueH9wu1tiwtLtZ_kL
+[Victor's Company · Mine Pass](https://tonviewer.com/0:998843f9463c665e5473703a7348e34624818895ed3ac50454b9037794320287) | EQCZiEP5RjxmXlRzcDpzSONGJIGIle06xQRUuQN3lDICh5Yx
 [ZarGates GiftBoxes](https://tonviewer.com/0:f56156f01b974d57d959833d7c178723066e62a985f2794a9d19edb52578ec2c) | EQD1YVbwG5dNV9lZgz18F4cjBm5iqYXyeUqdGe21JXjsLCIo
 [ZarGates Scratch Cards](https://tonviewer.com/0:58b22ef862a9e6412d427026d443e918728069d84a482f8621fc1e7dd304d6f5) | EQBYsi74YqnmQS1CcCbUQ-kYcoBp2EpIL4Yh_B590wTW9SXi
 [Zargates StickerBoxes](https://tonviewer.com/0:733d5b87a1247f425045b72262c837c974acbe769dac3816d8d2cd01052cda32) | EQBzPVuHoSR_QlBFtyJiyDfJdKy-dp2sOBbY0s0BBSzaMps7

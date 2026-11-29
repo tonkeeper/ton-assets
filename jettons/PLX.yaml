@@ -1,15 +1,3 @@
-- name: PLX
-  description: The official token of Pleanet X telegram bot. Build your space empire,
-    mine DNA, and earn crypto 🌍
-  image: https://raw.githubusercontent.com/tulindulin/xplanet-logo/refs/heads/main/bg.png
-  address: EQDHywJXwgB_tIPS0-MurY1FInqmI6PDuyX31RA4hU_lKz1Z
-  symbol: PLX
-  websites:
-  - https://www.xplanet.online/
-  social:
-  - https://t.me/PlanetX_channel
-  - https://t.me/planetX_Ruchannel
-  - https://x.com/PlanetX_channel
 - name: Phalanx
   description: Utility token for the Phalanx Foundation ecosystem on TON — audited
     Jetton minter, team vesting, and Tokenization Toolkit payment rail.
@@ -22,3 +10,15 @@
   social:
   - https://t.me/phalanxfoundationbot
   - https://github.com/phalanx-foundation/plx-token
+- name: PLX
+  description: The official token of Pleanet X telegram bot. Build your space empire,
+    mine DNA, and earn crypto 🌍
+  image: https://raw.githubusercontent.com/tulindulin/xplanet-logo/refs/heads/main/bg.png
+  address: EQDHywJXwgB_tIPS0-MurY1FInqmI6PDuyX31RA4hU_lKz1Z
+  symbol: PLX
+  websites:
+  - https://www.xplanet.online/
+  social:
+  - https://t.me/PlanetX_channel
+  - https://t.me/planetX_Ruchannel
+  - https://x.com/PlanetX_channel
