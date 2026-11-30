@@ -3907,12 +3907,12 @@
  {
   "address": "0:1225b93f51ef6c3198bcd02db5f63bc0638713869688bfe78cad15ac9c7a02c7",
   "description": "Eva Murket - your ticket to an AI wonderland of creativity and Telegram gifts.",
-  "image": "https://i.ibb.co/Y4Ctc1LZ/IMG-7236-jpeg.jpg",
+  "image": "https://i.ibb.co/WWxV05Vf/eva.jpg",
   "name": "Eva Murket",
   "social": [
    "https://t.me/EvaMurket",
-   "https://t.me/TheRabbitsLair",
-   "https://t.me/axiscat_bot/app"
+   "https://t.me/MurketEva",
+   "https://t.me/murket/app"
   ],
   "symbol": "EVA",
   "websites": [
@@ -11282,6 +11282,42 @@
   "websites": [
    "https://site.tonlike.com",
    "https://t.me/Like_Project_Bot"
+  ]
+ },
+ {
+  "address": "0:a430ae1bacb2cf5008f3088a7c69867f3eb934b075c2c22bb4e1b986f97ad97f",
+  "description": "These jettons confirm ownership of TVERLOFT staked on JVault",
+  "image": "https://jvault.xyz/media/staking_v2/images/mainnet_TLOFT-USDT.webp",
+  "name": "TLOFT staked on JVault.xyz-180D",
+  "social": [
+   "https://t.me/tverloft",
+   "https://t.me/+X1xtthQXyfhiNTcy",
+   "https://t.me/tverloftbot",
+   "https://dexscreener.com/ton/EQDnY9OB8vss3wtEZ3BgCuDoFopw7wqpE8397yc8RM2CCsEQ",
+   "https://app.ston.fi/swap?chartVisible=false&ft=TON&tt=EQBvfpasf82aAQUkdGZBuAxlcUR3Al7vY1T7ifC6UXAnnhhA&referral_address=UQAlq03heorB3yKmezCnaMVO7fJuiz0PYNqh5rG4i8hFEJHj"
+  ],
+  "symbol": "0 st-TLOFT-180D",
+  "websites": [
+   "https://tverloft.ru",
+   "https://tverloft.ru/web3/"
+  ]
+ },
+ {
+  "address": "0:a8f014913cd83f3a72127d03605ae33e7ae2802eb34bd7f24b838d3a633f945e",
+  "description": "These jettons confirm ownership of TVERLOFT staked on JVault",
+  "image": "https://jvault.xyz/media/staking_v2/images/mainnet_TLOFT-USDT.webp",
+  "name": "TLOFT staked on JVault.xyz-90D",
+  "social": [
+   "https://t.me/tverloft",
+   "https://t.me/+X1xtthQXyfhiNTcy",
+   "https://t.me/tverloftbot",
+   "https://dexscreener.com/ton/EQDnY9OB8vss3wtEZ3BgCuDoFopw7wqpE8397yc8RM2CCsEQ",
+   "https://app.ston.fi/swap?chartVisible=false&ft=TON&tt=EQBvfpasf82aAQUkdGZBuAxlcUR3Al7vY1T7ifC6UXAnnhhA&referral_address=UQAlq03heorB3yKmezCnaMVO7fJuiz0PYNqh5rG4i8hFEJHj"
+  ],
+  "symbol": "0 st-TLOFT-90D",
+  "websites": [
+   "https://tverloft.ru",
+   "https://tverloft.ru/web3/"
   ]
  },
  {
@@ -26840,6 +26876,24 @@
   "symbol": "st-STORM-30D",
   "websites": [
    "https://storm.tg"
+  ]
+ },
+ {
+  "address": "0:eded1404f4bf205c31615e8241cccd3153819564f3c0f31fc5c14a98310156db",
+  "description": "These jettons confirm ownership of TVERLOFT staked on JVault",
+  "image": "https://jvault.xyz/media/staking_v2/images/mainnet_TLOFT-USDT.webp",
+  "name": "TLOFT staked on JVault.xyz",
+  "social": [
+   "https://t.me/tverloft",
+   "https://t.me/+X1xtthQXyfhiNTcy",
+   "https://t.me/tverloftbot",
+   "https://dexscreener.com/ton/EQDnY9OB8vss3wtEZ3BgCuDoFopw7wqpE8397yc8RM2CCsEQ",
+   "https://app.ston.fi/swap?chartVisible=false&ft=TON&tt=EQBvfpasf82aAQUkdGZBuAxlcUR3Al7vY1T7ifC6UXAnnhhA&referral_address=UQAlq03heorB3yKmezCnaMVO7fJuiz0PYNqh5rG4i8hFEJHj"
+  ],
+  "symbol": "st-TLOFT-30D",
+  "websites": [
+   "https://tverloft.ru",
+   "https://tverloft.ru/web3/"
   ]
  },
  {
