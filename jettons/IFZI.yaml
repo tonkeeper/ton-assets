@@ -1,4 +1,5 @@
 name: IFZI
+description: "IFZI is an early-stage community token on The Open Network (TON), associated with the Fahwa project. The project is building its community and developing mining and participation features."
 symbol: IFZI
 address: "EQB9KGhnd0PA00ml_eXZoVrQKWrcxRv3NN3LNWoQp_RqDaA0"
 decimals: 9
@@ -15,6 +16,7 @@ websites:
 
 social:
   - "https://t.me/fahwaofficial"
+  - "https://t.me/fahwa.bot"
   - "https://x.com/fahwaofficial"
   - "https://www.instagram.com/fahwaofficial/"
   - "https://www.tiktok.com/@fahwaofficial"
