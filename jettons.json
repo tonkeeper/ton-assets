@@ -21129,6 +21129,21 @@
   "symbol": "GROYP"
  },
  {
+  "address": "0:1b66940e3e45dfb762f4e251715baf7fe3a7ba0bcd38ca2e81aa533ba841a11c",
+  "image": "https://raw.githubusercontent.com/f69t9tmwyh-cyber/GTA6/refs/heads/main/IMG_6170.jpeg",
+  "name": "Gram TON Asset 6",
+  "social": [
+   "https://t.me/PepesEpicNews",
+   "https://t.me/pepeschat",
+   "https://x.com/kikabilkoff",
+   "https://tiktok.com/@pepes.epic.news"
+  ],
+  "symbol": "GTA6",
+  "websites": [
+   "https://getgems.io/pepesepicnews"
+  ]
+ },
+ {
   "address": "0:53ada28c7d40ae9bbb8b57a76c588643d2cf50351843c4807c0fb4b6b4516110",
   "description": "HEXOIN is the utility token powering HexDrop \u2014 a hexagonal merge puzzle game on Telegram built on TON blockchain",
   "name": "HEXOIN",
