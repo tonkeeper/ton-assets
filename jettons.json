@@ -1486,9 +1486,9 @@
  },
  {
   "address": "0:1b8526569875affce7d6eccf4c9b5f32f405cc8282ec812d0080bb34c58e4d91",
-  "description": "Bees coin is a Telegram bot-based project expanding into a decentralized platform",
-  "image": "https://cdn.beecoin.finance/logo.png",
-  "name": "BeesCoin",
+  "description": "Native utility token of the BeeCoin ecosystem on TON.",
+  "image": "https://beeecoin.github.io/beecoin/assets/icon.png",
+  "name": "BeeCoin",
   "social": [
    "https://t.me/Bee_coinbot",
    "https://t.me/beecoin_official",
@@ -1498,7 +1498,7 @@
   ],
   "symbol": "BEES",
   "websites": [
-   "https://beecoin.finance/"
+   "https://beecoin.app/"
   ]
  },
  {
@@ -3907,12 +3907,12 @@
  {
   "address": "0:1225b93f51ef6c3198bcd02db5f63bc0638713869688bfe78cad15ac9c7a02c7",
   "description": "Eva Murket - your ticket to an AI wonderland of creativity and Telegram gifts.",
-  "image": "https://i.ibb.co/Y4Ctc1LZ/IMG-7236-jpeg.jpg",
+  "image": "https://i.ibb.co/WWxV05Vf/eva.jpg",
   "name": "Eva Murket",
   "social": [
    "https://t.me/EvaMurket",
-   "https://t.me/TheRabbitsLair",
-   "https://t.me/axiscat_bot/app"
+   "https://t.me/MurketEva",
+   "https://t.me/murket/app"
   ],
   "symbol": "EVA",
   "websites": [
@@ -5929,22 +5929,6 @@
   ]
  },
  {
-  "address": "0:56f543ca67beffeab6e16466c24776be187b06c7fc48008d1e9f38d75d0ec50c",
-  "decimals": 9,
-  "description": "Iron Oath Company is a mercenary saga forged in steel and sworn by oath. With IOC, recruit warriors, forge mighty blades, and write your legend, one conquered castle at a time.",
-  "image": "https://web.ironoathcompany.top/ioc-coin.png",
-  "name": "Iron Oath Company",
-  "social": [
-   "https://x.com/Ironoathcompany",
-   "https://www.youtube.com/@IronOathCompany",
-   "https://t.me/Bees_app"
-  ],
-  "symbol": "IOC",
-  "websites": [
-   "https://home.ironoathcompany.top/"
-  ]
- },
- {
   "address": "0:8948dfc5fa04aeee3c5c2e3797bad10efa5df680e31a6743f26c1a71b0123fe2",
   "description": "Skill-to-earn esports platform for chess, Tetris & mind games with crypto prizes.",
   "image": "https://iqpi.ru/images/inhtml/logo_coin_blue.png",
@@ -6003,22 +5987,6 @@
   "symbol": "IVPAY",
   "websites": [
    "https://ivpay.io"
-  ]
- },
- {
-  "address": "0:e904fa1049241e42eaa3a91007d760aeb15471016d00b7b11d21aa042f09d2b6",
-  "decimals": 9,
-  "description": "Jensen Chip (JCH) is the utility token of Jensen Foundry, a community-driven ecosystem inspired by chip innovation. JCH connects mining-style rewards, holding-based level progression, community tasks, and referrals on The Open Network (TON).",
-  "image": "https://web.jensenchip.top/jch-chip-coin.png",
-  "name": "Jensen Chip",
-  "social": [
-   "https://x.com/JensenChips",
-   "https://www.youtube.com/@JensenChip",
-   "https://t.me/JensenChip_new"
-  ],
-  "symbol": "JCH",
-  "websites": [
-   "https://home.jensenchip.top/"
   ]
  },
  {
@@ -6720,22 +6688,6 @@
   "symbol": "LNX",
   "websites": [
    "https://lunex.network"
-  ]
- },
- {
-  "address": "0:d1b148b9aab6cfa47d774d6956669ece43a68462fac701ca5c1843c33923df8e",
-  "decimals": 9,
-  "description": "The lunar gold rush is calling\u2014recruit your mole miners and stake your claim before the crowd arrives.",
-  "image": "https://web.lunaroreburrow.top/coin.png",
-  "name": "Lunar Ore Burrow",
-  "social": [
-   "https://x.com/lunaroreburrow",
-   "https://www.youtube.com/@lunaroreburrowbot",
-   "https://t.me/TaskRushNews"
-  ],
-  "symbol": "LOB",
-  "websites": [
-   "https://home.lunaroreburrow.top/"
   ]
  },
  {
@@ -8519,22 +8471,6 @@
   ]
  },
  {
-  "address": "0:9f2844a8197c2f4c14289220f333961a551be8a91314e2883d0af0080160520e",
-  "decimals": 9,
-  "description": "PEJ is the theme token of Polar Eden Jungle. Join the sprout-crowned penguin PEJI on a quest to find the Seed of Eden and explore the mysterious jungle beneath the ice and snow.",
-  "image": "https://web.polaredenjungle.top/pej-token.png",
-  "name": "Polar Eden Jungle",
-  "social": [
-   "https://x.com/polaredenjungle",
-   "https://www.youtube.com/@PolarEdenJungle",
-   "https://t.me/AskMeTONCommunity"
-  ],
-  "symbol": "PEJ",
-  "websites": [
-   "https://home.polaredenjungle.top/"
-  ]
- },
- {
   "address": "0:4ffe1859f853d31e7802de70ff01b146c1eed5595498a1f918afdbdb3e4d5e17",
   "name": "PEPE`S TON CLUB",
   "symbol": "PEPE"
@@ -9255,22 +9191,6 @@
   "symbol": "RANNTA"
  },
  {
-  "address": "0:55988e8d1077455ff301daea1a5b9a0b5e00f5a125f25a677b9b3c04fc513c06",
-  "decimals": 9,
-  "description": "Roadster Boost is a community-driven Web3 project inspired by electric mobility and New York\u2019s skyline. Collect RBQ rewards through daily activities, complete missions, and unlock new levels in a jet-powered Roadster experience.",
-  "image": "https://web.roadsterboost.top/rbq-coin.png",
-  "name": "Roadster Boost",
-  "social": [
-   "https://x.com/RoadsterBoost",
-   "https://www.youtube.com/@RoadsterBoost",
-   "https://t.me/RoadsterBoost_New"
-  ],
-  "symbol": "RBQ",
-  "websites": [
-   "https://home.roadsterboost.top/"
-  ]
- },
- {
   "address": "0:83ee5aebc6939cab903947a9d32de17592e21b97504a09ee4e9da9c67b7701e0",
   "description": "RabBitcoin serves as the native token of the Rocky Rabbit platform, powering the Play-to-Earn ecosystem and enabling seamless in-game transactions and rewards.",
   "image": "https://cdn.rockyrabbit.io/rbtc-icon/512x512.png",
@@ -9637,22 +9557,6 @@
   ]
  },
  {
-  "address": "0:619a940b14a386416247dee0b33f885f69caecb690a6039119784e9c74a0b4c6",
-  "decimals": 9,
-  "description": "Rail Yard Quest is a railway-themed Telegram Mini App that combines train progression, interactive tasks, and RYQ token rewards. Travel through scenic landscapes with your train, collect coins into its treasury carriage, and claim accumulated rewards to your in-app balance. Complete daily check-ins and tasks, invite friends, and unlock higher train levels through eligible wallet and Pool holdings.",
-  "image": "https://web.railyardquest.top/ryq-token.png",
-  "name": "Rail Yard Quest",
-  "social": [
-   "https://x.com/RailYardQuest",
-   "https://www.youtube.com/@RailYardQuest",
-   "https://t.me/RailYardQuest"
-  ],
-  "symbol": "RYQ",
-  "websites": [
-   "https://home.railyardquest.top/"
-  ]
- },
- {
   "address": "0:8e38d22a180b4e13a06937345fde38cfea103bec227f6824e646d4d6c16401e6",
   "decimals": 9,
   "description": "Rhiza Coin (#RZC) is the native utility and governance token of the RhizaCore ecosystem, a self-custody wallet on Gram.",
@@ -9834,7 +9738,8 @@
    "https://t.me/zenwallet",
    "https://t.me/SendZenBot",
    "https://t.me/gramzonetrade",
-   "https://t.me/cryptospaceBull"
+   "https://t.me/cryptospaceBull",
+   "https://x.com/MyZenWallet"
   ],
   "symbol": "SEN",
   "websites": [
@@ -11380,6 +11285,42 @@
   ]
  },
  {
+  "address": "0:a430ae1bacb2cf5008f3088a7c69867f3eb934b075c2c22bb4e1b986f97ad97f",
+  "description": "These jettons confirm ownership of TVERLOFT staked on JVault",
+  "image": "https://jvault.xyz/media/staking_v2/images/mainnet_TLOFT-USDT.webp",
+  "name": "TLOFT staked on JVault.xyz-180D",
+  "social": [
+   "https://t.me/tverloft",
+   "https://t.me/+X1xtthQXyfhiNTcy",
+   "https://t.me/tverloftbot",
+   "https://dexscreener.com/ton/EQDnY9OB8vss3wtEZ3BgCuDoFopw7wqpE8397yc8RM2CCsEQ",
+   "https://app.ston.fi/swap?chartVisible=false&ft=TON&tt=EQBvfpasf82aAQUkdGZBuAxlcUR3Al7vY1T7ifC6UXAnnhhA&referral_address=UQAlq03heorB3yKmezCnaMVO7fJuiz0PYNqh5rG4i8hFEJHj"
+  ],
+  "symbol": "0 st-TLOFT-180D",
+  "websites": [
+   "https://tverloft.ru",
+   "https://tverloft.ru/web3/"
+  ]
+ },
+ {
+  "address": "0:a8f014913cd83f3a72127d03605ae33e7ae2802eb34bd7f24b838d3a633f945e",
+  "description": "These jettons confirm ownership of TVERLOFT staked on JVault",
+  "image": "https://jvault.xyz/media/staking_v2/images/mainnet_TLOFT-USDT.webp",
+  "name": "TLOFT staked on JVault.xyz-90D",
+  "social": [
+   "https://t.me/tverloft",
+   "https://t.me/+X1xtthQXyfhiNTcy",
+   "https://t.me/tverloftbot",
+   "https://dexscreener.com/ton/EQDnY9OB8vss3wtEZ3BgCuDoFopw7wqpE8397yc8RM2CCsEQ",
+   "https://app.ston.fi/swap?chartVisible=false&ft=TON&tt=EQBvfpasf82aAQUkdGZBuAxlcUR3Al7vY1T7ifC6UXAnnhhA&referral_address=UQAlq03heorB3yKmezCnaMVO7fJuiz0PYNqh5rG4i8hFEJHj"
+  ],
+  "symbol": "0 st-TLOFT-90D",
+  "websites": [
+   "https://tverloft.ru",
+   "https://tverloft.ru/web3/"
+  ]
+ },
+ {
   "address": "0:ed140aeccf74a27911457b191e1e7577743b646e9d933b5c0f45678ae6644005",
   "description": "TMK is TONMarket.io\u2019s utility token for rewards, participation, and future staking.",
   "image": "https://tonmarket.io/logo.png",
@@ -12438,22 +12379,6 @@
   "symbol": "VOLT",
   "websites": [
    "https://volt.crowntasks.xyz"
-  ]
- },
- {
-  "address": "0:be8772de8ca1085f99a86db77cfbcf45de5a42df2448d3dbf9be69b074ca6d0c",
-  "decimals": 9,
-  "description": "TON-based chip mining applet supports wallet connection, mining machine upgrade, task reward and bonus invitation.",
-  "image": "https://web.vyqminer.top/vyq-coin.png",
-  "name": "Vector Yield Quantum",
-  "social": [
-   "https://x.com/VYQMiner",
-   "https://www.youtube.com/@VYQMiner",
-   "https://t.me/VYQMiner"
-  ],
-  "symbol": "VYQ",
-  "websites": [
-   "https://home.vyqminer.top/"
   ]
  },
  {
@@ -21240,6 +21165,21 @@
   "symbol": "GROYP"
  },
  {
+  "address": "0:1b66940e3e45dfb762f4e251715baf7fe3a7ba0bcd38ca2e81aa533ba841a11c",
+  "image": "https://raw.githubusercontent.com/f69t9tmwyh-cyber/GTA6/refs/heads/main/IMG_6170.jpeg",
+  "name": "Gram TON Asset 6",
+  "social": [
+   "https://t.me/PepesEpicNews",
+   "https://t.me/pepeschat",
+   "https://x.com/kikabilkoff",
+   "https://tiktok.com/@pepes.epic.news"
+  ],
+  "symbol": "GTA6",
+  "websites": [
+   "https://getgems.io/pepesepicnews"
+  ]
+ },
+ {
   "address": "0:53ada28c7d40ae9bbb8b57a76c588643d2cf50351843c4807c0fb4b6b4516110",
   "description": "HEXOIN is the utility token powering HexDrop \u2014 a hexagonal merge puzzle game on Telegram built on TON blockchain",
   "name": "HEXOIN",
@@ -26939,6 +26879,24 @@
   ]
  },
  {
+  "address": "0:eded1404f4bf205c31615e8241cccd3153819564f3c0f31fc5c14a98310156db",
+  "description": "These jettons confirm ownership of TVERLOFT staked on JVault",
+  "image": "https://jvault.xyz/media/staking_v2/images/mainnet_TLOFT-USDT.webp",
+  "name": "TLOFT staked on JVault.xyz",
+  "social": [
+   "https://t.me/tverloft",
+   "https://t.me/+X1xtthQXyfhiNTcy",
+   "https://t.me/tverloftbot",
+   "https://dexscreener.com/ton/EQDnY9OB8vss3wtEZ3BgCuDoFopw7wqpE8397yc8RM2CCsEQ",
+   "https://app.ston.fi/swap?chartVisible=false&ft=TON&tt=EQBvfpasf82aAQUkdGZBuAxlcUR3Al7vY1T7ifC6UXAnnhhA&referral_address=UQAlq03heorB3yKmezCnaMVO7fJuiz0PYNqh5rG4i8hFEJHj"
+  ],
+  "symbol": "st-TLOFT-30D",
+  "websites": [
+   "https://tverloft.ru",
+   "https://tverloft.ru/web3/"
+  ]
+ },
+ {
   "address": "0:0e464861ad78acfd7c4b0007f2c53c8d71e3572ed687709e45857c69349f31b0",
   "description": "Token that will be exchanged for bemo $BMO token",
   "image": "https://storage.googleapis.com/milkcreek/tokens/stxp.png",
@@ -27212,6 +27170,11 @@
    "https://t.me/tgusd_official_bot/app",
    "https://torch.finance"
   ]
+ },
+ {
+  "address": "0:59a68c9f29d93a333252dd1f6c6fbcb9ac6bc5ac975147d8ac7d662c0f30d49d",
+  "name": "Telegram Staked Gram",
+  "symbol": "stGram"
  },
  {
   "address": "0:6292ec4e9cc914e173525464026e0e3a964e5df2fba1cc342d70338939c8da22",
