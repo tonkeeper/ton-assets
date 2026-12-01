@@ -1,0 +1,13 @@
+name: HyperProp
+description: HyperProp (HPR) is the native utility token of the HyperProp trading and evaluation ecosystem on TON.
+image: "https://hyperprop-app-production-605fecfb.up.railway.app/assets/hpr-coin.png"
+address: EQCaxnBHGfpc0-EbvFsZhaCxpLkyJrF_oPkIDWIzDl9S-_uu
+symbol: HPR
+decimals: 9
+websites:
+  - "https://hyperprop-app-production-605fecfb.up.railway.app"
+  - "https://t.me/HyperPropBot/app"
+social:
+  - "https://t.me/Hyper_Prop"
+  - "https://t.me/HyperProp_chat"
+  - "https://t.me/HyperProp_Proofs"
