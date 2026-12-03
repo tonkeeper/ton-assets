@@ -1,0 +1,8 @@
+name: Pauza Play
+description: Game token for Pauza, a Telegram mini app with one-minute games.
+address: "0:f9066af768d722a1f96f1126f11861cbbc4cc1c6908ad21ac11c016d03978b3d"
+symbol: PAUZA
+websites:
+  - "https://t.me/pauzagame_bot"
+social:
+  - "https://t.me/PAUZAGAME"
