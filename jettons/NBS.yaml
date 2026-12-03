@@ -1,0 +1,11 @@
+name: NBS
+description: "NBS is the utility and rewards token of the NBS Mining Telegram Mini App. The project provides daily mining-style reward claims, task-based rewards, and referral rewards linked to referred users' mining rewards. NBS is an early-stage community project."
+image: "https://i.postimg.cc/8PgsvTTQ/IMG-20261031-005644-764256x256.png"
+address: "0:56c3b545bb5f3689f0c660d8c3c08552604336d1895cece553a5a8efd21dc3be"
+symbol: NBS
+decimals: 9
+websites:
+  - "https://t.me/NBSMining_bot/App"
+social:
+  - "https://t.me/NBSMining_Official"
+  - "https://x.com/NBSMining"
