@@ -4820,6 +4820,24 @@
   "symbol": "FROMG"
  },
  {
+  "address": "0:138190fe1aa002597c47cfcc3594db2005391cad48b37da32d45f7ccb5f0a055",
+  "decimals": 9,
+  "description": "FROST is the native token of FROST ZONE, a Telegram mining game. Fixed supply of 200,000,000 - mint closed, admin renounced, and 100% of the STON.fi pool liquidity burned forever.",
+  "image": "https://frostzone-app.vercel.app/assets/frost_icon.png",
+  "name": "FROST",
+  "social": [
+   "https://t.me/FrostZone_app",
+   "https://t.me/FrostZoneOfficial",
+   "https://t.me/FrostZonePay",
+   "https://t.me/FrostZoneChat",
+   "https://x.com/FrostZone_app"
+  ],
+  "symbol": "FROST",
+  "websites": [
+   "https://frostzone-app.vercel.app/"
+  ]
+ },
+ {
   "address": "0:351080eb477df380bdb5af00c87c6a3b8781135a279e9ed52f83b8c84fedda3f",
   "description": "FORT is a deflationary token designed to support sustainable growth, reward activity, and strengthen the Forton economy",
   "image": "https://forton.app/fort-logo.png",
