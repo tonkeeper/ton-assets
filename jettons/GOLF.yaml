@@ -1,8 +1,11 @@
 name: Golf Coin
 symbol: GOLF
-description: "The official coin of @Golffff_bot"
-image: "https://gitlab.com/osama-golf-bot-grp/coin-bot/-/raw/main/4-icon.png"
+description: 'The official coin of @Golffff_bot'
+image: 'https://gitlab.com/osama-golf-bot-grp/coin-bot/-/raw/main/4-icon.png'
 decimals: 9
 address: EQBs-kb9_gxEf3nEBX5OhCIgaWIJwikNqaePfNRszexDIczT
+websites:
+  - 'https://osama-coin-bot-x7.onrender.com'
 social:
- - "https://t.me/Golffff_bot"
+  - 'https://t.me/Golffff_bot'
+  - 'https://t.me/CR_SMART26'
