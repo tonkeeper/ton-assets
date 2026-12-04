@@ -1,0 +1,38 @@
+name: Import ARNOLD logo
+on:
+  push:
+    branches:
+      - add-arnold-jetton
+    paths:
+      - .github/workflows/import-arnold-logo.yml
+permissions:
+  contents: write
+jobs:
+  import-logo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: add-arnold-jetton
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Download and verify PNG
+        run: |
+          set -euo pipefail
+          mkdir -p jettons
+          curl -fL --retry 3 --retry-delay 2 'https://i.imgur.com/z1bQUOO.png' -o jettons/ARNOLD.png
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("jettons/ARNOLD.png")
+          data = p.read_bytes()
+          if not data.startswith(b"\x89PNG\r\n\x1a\n"):
+              raise SystemExit("Downloaded file is not a PNG")
+          print(f"Verified PNG: {len(data)} bytes")
+          PY
+      - name: Commit logo to branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jettons/ARNOLD.png
+          git commit -m "Add ARNOLD token logo"
+          git push origin HEAD:add-arnold-jetton
