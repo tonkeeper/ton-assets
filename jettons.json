@@ -12474,6 +12474,20 @@
   ]
  },
  {
+  "address": "0:d5da3c743c784d2f335ea9ff8448eb2812c7d6da8fb2461c5945b1bfa13464d0",
+  "description": "WAG community token on TON, the Telegram mini app.",
+  "image": "https://walhouse.xyz/assets/wag-token.png",
+  "name": "WAG",
+  "social": [
+   "https://t.me/wag_house",
+   "https://x.com/waghouses"
+  ],
+  "symbol": "WAG",
+  "websites": [
+   "https://walhouse.xyz"
+  ]
+ },
+ {
   "address": "0:e61af89164dab2cebe8afd66b7aef9edbc345a1b18d4c504bf648f9faaa38526",
   "description": "Inspired by Where's Waldo",
   "image": "https://waldonton.com/images/07be62d038ecd50c77aad06033bbc6f4.png",
