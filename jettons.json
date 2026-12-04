@@ -2364,6 +2364,22 @@
   ]
  },
  {
+  "address": "0:7f17f5fbdbc17bb3e781595f002354e20234cc77ba2024501d9d010dc4764426",
+  "decimals": 9,
+  "description": "CyberJoule (CKJ) is the currency of CyberKonquest, a strategy PvP game inside Telegram: players crack nodes with their device's computing power, and the nodes they hold produce CKJ. In the game it pays for cards and defenses; players withdraw it to their TON wallet or deposit it back at any time. CKJ is minted when a player withdraws it from the game and burned when it is deposited back.",
+  "image": "https://cyberkonquest.com/ckj.png",
+  "name": "CyberJoule",
+  "social": [
+   "https://t.me/CyberKonquest",
+   "https://x.com/CyberKonquest"
+  ],
+  "symbol": "CKJ",
+  "websites": [
+   "https://cyberkonquest.com",
+   "https://t.me/CyberKonquestBot/join?startapp=tonkeeper"
+  ]
+ },
+ {
   "address": "0:d5e767b48252546bf4049879a324b660726b3f5d94233e6da991cebf5b96ee62",
   "description": "\u041c\u043e\u043d\u0435\u0442\u0430 \u0434\u043b\u044f \u0447\u0435\u0441\u0442\u043d\u043e\u0433\u043e \u0441\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u0430 \u0445\u043e\u043b\u0434\u0435\u0440\u043e\u0432.",
   "image": "https://i.ibb.co/SXKQ6wsY/b7f8749d-b33d-4fe7-a9b1-2d260021f7c9.png",
@@ -4802,6 +4818,24 @@
    "https://x.com/FROMG_TON"
   ],
   "symbol": "FROMG"
+ },
+ {
+  "address": "0:138190fe1aa002597c47cfcc3594db2005391cad48b37da32d45f7ccb5f0a055",
+  "decimals": 9,
+  "description": "FROST is the native token of FROST ZONE, a Telegram mining game. Fixed supply of 200,000,000 - mint closed, admin renounced, and 100% of the STON.fi pool liquidity burned forever.",
+  "image": "https://frostzone-app.vercel.app/assets/frost_icon.png",
+  "name": "FROST",
+  "social": [
+   "https://t.me/FrostZone_app",
+   "https://t.me/FrostZoneOfficial",
+   "https://t.me/FrostZonePay",
+   "https://t.me/FrostZoneChat",
+   "https://x.com/FrostZone_app"
+  ],
+  "symbol": "FROST",
+  "websites": [
+   "https://frostzone-app.vercel.app/"
+  ]
  },
  {
   "address": "0:351080eb477df380bdb5af00c87c6a3b8781135a279e9ed52f83b8c84fedda3f",
@@ -12437,6 +12471,20 @@
   "symbol": "WAAO",
   "websites": [
    "https://www.waao.io"
+  ]
+ },
+ {
+  "address": "0:d5da3c743c784d2f335ea9ff8448eb2812c7d6da8fb2461c5945b1bfa13464d0",
+  "description": "WAG community token on TON, the Telegram mini app.",
+  "image": "https://walhouse.xyz/assets/wag-token.png",
+  "name": "WAG",
+  "social": [
+   "https://t.me/wag_house",
+   "https://x.com/waghouses"
+  ],
+  "symbol": "WAG",
+  "websites": [
+   "https://walhouse.xyz"
   ]
  },
  {
