@@ -1,0 +1,9 @@
+name: "Fishing Trophies"
+description: Catch certificates from the Telegram game Fishing Place. Each NFT is one real catch made in the game (weight, length, place and date), and breed certificates for fish hybrids bred by players. Minted only by the game itself.
+address: EQBeC_yfxmsUvM_KpHN7Kba0qqpoYkEbL3X71-Z220P7wiN2
+websites:
+- "https://fishingplace.app"
+social:
+- "https://t.me/fishing_simulation_channel"
+- "https://t.me/fishing_simulation_bot"
+image: "https://fishingplace.app/nft/collection.png"
