@@ -1,0 +1,11 @@
+name: NOVA
+symbol: NOVA
+address: EQD5tjWQWjP80qDTSywy_V1lz4s0tFD5AulSgrocUipP3j2x
+decimals: 9
+description: "NOVA is an independent community rewards token on TON, designed to reward and grow its community through a Telegram Mini App. It is not affiliated with other tokens using the NOVA ticker."
+image: https://raw.githubusercontent.com/axayshiyal7-ux/NOVA-logo/main/logo.png
+social:
+  - https://t.me/cryptonovaearn
+  - https://t.me/NovaAirdropEarn_bot
+websites:
+  - https://axayshiyal7-ux.github.io/nova-mini-app/
