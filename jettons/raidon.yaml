@@ -1,6 +1,10 @@
 name: RAIDON
 symbol: RAID
-address: "EQDWvciQeyc4pxJ5FW-1i6nPc46qfdiO167pp2CNHdE4SkBV"
+address: EQDWvciQeyc4pxJ5FW-1i6nPc46qfdiO167pp2CNHdE4SkBV
 decimals: 9
-description: "RAIDON official TON token"
-image: "https://raidonofficial.duckdns.org/logo.png"
+description: RAIDON is a community jetton on the TON blockchain.
+image: https://raidonofficial.duckdns.org/logo.png
+websites:
+  - https://raidonofficial.duckdns.org/
+social:
+  - https://t.me/RaidonNews
