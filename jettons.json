@@ -5558,6 +5558,24 @@
   ]
  },
  {
+  "address": "0:8507e3c5bbb32dea43666f6bd4b9d3beeeff8c398c6f4ed2b342c18a24af802c",
+  "description": "True gold on the TON blockchain. 5 billion at launch, no minting, mined in the Gold Gram Telegram app. Every transfer pays a 10% fee: 5% is burned and 5% goes to the holders' fund.",
+  "image": "https://goldgram.app/coin/goldgram-256.png",
+  "name": "GoldGram",
+  "social": [
+   "https://t.me/TheGoldGram",
+   "https://t.me/GoldGramX",
+   "https://t.me/TheGoldGrambot",
+   "https://t.me/GoldGramAgent",
+   "https://x.com/thegoldgram"
+  ],
+  "symbol": "GoldGram",
+  "websites": [
+   "https://goldgram.me",
+   "https://goldgram.app"
+  ]
+ },
+ {
   "address": "0:02f9290a86b2fb374b94c508fed97ca27eb669bb9bab225d4457068b3eb3bfb7",
   "decimals": 9,
   "description": "Gold Nugs is the Dig It rewards token. Play to earn at https://digitgoldgame.com",
@@ -8693,6 +8711,21 @@
    "https://x.com/poolpepehold"
   ],
   "symbol": "PLPP"
+ },
+ {
+  "address": "0:a3d5c40a3855222579363513e20ca92941b18b49f733c88d8398286d3b23653f",
+  "description": "PULSAR (PLSR) is the coin of PULSAR, a mining game on Telegram: https://t.me/PulsarMinerBot",
+  "image": "https://pulsarmining.github.io/mining-app/plsr.png",
+  "name": "PULSAR",
+  "social": [
+   "https://t.me/PulsarMinerNews",
+   "https://t.me/PulsarMinerPayouts",
+   "https://t.me/PulsarMinerChat"
+  ],
+  "symbol": "PLSR",
+  "websites": [
+   "https://t.me/PulsarMinerBot"
+  ]
  },
  {
   "address": "0:9051b314a9c9ba358afa41d7c8977477484dbcc14a685f9d596bad38c7d0526c",
