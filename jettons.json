@@ -10633,6 +10633,22 @@
   ]
  },
  {
+  "address": "0:a10691f362492136051a9750b3ee8244e17192db2048d1b1ee30f006bd208d24",
+  "description": "SWARZ is the token of SWARZ, an idle mining game inside Telegram (t.me/SwarzGameBot). Fixed supply of 1,000,000,000 SWARZ; minting is off and the admin is revoked.",
+  "image": "https://swarz.pages.dev/token/coin-11.png",
+  "name": "SWARZ",
+  "social": [
+   "https://t.me/SwarzGame",
+   "https://t.me/SwarzChat",
+   "https://x.com/swarzgamebot"
+  ],
+  "symbol": "SWARZ",
+  "websites": [
+   "https://swarz.pages.dev",
+   "https://t.me/SwarzGameBot"
+  ]
+ },
+ {
   "address": "0:ae873a40b9f3c5aaf2158ad660f29fcda78f1150f1b6196324bf9265722c6fc1",
   "description": "SYN is the token of Syndicate Miner, a mining game in Telegram on TON. Every SYN is backed by Gram held in an on-chain treasury: the floor price equals the reserve divided by the supply, and the contract never lets it fall. At most 1,000,000 SYN can circulate, issued on a schedule that halves every six months.",
   "image": "https://syndicate-backend-production-c797.up.railway.app/syn/logo.jpg",
