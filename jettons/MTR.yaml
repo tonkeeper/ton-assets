@@ -1,0 +1,12 @@
+name: MTR
+description: MTR is the native token of Auto Machine, a Telegram factory-building game. Build factories, upgrade machines, hire auto workers and trade resources on the in-game exchange.
+image: https://automachine.app/assets/ui/coin.png
+address: EQCcWskxucZAp17-Rju0qd3Si8S8tGSb5l7mvMDOdyw4Xtos
+symbol: MTR
+decimals: 9
+websites:
+  - "https://automachine.app/"
+social:
+  - "https://t.me/AutoMachiine_Bot"
+  - "https://t.me/AutoMachiine"
+  - "https://t.me/AutoMachinepayout"
