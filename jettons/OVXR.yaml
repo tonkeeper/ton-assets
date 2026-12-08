@@ -1,9 +1,10 @@
 name: OrbiVexor
 symbol: OVXR
-address: EQDFfIK4SR8VB2nMocmjlloZt-beM629-ZdD4PASQC_4Sdzg
+address: 0:c57c82b8491f150769cca1c9a3965a19b7e6de33adbdf99743e0f012402ff849
+decimals: 9
 description: OrbiVexor is a TON ecosystem portal and community project.
+image: "https://memecoinworld.onwardbadge128.chatgpt.site/world-emblem.jpg"
 websites:
   - "https://memecoinworld.onwardbadge128.chatgpt.site/"
 social:
   - "https://t.me/OrbiVexor"
-  image: "https://memecoinworld.onwardbadge128.chatgpt.site/world-emblem.jpg"
