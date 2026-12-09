@@ -1,6 +1,7 @@
 name: skebob
 symbol: skebobCOIN
-address: EQDGImrPA5GnZhoRYdT1-8efKZ9zksKwvFLD0hdqLypkiOoj
+address: EQDGImrPA5GnZhoRYdT1-BefKZ9zksKwvFLD0hdqLypk1Ooj
 decimals: 4
 description: "Skebob is a good coin with a great community"
-social: - "https://t.me/skibobCOIN"
+social:
+- "https://t.me/skibobCOIN"
