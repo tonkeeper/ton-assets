@@ -1,0 +1,10 @@
+name: VAYRA
+symbol: VAYRA
+description: VAYRA is the Jetton used by the VAYRA Telegram Mini App on TON Mainnet.
+address: "0:391af64d61eb25b67a8e7262642da50cccf515710d48d7c15f2bc55b9be14530"
+decimals: 8
+image: https://app.vayraairdrop.com/ui/vayra-tonconnect.png
+websites:
+  - https://app.vayraairdrop.com/mini-app
+social:
+  - https://t.me/VayraAirdropBot/vayra
