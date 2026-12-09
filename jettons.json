@@ -14134,6 +14134,11 @@
   "symbol": "BENx"
  },
  {
+  "address": "0:7cfd03e6446592660f8c2704c8a3fdc65742e6241e4e9c560fb89fc83b54fb4c",
+  "name": "BeOne Medicines xStock",
+  "symbol": "BEONEx"
+ },
+ {
   "address": "0:2f112e0f71010f95c6ab5ff5bf9af299992be18a71e0d97591fa56808d129c43",
   "name": "Brookfield Renewable xStock",
   "symbol": "BEPCx"
@@ -14794,6 +14799,11 @@
   "symbol": "CMIx"
  },
  {
+  "address": "0:764fe0b8f8c922d6c33b97d8b9f6200d041d730035d0f58dc6500215e2d2622f",
+  "name": "China Mobile xStock",
+  "symbol": "CMOBIx"
+ },
+ {
   "address": "0:9f4768fc97086936bacdf47ed67e291c3a77341dd3b41705068cdbeea221a704",
   "name": "CMS Energy xStock",
   "symbol": "CMSx"
@@ -14822,6 +14832,11 @@
   "address": "0:8155371ba43c3bb839792e5dee5be1d20097eba65797b8a4636cf9025583a634",
   "name": "Core & Main xStock",
   "symbol": "CNMx"
+ },
+ {
+  "address": "0:c098c5657f80c39decdc601a04f79e4adda4013c586387a63eb56f4a3271c6ed",
+  "name": "CNOOC xStock",
+  "symbol": "CNOOCx"
  },
  {
   "address": "0:7c0af9edf8613182f538bf45e32df4696aada9edb643091fa1b08537cdc58a9b",
@@ -16404,6 +16419,16 @@
   "symbol": "HALx"
  },
  {
+  "address": "0:8b1363983046d39b43f03b70ee40ae5b125d29920424349cb0722836bd7ffc76",
+  "name": "HANMI Semiconductor xStock",
+  "symbol": "HANMSx"
+ },
+ {
+  "address": "0:a4375930e0e6ed67eecc9cc89dd260f9bd1be3396c41b908ca7a1c9b66a1805f",
+  "name": "Hanwha Systems xStock",
+  "symbol": "HANWHAx"
+ },
+ {
   "address": "0:4b53d8df04c17501b2ab4e956c09dc24c3ceca5b5b4930bc9c30bb1ebaef22f4",
   "name": "Hasbro xStock",
   "symbol": "HASx"
@@ -16427,6 +16452,11 @@
   "address": "0:3d6bd895abd54cf3e2aea005e192eefa76921b5c4d8672101ef439c482d67cd3",
   "name": "HCA Healthcare xStock",
   "symbol": "HCAx"
+ },
+ {
+  "address": "0:86b99fbdbd0315893b2ae38112d136c04c62358ba70267c2a89eb2e21a2048dd",
+  "name": "HD Korea Shipbuilding & Offshore Engineering xStock",
+  "symbol": "HDKSOx"
  },
  {
   "address": "0:bfd9349cfada0ab67e69b07e0b158671b5c31712e37110f1fd4485c1c575b8cd",
@@ -16667,6 +16697,11 @@
   "address": "0:faef59bcc1266c5e5799bc51ed1808eb88b43f1c1f7bc72fad8fa069f4720f74",
   "name": "Hexcel xStock",
   "symbol": "HXLx"
+ },
+ {
+  "address": "0:0216e57a1b616d4c14519e76f1ad6c327bffdec3623b32d2762a1976851fec48",
+  "name": "Hyundai Motor xStock",
+  "symbol": "HYUNDx"
  },
  {
   "address": "0:fe0eb4ae70599935ddd7931db207836685646beee99c8006820b65b52336b78a",
@@ -17069,9 +17104,19 @@
   "symbol": "Jx"
  },
  {
+  "address": "0:a570ced859d709a7ac75626977d81408314263d3fdee4d18d5aa770c51510483",
+  "name": "Kakao xStock",
+  "symbol": "KAKAOx"
+ },
+ {
   "address": "0:34b41a600e3f13ae135811cd96ed6ac745816a6e12519fcde3d3fd9d7b219a91",
   "name": "KBC xStock",
   "symbol": "KBCx"
+ },
+ {
+  "address": "0:27f5a42780e5162ca60841f8550e2c2e6ed5398fa59981348917a66f8e0f752f",
+  "name": "Kingboard Laminates xStock",
+  "symbol": "KBLAMx"
  },
  {
   "address": "0:c119788db7a0ae64d5897254003ea1d7b89548af026a443b1298b445047257ef",
@@ -17299,9 +17344,24 @@
   "symbol": "LFUSx"
  },
  {
+  "address": "0:b6a60dc61e7287b07e26e24f10eee95160d47ba122539461b646d66753755563",
+  "name": "LG Chem xStock",
+  "symbol": "LGCHEx"
+ },
+ {
+  "address": "0:6e109acd17195a7693d9cd5a67aaf504736ed168cd9b2e9af6513032404815fd",
+  "name": "LG Electronics xStock",
+  "symbol": "LGELCx"
+ },
+ {
   "address": "0:62517aaca045051c79bcfccb5c156c8ed58f690840f24e98610f76ffdc2075a6",
   "name": "Legal & General xStock",
   "symbol": "LGENx"
+ },
+ {
+  "address": "0:e0526eaf1d0256131a726d00048bc29767da4a0b9923ceed86e5c82f45259226",
+  "name": "LG Energy Solution xStock",
+  "symbol": "LGESLx"
  },
  {
   "address": "0:7544aeda1ca0f523871eed3b9e400a4b3d30ee6bb42dfd42d5e32bebb461df90",
@@ -17312,6 +17372,11 @@
   "address": "0:0f02febd2b2e52776a62b70794efa15d4eb2dd49aa766e1e936958e89640eafe",
   "name": "Labcorp xStock",
   "symbol": "LHx"
+ },
+ {
+  "address": "0:99507e2edf8c4573e7935be77b15e21ff61bd2aabe371143a5af4179e89dbbc3",
+  "name": "Li Auto xStock",
+  "symbol": "LIAUTOx"
  },
  {
   "address": "0:2c74e06d4304eff73679a240821e9ae86afa2fcf85f40c53e552a2f4fb78c7f9",
@@ -17924,6 +17989,11 @@
   "symbol": "Mx"
  },
  {
+  "address": "0:d54cb9560b435c6312886b1e628812b1afeb669bcad329489f3ff325af26d151",
+  "name": "NAVER xStock",
+  "symbol": "NAVERx"
+ },
+ {
   "address": "0:93e212d82784314f53abcf85f5ffe3465a6e76bb470bd3d799c11bdd77ad9234",
   "name": "Nebius xStock",
   "symbol": "NBISx"
@@ -18437,6 +18507,11 @@
   "address": "0:934fe0b9277740fd697771e3b84653effa0b90d6a3c9eaffa825ecb1ad37efaa",
   "name": "PepsiCo xStock",
   "symbol": "PEPx"
+ },
+ {
+  "address": "0:f9f2b186ee53245b978b25d5fb850428ef0a8d738a6d80c4a988089be93c4a04",
+  "name": "PetroChina xStock",
+  "symbol": "PETRCHx"
  },
  {
   "address": "0:b52111031cc4185bf1d40b55b820071a0a682a9f78932715ffbf81c44176d502",
@@ -19364,6 +19439,11 @@
   "symbol": "SKHYx"
  },
  {
+  "address": "0:7709c2cfdfc456b0b105f975b3181b0505056cf7257355062df3b61efad2c0a9",
+  "name": "SK xStock",
+  "symbol": "SKINCx"
+ },
+ {
   "address": "0:ffb10f6447aee2e1669f1e57ce9a3f2d8c926668d4a6d12bfbcb6ff7b7610798",
   "name": "GraniteShares 2x Long SK Hynix Daily ETF xStock",
   "symbol": "SKUUx"
@@ -19399,6 +19479,11 @@
   "symbol": "SMCIx"
  },
  {
+  "address": "0:ef5990052f112c69c39afcdf713fed60f7c2f0b53c413ebfbc1df26a53aa6d5c",
+  "name": "Samsung Electro-Mechanics xStock",
+  "symbol": "SMEMCx"
+ },
+ {
   "address": "0:4ffa2074dc4f3142b5ff139283e472e3f22252c420355a0d41be7ec6686e1c03",
   "name": "The Scotts Miracle Gro xStock",
   "symbol": "SMGx"
@@ -19427,6 +19512,11 @@
   "address": "0:7a993e000bba1f37b1f849bd8111978a626ab51878f2ca15ca23f5f63c5f427b",
   "name": "NuScale Power Corporation xStock",
   "symbol": "SMRx"
+ },
+ {
+  "address": "0:f11a109abe0d7bcf66606fde29d01ad9bf66126280abd034fa06a24b102304b7",
+  "name": "Samsung Electronics xStock",
+  "symbol": "SMSNGx"
  },
  {
   "address": "0:bba96b54a5e94f7a994ac1e34dc0df8bd0d2dc4709a9f201a73abb1938ae9170",
@@ -20727,6 +20817,11 @@
   "address": "0:45cc6f7c22ee2b9ca4366ef75c2c27bcda0423f2202d60b9ea65ccc78b0b4d4f",
   "name": "Woodward xStock",
   "symbol": "WWDx"
+ },
+ {
+  "address": "0:f19c9302f6faa2ea235fce991393ddc597fb80f6771f9ff69cb51f490085c3fd",
+  "name": "WuXi AppTec xStock",
+  "symbol": "WXAPTx"
  },
  {
   "address": "0:0b19ea3f1d649989bb3cc1e6e929ea88acb67c3ee65d94a982fbe9315621941b",
