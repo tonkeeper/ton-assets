@@ -1,0 +1,11 @@
+- name: VEXA
+  description: VEXA Jetton on the TON blockchain
+  image: "https://i.postimg.cc/B6Jxrsmv/file-00000000e06c82089168bfd648cc0f67.png"
+  address: EQCugpB-o1_32TjmX9gaH8zS3yEHQEsZPi8yOgFtqxc3A0pG
+  symbol: VEXA
+  websites:
+    - "https://vexacoin.replit.app/"
+  social:
+    - "https://t.me/VEXA1coin"
+    - "https://t.me/VEXA1coinBOT"
+    - "https://t.me/F110ssBOT"
