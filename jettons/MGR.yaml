@@ -1,0 +1,6 @@
+name: Mini Token
+description: Utility and rewards token for Mini Granja, a Telegram farming game.
+address: "0:945da96a0027ed7c48e7e121711482937b37981c937aa3f8aac4942e294dcaf3"
+symbol: MGR
+decimals: 9
+image: "https://raw.githubusercontent.com/maurioccelli-commits/Granja-server/main/public/mgr-icon.png"
