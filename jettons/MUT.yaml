@@ -1,4 +1,7 @@
 name: Mutagen
-description: "Mutagen (MUT) is the utility token of the Ninja Turtle ecosystem, built on the TON blockchain."
+description: "Mutagen (MUT) is the utility token for Mutagen Ninja Mining, a Telegram mini app built on the TON blockchain."
 address: EQCfGCBMtu_B-3KJ288SQ-Nkky8dcfLLNM4ur1_BnM_W-qID
 symbol: MUT
+decimals: 9
+websites:
+  - "https://mutagen-ninja-mining.vercel.app"
