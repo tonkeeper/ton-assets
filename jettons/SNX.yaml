@@ -1,0 +1,13 @@
+name: StarNex
+description: Ecosystem token of StarNex, a Telegram gaming app on TON. Part of every buy and sell fee is distributed to SNX holders in GRAM.
+image: "https://files.tgstars.uk/jetton-icon.png"
+address: EQCv6SpGEsC97jBYUkX-rPC8FnvPeJkwhydTVRDzY3QnlsNx
+symbol: SNX
+decimals: 9
+websites:
+  - "https://tgstars.uk/"
+social:
+  - "https://t.me/starnexton"
+  - "https://t.me/starnexcommunity"
+  - "https://t.me/lot_tery_bot"
+  - "https://x.com/StarnexTON"
