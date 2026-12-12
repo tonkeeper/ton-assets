@@ -1,11 +1,13 @@
-name: WEFAMILYCan
+name: WEFAMILYCAN
 symbol: WFC
 address: EQCjR0FOCDWcSsdrCNmRwDEARS1XAwdYNhgJ-bE8ZrpINFKX
 decimals: 9
 
-description: WEFAMILYCan (WFC) is a community-driven ecosystem on the TON Blockchain focused on education, business development, international cooperation, and digital participation.
+description: WEFAMILYCAN (WFC) is a community-driven project built on the TON Blockchain, bridging traditional and digital economies through education, business development, and decentralized innovation.
 
-image: "https://raw.githubusercontent.com/WFCWeFamilyCan/Png/refs/heads/main/WeFamilycan.png"
+image: "https://raw.githubusercontent.com/WFCWeFamilyCan/Png/main/WeFamilycan.png"
+
+email: "wfctoken@gmail.com"
 
 websites:
   - "https://wefamilycan.com"
@@ -17,4 +19,3 @@ social:
   - "https://www.youtube.com/@WFCWeFamilyCan"
   - "https://www.facebook.com/FcWefamilycan"
   - "https://www.instagram.com/wefamilycan/"
-  - "mailto:wfctoken@gmail.com"
