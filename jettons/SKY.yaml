@@ -1,0 +1,12 @@
+name: SKY
+description: SKY is the native token of SkyLift, a Telegram mining game. Mine SKY every day, hold SKY to climb 100 levels, complete daily tasks, invite friends and partner your channel.
+image: https://sky-lift-bot.vercel.app/coin_512.png
+address: EQCyb_yZ-wphbhpHyUb18TmeNU8KGczrTe1KR_bxVCfGroyp
+symbol: SKY
+decimals: 9
+websites:
+  - "https://sky-lift-bot.vercel.app/"
+social:
+  - "https://t.me/Sky_Lift_Bot"
+  - "https://t.me/SkyLift_News"
+  - "https://t.me/SkyLift_withdraw"
