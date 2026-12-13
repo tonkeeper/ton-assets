@@ -27466,10 +27466,7 @@
   "websites": [
    "https://chinamtonga.xyz/"
   ]
- }
-
- ,
-  {
+ {
     "address": "0:e4127c34ed25ad83f1960703591ab15eed0ef011fec7b39955dbafccb14728a4",
     "name": "FBDcoin",
     "symbol": "FBD",
@@ -27480,7 +27477,12 @@
       "https://t.me/FBD_io",
       "https://www.tiktok.com/@fbd_io?_r=1&_t=ZS-9C0FWDCBgbk",
       "https://www.instagram.com/fbd_io?jplx=MTRpbnAzZzZ2Z2FpdQ=="
-    ]
-  }
- 
-]
+     },
+ [
+ {
+  "address": "0:466b3908721e331c6994b14f981c74ed0bceb46639806fa18a190a631b9959e2",
+  "description": "GBTC (GBitcoin) is an independent digital initiative built on the GRAM blockchain, focused on establishing a distinct presence in the digital economy through a clear development strategy, a long-term vision, and a commitment to continuous progress",
+  "image": "https://iili.io/oIPd18x.png",
+  "name": "GBitcoin",
+  "symbol": "GBTC"
+ },
