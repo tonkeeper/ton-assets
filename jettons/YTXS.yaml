@@ -1,0 +1,8 @@
+symbol: YTXS
+address: 0:839b95bed7f0182e49c8dabd218e41ab50a2e1e2bc2bf23c5ae9889926f2b7ac
+name: YTXS
+decimals: 9
+description: "YTXS is a fixed-supply TEP-74 jetton on the TON mainnet. Total supply is 10,000,000,000 with 9 decimals; the whole supply was minted at launch and the mint authority is permanently renounced (admin = addr_none), so no further issuance is possible. Token metadata is stored fully on-chain. YTXS/GRAM liquidity is live on STON.fi."
+image: "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/ytxs.png"
+websites:
+  - "https://tonviewer.com/EQCDm5W-1_AYLknI2r0hjkGrUKLh4rwr8jxa6YiZJvK3rFsm"
