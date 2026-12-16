@@ -14534,6 +14534,11 @@
   "symbol": "CBK.DEx"
  },
  {
+  "address": "0:eba1d5b60257585a201df13dedec9fc484282702e7365b88b126f00181d9cc4e",
+  "name": "Cboe Global Markets xStock",
+  "symbol": "CBOEx"
+ },
+ {
   "address": "0:3521a18f7896ac9084bde005157808adf7b47476f027f293998a831f7e5fdc1c",
   "name": "CBRE xStock",
   "symbol": "CBREx"
