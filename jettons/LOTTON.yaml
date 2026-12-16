@@ -1,0 +1,10 @@
+name: "Lotton"
+symbol: "LOTTON"
+address: "EQCrmKTmwZ-QKr1TMCrm2k2Cu-LYcop2Gb-nICc47a48yyAm"
+decimals: 9
+description: "Reward and utility token of Lotton — verifiable on-chain USDT draws on TON powered by the public drand beacon."
+image: "https://lotton.io/app/icon-512.png"
+websites:
+  - "https://lotton.io"
+social:
+  - "https://t.me/lottonio_bot"
