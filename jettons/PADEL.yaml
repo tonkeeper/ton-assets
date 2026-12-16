@@ -1,0 +1,11 @@
+name: "Padel"
+description: "This is Padel AI project coin. We analyzes padel match videos, creates highlights, tracks player stats, and helps players improve."
+image: "https://raw.githubusercontent.com/DriveCoin/padel/refs/heads/main/padelIcon256.png"
+address: "EQCHpAoczO1wIJPJ0f28LYrdyrS2vZGdKRYPpaLXVsmL0qgX"
+symbol: "PADEL"
+decimals: "9"
+websites:
+  - "https://padelco.org"
+social:
+  - "https://t.me/padelco"
+  - "https://x.com/PadelCoinTon"
