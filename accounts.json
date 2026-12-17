@@ -2170,6 +2170,17 @@
   "name": "Tonstakers master"
  },
  {
+  "address": "0:3946b0032c1c0c8a86133db0adf5cffa271dd81d738ba98efc091c597f74012a",
+  "image": "https://playwallet.bot/logo512_512.png",
+  "name": "PlayWallet",
+  "require_memo": true
+ },
+ {
+  "address": "0:4ed63525dc37a4b57f674ed72cd405b70012f0fe165ab81a12d46899352de690",
+  "image": "https://playwallet.bot/logo512_512.png",
+  "name": "PlayWallet Refunds"
+ },
+ {
   "address": "0:014fd182c8323ad026c2e1ceae4b7dc7143c1aa9de8c75d8b0208c3b0974e035",
   "name": "STON.fi DEX"
  },
