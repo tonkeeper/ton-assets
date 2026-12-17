@@ -1,0 +1,12 @@
+name: SKY
+description: SkyLift (SKY) — mine SKY for free in the Telegram bot, hold to climb 100 levels, withdraw from 10,000 SKY.
+image: https://sky-lift-bot.vercel.app/coin_512.png
+address: EQBb0vBBCxmIhTuKkTZsk2BvuY-1HD-p9K8uJjIPq7hd7KsU
+symbol: SKY
+decimals: 9
+websites:
+  - "https://sky-lift-bot.vercel.app"
+social:
+  - "https://t.me/Sky_Lift_Bot"
+  - "https://t.me/SkyLift_News"
+  - "https://t.me/SkyLift_withdraw"
