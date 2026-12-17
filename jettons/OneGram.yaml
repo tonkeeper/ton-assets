@@ -1,0 +1,11 @@
+name: OneGram
+symbol: OneGram
+address: "EQBP-yBoGmImkZmHhTrJz1sXP6-be_5WNLiO8k-rQewN80ED"
+decimals: 9
+description: "OneGram is the reward token of the OneGram Telegram Mini App on TON. Each transfer, including mining payouts and refunds, sends 10% in OneGram to the developer wallet. Burns are manual."
+image: "https://onegram.app/avatar.png"
+websites:
+  - "https://onegram.app"
+social:
+  - "https://t.me/OneGramMiners"
+  - "https://t.me/OneGramMinerBot"
