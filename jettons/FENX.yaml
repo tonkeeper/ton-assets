@@ -1,0 +1,10 @@
+name: FENX
+description: "FENX ($FENX) is a community-driven TON Jetton powering the FENX Observatory ecosystem — featuring daily Telegram mining, 8 progression ranks, referral circles, and zero-fee utility payouts on The Open Network."
+image: "https://solfennec-app-production.up.railway.app/assets/fenx-coin.png"
+address: 0:4b84b8497ec5214e5ccac59ce477fe8c9cc78a6b4fe27f2a22b222d069ffca8b
+symbol: FENX
+decimals: 9
+websites:
+  - "https://t.me/fenxminingbot"
+social:
+  - "https://t.me/fenx_ton"
