@@ -1,0 +1,12 @@
+name: TonKit
+description: "Token of TonKit, a trading wallet in Telegram (@tonkit_app). Launching a token or a group buy bot in TonKit costs 5,000 TONKIT, which are burned. TONKIT bought in TonKit gets 5% cashback in GRAM. Minting is disabled; the developer burned 5,234,747 TONKIT on 12.12.2026."
+image: "https://img.stonks.cash/ef7988a2-ff32-4713-8010-73618df60b8a.jpg"
+address: EQALm0nf0k3NzPBj9RR5W2UbBZ9DUEaIjkDrW4nZUEHtjU9Q
+symbol: TONKIT
+decimals: 9
+websites:
+  - "https://tonkit.devpool.su"
+social:
+  - "https://t.me/tonkit_news"
+  - "https://t.me/tonkit_chat"
+  - "https://t.me/tonkit_app"
