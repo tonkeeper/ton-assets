@@ -14254,6 +14254,11 @@
   "symbol": "BLSHx"
  },
  {
+  "address": "0:e11d2f2c5db183351ab3be8d4c962ee3c501cc8259e1fd553070bcd93e36b4c2",
+  "name": "BitMine Immersion Technologies Series A Perpetual Preferred xStock",
+  "symbol": "BMNPx"
+ },
+ {
   "address": "0:2f2fe596845939d4313376713b7ec916a62a7d105655f094c902365f1b181822",
   "name": "Bitmine xStock",
   "symbol": "BMNRx"
@@ -16124,6 +16129,11 @@
   "symbol": "FTVx"
  },
  {
+  "address": "0:f1a11399c8b07674794c32129d134b0b642b0d3f25139ae2a9d8bf9c59abb772",
+  "name": "Furukawa Electric xStock",
+  "symbol": "FURKWx"
+ },
+ {
   "address": "0:d328f16cd541d5683e95d4f6086a2ec92640070012b1f72d2a78c04f6d6dd432",
   "name": "Forward Industries xStock",
   "symbol": "FWDIx"
@@ -16519,6 +16529,11 @@
   "symbol": "HIMSx"
  },
  {
+  "address": "0:ee9f7af4ee2638076943ceed49a8c93474c668387c2481af4541e0954d81a49d",
+  "name": "Hitachi xStock",
+  "symbol": "HITACHx"
+ },
+ {
   "address": "0:3ac6e362192d27f253d4f7c399600a6758585f21dbdbf619ceb97ec82192dea0",
   "name": "Hong Kong and China Gas xStock",
   "symbol": "HKCGAx"
@@ -16719,9 +16734,19 @@
   "symbol": "IAG.GBx"
  },
  {
+  "address": "0:c796dbae9b3362cb3c052981c5102e08def241b07bd6317c9d4d88bf0adcb8c5",
+  "name": "Iambic Therapeutics xStock",
+  "symbol": "IAMx"
+ },
+ {
   "address": "0:2ec85a94481abebb67988897cd093a66a3e0d5ce3b196b85656eb2a5dc8efeb0",
   "name": "Iberdrola xStock",
   "symbol": "IBEx"
+ },
+ {
+  "address": "0:fea73963b4bf720f1efea37f9b95753f972a10e1b6a2b33bc8ed83bbbdc5b16c",
+  "name": "Ibiden xStock",
+  "symbol": "IBIDENx"
  },
  {
   "address": "0:ff742472439be932c5daeb96c63d41fda1f38cb1ce7f94ef903cbf84fbe83657",
@@ -17704,6 +17729,11 @@
   "symbol": "MINIMAXx"
  },
  {
+  "address": "0:d4a708026f324d3942435aeaa3fbfe2af447afa6ec4a11b59137b35fd2ba0b71",
+  "name": "Mitsubishi Heavy Industries xStock",
+  "symbol": "MITSHIx"
+ },
+ {
   "address": "0:697f74b8155afa2205983d8094668f98cdb5332c9574489450d23b8b3009c70c",
   "name": "Mixue xStock",
   "symbol": "MIXUx"
@@ -17964,6 +17994,16 @@
   "symbol": "MTx"
  },
  {
+  "address": "0:23a6d11b2ee8d7d8b4048fea1856ef0c67c82e4e67dafbc6a4cf5b73782960ed",
+  "name": "Mitsubishi UFJ Financial xStock",
+  "symbol": "MUFGJPx"
+ },
+ {
+  "address": "0:b02a6012ce6e703b3d8a7d7f0bff7f0970247286da6d4b7f955e9ae84976465c",
+  "name": "Murata Manufacturing xStock",
+  "symbol": "MURATAx"
+ },
+ {
   "address": "0:5d76a27c8396c41eac27762ae397456b26f26e6b62bc6c977eadfcd6f2b7aa8f",
   "name": "Murphy USA xStock",
   "symbol": "MUSAx"
@@ -18182,6 +18222,11 @@
   "address": "0:ae6d863d0ab81755a65caef501df1d82cfdaa9b6fd079320ed305a04b7d0ddae",
   "name": "Northern Trust xStock",
   "symbol": "NTRSx"
+ },
+ {
+  "address": "0:02b2c73ecf55ed926848169a1e5c8e493a99d033dd6506d9e67cc95f6a2cd89c",
+  "name": "NTT xStock",
+  "symbol": "NTTJPx"
  },
  {
   "address": "0:fd39ca65d92b66420f09ebbd0e4ec8946003759e7c2887e4d449f101cb25c953",
@@ -18437,6 +18482,11 @@
   "address": "0:2e91b550068168d47056617011d1b38b20c9b3b4a73319f07dca94d2578e5e9b",
   "name": "abrdn Physical Palladium Shares xStock",
   "symbol": "PALLx"
+ },
+ {
+  "address": "0:bb4c37c79917f1f3fdb5cf9d6d1f510757dbf81eca62efa117fe20c93bde07f8",
+  "name": "Panasonic xStock",
+  "symbol": "PANSNCx"
  },
  {
   "address": "0:fc7168fc4ff3b7681a83104b2952e4f37009fa1d9e4554dbf9dd7f881277b753",
@@ -19599,6 +19649,11 @@
   "symbol": "SOFIx"
  },
  {
+  "address": "0:d15ad1836d7be5e4b484b091bd8bda2a09a6b2e832b6fa402258774c6cbcdb38",
+  "name": "SoftBank xStock",
+  "symbol": "SOFTBx"
+ },
+ {
   "address": "0:a92e39f96847594f81deb461358843de4f140f8ab0156e1aa5119dafc57892dc",
   "name": "Solstice Advanced Materials xStock",
   "symbol": "SOLSx"
@@ -20062,6 +20117,11 @@
   "address": "0:d348cbb5b9e66b49193d0d3ef583228da5bc0183692c985990e54a8f70446a78",
   "name": "Toast xStock",
   "symbol": "TOSTx"
+ },
+ {
+  "address": "0:4420b99df76112045b4e349e986b686b2781018fa4d3b2ce80ec2c7de38f9c8a",
+  "name": "Toyota Motor xStock",
+  "symbol": "TOYOTAx"
  },
  {
   "address": "0:066bc40fd57f354ab5ee6a1e085928cacc6c5971f80c2477870cedf15ced49f7",
@@ -20942,6 +21002,11 @@
   "address": "0:02da0a30c982ff224ae9b06d8010e2873745d516c49f28a0281ac55df2e17fd3",
   "name": "Yum Brands xStock",
   "symbol": "YUMx"
+ },
+ {
+  "address": "0:6d13435c792d6039a367f6e85650e81e405ecaee3672a1ffadba6f0dc1f8b160",
+  "name": "Z.AI xStock",
+  "symbol": "Z.AIx"
  },
  {
   "address": "0:08dd256312d3833cd362847305a51cb98524eca1645e4bf7dfe47e259bbaba3f",
