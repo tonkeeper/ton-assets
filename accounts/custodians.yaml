@@ -248,6 +248,9 @@
 - address: "UQDdUoUFrxXG5SBr3Y9smjtUH4DKmK6KUGarP_jeH_XmeM3K"
   name: "Farhad Exchange"
   require_memo: true
+- address: "UQDKytyZihCRa3rRQ8Uhpj80rLP1BL0VroJDXsRzf3hCi9-8"
+  name: "EFEX"
+  require_memo: true
 - address: "UQArbzzaVnw4XwZFSG88ZlpFH1aylp0b5X2G63fGB3qB0aUK"
   name: "BitTime"
   require_memo: true
