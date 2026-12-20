@@ -1,0 +1,11 @@
+name: "Kryston"
+symbol: "KRYS"
+address: "EQB9Xb9_ixLhzbQZaey0aNpqhGgWQh1jc5MtZLSbZkQVOlMh"
+decimals: 9
+description: "Kryston ($KRYS) is the native utility token of the Kryston Ice-Tech Glass mining and crystal evolution Telegram Mini App on TON. Hold $KRYS on-chain to unlock higher prism ranks, boost 24h yields, and qualify for withdrawals."
+image: "https://kryston-app-production.up.railway.app/assets/krys-coin.png"
+websites:
+  - "https://kryston-app-production.up.railway.app"
+social:
+  - "https://t.me/KrystonMining_Bot/app"
+  - "https://t.me/KrystonOfficial"
