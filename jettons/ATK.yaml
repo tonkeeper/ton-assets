@@ -1,4 +1,5 @@
 name: AkTik
+description: "AkTik (ATK) is a jetton on TON. Holders can transfer ATK between compatible TON wallets."
 symbol: ATK
 decimals: 9
 address: "0:40a92a036923ef42a4da68d7c90530947bca985ace1dd2bc6cfa00612e674cfb"
