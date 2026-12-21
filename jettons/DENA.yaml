@@ -1,0 +1,12 @@
+name: Denaric
+symbol: DENA
+address: "0:40ae631d6452aba5f8250af2811efaf7016e21ab1983b0fc5cc3344d9b1a0ce7"
+decimals: 9
+description: DENA is the token for Denaric, a mining crew game on Telegram. Players recruit workers and share each day's DENA rewards with their inviters.
+image: "https://denaric.app/icon.png"
+websites:
+  - "https://denaric.app"
+social:
+  - "https://t.me/denaric_news"
+  - "https://t.me/denaric_community"
+  - "https://x.com/denaric_app"

@@ -176,6 +176,10 @@
   "name": "TON Foundation"
  },
  {
+  "address": "0:eb535d88bbe3179bc6b02c39e09733e6dad2a4ce8ad4767af26cf2e3e8fc4b00",
+  "name": "Gram Foundation"
+ },
+ {
   "address": "0:8bc991cfe177bc7e9721433efa3befd199485a55cffd040a06c89af026b71bcf",
   "name": "Hipo Treasury"
  },
@@ -308,7 +312,7 @@
   "name": "Portals Marketplace"
  },
  {
-  "address": "0:b11bd57b048536a04b8029d45ec3fc74376dc43d1af8156aedceb11ffb7d0a1a",
+  "address": "0:7e1eb9affa42c13c75a50d33b3db049cae2089ba0a80dc6c3048652610851f1a",
   "name": "Thermos"
  },
  {
@@ -2164,6 +2168,17 @@
   "address": "0:bdf3fa8098d129b54b4f73b5bac5d1e1fd91eb054169c3916dfc8ccd536d1000",
   "image": "https://tonstakers.com/jetton/logo.svg",
   "name": "Tonstakers master"
+ },
+ {
+  "address": "0:3946b0032c1c0c8a86133db0adf5cffa271dd81d738ba98efc091c597f74012a",
+  "image": "https://playwallet.bot/logo512_512.png",
+  "name": "PlayWallet",
+  "require_memo": true
+ },
+ {
+  "address": "0:4ed63525dc37a4b57f674ed72cd405b70012f0fe165ab81a12d46899352de690",
+  "image": "https://playwallet.bot/logo512_512.png",
+  "name": "PlayWallet Refunds"
  },
  {
   "address": "0:014fd182c8323ad026c2e1ceae4b7dc7143c1aa9de8c75d8b0208c3b0974e035",
