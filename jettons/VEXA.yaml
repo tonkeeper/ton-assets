@@ -1,17 +1,10 @@
-
 name: VEXA
-
-description: VEXA is a community-driven Jetton on the TON blockchain, focused on building an active ecosystem through community participation, challenges, and rewards.
-
-image: "https://i.postimg.cc/B6Jxrsmv/file-00000000e06c82089168bfd648cc0f67.png"
-
-address: "EQCugpB-o1_32TjmX9gaH8zS3yEHQEsZPi8yOgFtqxc3A0pG"
-
 symbol: VEXA
-
+address: "EQCugpB-o1_32TjmX9gaH8zS3yEHQEsZPi8yOgFtqxc3A0pG"
+description: "VEXA is the reward token of the VEXA ecosystem on TON. Complete tasks, participate in challenges and competitions, and earn VEXA rewards."
+image: "https://i.postimg.cc/prVhmJsd/file-00000000e06c82089168bfd648cc0f67.png"
 websites:
   - "https://vexacoin.replit.app/"
-
 social:
   - "https://t.me/VEXA1coin"
   - "https://t.me/VEXA1coinBOT"
