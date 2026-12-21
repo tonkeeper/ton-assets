@@ -10099,6 +10099,21 @@
   ]
  },
  {
+  "address": "0:25e112ea4dace9c5c1ddd72d205a067d04f813031fd5de6ae91f611fbe936cfc",
+  "description": "SNOW is the reward token of SNOW, a Christmas earn game on Telegram. Play, earn SNOW and withdraw it to your TON wallet.",
+  "image": "https://snowearn.site/brand/snow-coin-512.png",
+  "name": "SNOW",
+  "social": [
+   "https://t.me/SnowEarnOfficialChannel",
+   "https://t.me/SnowEarnOfficialGroup"
+  ],
+  "symbol": "SNOW",
+  "websites": [
+   "https://snowearn.site",
+   "https://t.me/SnowEarnApp/play"
+  ]
+ },
+ {
   "address": "0:e506a188dabe388e99e161f12225a854f1bed9a28de7a35de5e90f47f802096c",
   "description": "The one and only super best cool nice unbelievable and amazing crypto token in the world. All holder are literally gods.",
   "name": "SantaCoin",
@@ -11403,10 +11418,10 @@
   ]
  },
  {
-  "address": "0:ed140aeccf74a27911457b191e1e7577743b646e9d933b5c0f45678ae6644005",
-  "description": "TMK is TONMarket.io\u2019s utility token for rewards, participation, and future staking.",
+  "address": "0:f5aa82013244f2ca6c5b38bfb019bcd62c158ddf569cbb84a2fce6c2eec32cfa",
+  "description": "TMK is TonMarket.io\u2019s utility token for rewards, participation, and future staking.",
   "image": "https://tonmarket.io/logo.png",
-  "name": "TONMarket Token",
+  "name": "TMK",
   "social": [
    "https://t.me/TonMarket_Prediction"
   ],
@@ -21714,11 +21729,6 @@
   "symbol": "ART"
  },
  {
-  "address": "0:8577fd6518da7c97a040d7b2142d933eb3feb25980f3d91751c12a9bb77e5e5c",
-  "name": "Agentic Wallets",
-  "symbol": "AW"
- },
- {
   "address": "0:a3dad6e0a29a58ab0eedfc22dc8f79d99d184e0c840395c1ef2690fb8e5d23a2",
   "name": "Azure",
   "symbol": "AZURE"
@@ -21772,11 +21782,6 @@
   "address": "0:f1443f8d5f4c6db2eda2774b6e7d92ddc4136888a9338c042a061eb9671ab620",
   "name": "Baby Notcoin",
   "symbol": "BBNOT"
- },
- {
-  "address": "0:f9bb6809fddcaa1f422f1016ccc6a47a0cb4a44e81ccfba65db46a1cb22a896e",
-  "name": "black cherry",
-  "symbol": "BCHERRY"
  },
  {
   "address": "0:2d62f45d3f29bf54fe372424e169fcd38631b3f0e55b1a7cbfc1359a69e97aef",
@@ -22294,19 +22299,9 @@
   "symbol": "ENFT"
  },
  {
-  "address": "0:4be7c707fc67c785f768a4f7dc016e7d7499903e2646faaa2478998bdd5e1c8a",
-  "name": "Emoji Stake",
-  "symbol": "ES"
- },
- {
   "address": "0:3ad10c34748a5da67916cfbc023de6fcf3b57447fee8ea5ef49096e52cae7784",
   "name": "ex TON",
   "symbol": "EXTON"
- },
- {
-  "address": "0:92f7803fecf6d24db86b35900687a138af2ad1a645a1337784d6cb3479737651",
-  "name": "Exit",
-  "symbol": "Exit"
  },
  {
   "address": "0:eba6fc79fafa071aeef5eda28432c33c864ebb169287e9750f59dba8d2aa99ce",
@@ -22504,11 +22499,6 @@
   "symbol": "GRAND"
  },
  {
-  "address": "0:714b940b57df65eeacc6129133d795a79f2eae088c7a66fde7fc8aed22346036",
-  "name": "Mr Greene",
-  "symbol": "GREENE"
- },
- {
   "address": "0:b8ef4f77a17e5785bd31ba4da50abd91852f2b8febee97ad6ee16d941f939198",
   "name": "Grm",
   "symbol": "GRM"
@@ -22662,11 +22652,6 @@
   "address": "0:80e1ad1f8b908290aa307d954049839c6b3f6726185623b0e28d4dafb2887230",
   "name": "JogjaTON",
   "symbol": "JOG"
- },
- {
-  "address": "0:798ea1e8c59f1a8997739df55be0046bafbb014849d37595e628336ee5338826",
-  "name": "JOOBI",
-  "symbol": "JOOBI"
  },
  {
   "address": "0:264f6d90d9a3f22de4cf9a4cdb082d280e83ac2f14e349b4765ef5a5b5be3d16",
@@ -23424,11 +23409,6 @@
   "symbol": "RETRUMP"
  },
  {
-  "address": "0:3178234f2e54b7c8b7ad9c5777e09b61c537c69ba0763e40857e5369c3d4a0e4",
-  "name": "REX",
-  "symbol": "REX"
- },
- {
   "address": "0:3afe1b0df89dcc98b6a824f31437e83688de1f1bb487b13403969b89ef22640a",
   "name": "Rio Global Invest Club",
   "symbol": "RIC"
@@ -23532,11 +23512,6 @@
   "address": "0:db8aa9762abf6d1d37de0d19abe6c3878cd5c5921a66de9930aba36b98e9c88a",
   "name": "Tony Tontana",
   "symbol": "SCAR"
- },
- {
-  "address": "0:4a0ff8cac3d697f98305e3c2232065d2b6e72b64e1546cbbf13281c266bb3b9f",
-  "name": "Scuffy",
-  "symbol": "SCUFFY"
  },
  {
   "address": "0:2dc2608849eb55de771945bd500e21dc6d281fa3e637efeccf2fa36179d18719",
@@ -23934,11 +23909,6 @@
   "symbol": "TONSCAM"
  },
  {
-  "address": "0:e83c2004242e0d3c190635af4dfbccdf3ac403a410a321ee9b6f394f22822a5d",
-  "name": "TONSKI",
-  "symbol": "TONSKI"
- },
- {
   "address": "0:0ea7f189bd775ff8a3b2af3c1757951fd0fcdbb1ce505cb44fc0f73a763d589e",
   "name": "Tony McDuck",
   "symbol": "TONY"
@@ -24069,11 +24039,6 @@
   "symbol": "Trencher"
  },
  {
-  "address": "0:ad989ac0a8b3b9b7bcc8556f8e465ef1f6ceb6428659e449a9183a47fcb234ee",
-  "name": "Ton Ton Ton Sahur",
-  "symbol": "TripleTon"
- },
- {
   "address": "0:7695bb76b3f8dd516dcea1421befef51a0ad947865e6802ec19cec202ba3ff25",
   "name": "UNICORN",
   "symbol": "UNIC"
@@ -24171,11 +24136,6 @@
  {
   "address": "0:dd0a16bf2be67dee52a5e7df4ed060c0b74a72d9952ea27b385ae7fce6daba35",
   "name": "Du Rove\u2019s Wall",
-  "symbol": "WALL"
- },
- {
-  "address": "0:8303360ca7c202b97389c200022e1c0a47dab33e1ad8bd5b3c9af301f762860c",
-  "name": "VTONTAKTE",
   "symbol": "WALL"
  },
  {
@@ -24467,11 +24427,6 @@
   "address": "0:e597ba8665e0ed04daec57d275107361b4b60e397f53bb2dfc6c2ada3cbda120",
   "name": "\u8001\u5b50",
   "symbol": "\u8001\u5b50"
- },
- {
-  "address": "0:c10d5cd47e6b52d4c46548f4870c64e5c14a12b93418054ece7fee26315e3707",
-  "name": "\u9e2d\u9e2d Token",
-  "symbol": "\u9e2d\u9e2d"
  },
  {
   "address": "0:e119110357de400343a670b3507ce9cd23049995fe5dd6b7c07cf96ac46492e5",
