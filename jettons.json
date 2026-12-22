@@ -21634,11 +21634,6 @@
   "symbol": "3CATS"
  },
  {
-  "address": "0:11a1656e1903656c6275a5635e469000cc8db902fffa35fde4c3a6a410b3cfc5",
-  "name": "5TON",
-  "symbol": "5TON"
- },
- {
   "address": "0:d3061b39da35c0f52ecfdf1b92bc2a21818a9b92541d2502d0f7c03736577b40",
   "name": "SIXSEVEN",
   "symbol": "67"
@@ -21732,11 +21727,6 @@
   "address": "0:a3dad6e0a29a58ab0eedfc22dc8f79d99d184e0c840395c1ef2690fb8e5d23a2",
   "name": "Azure",
   "symbol": "AZURE"
- },
- {
-  "address": "0:6b13f8073488178981e8031b45305780d3bc4db585a959cedbaa48108784be6d",
-  "name": "Acton",
-  "symbol": "Acton"
  },
  {
   "address": "0:160f2c40452977a25d86d5130b3307a9af7bfa4deaf996cde388096178ab2182",
@@ -22739,11 +22729,6 @@
   "symbol": "LEDO"
  },
  {
-  "address": "0:35f6810b89fc5c016bd1e5ae1d20f426238be0f6583b8dc323986862f3ccaecc",
-  "name": "LEOPOLD",
-  "symbol": "LEOPOLD"
- },
- {
   "address": "0:39f86edd8c5f3a91096ca6712ee112361cdfb382ef350dc13f6a9d32b80f387d",
   "name": "CAT LESHA",
   "symbol": "LESHA"
@@ -22922,11 +22907,6 @@
   "address": "0:ef2d322b96fb09cd51113037f1fbae0afe286df1d7a3aff38563b11af99e661a",
   "name": "Mr. MeMe",
   "symbol": "MMM"
- },
- {
-  "address": "0:d9cab9fdf7b7dc7250ed5634651bb07d10907fcc3e2b6bbe8964915140b1d468",
-  "name": "Monk",
-  "symbol": "MONK"
  },
  {
   "address": "0:7ae10db5f371fd5eab2b47d87ab55f37027465157f3a30959108c425b20414db",
@@ -24009,16 +23989,6 @@
   "symbol": "TYVM"
  },
  {
-  "address": "0:f4d53c04d69958a582af47058e2f0033cc025a0cac290766d1de77e0fb090927",
-  "name": "Teleclaw",
-  "symbol": "Teleclaw"
- },
- {
-  "address": "0:55deb55e94c3b9b6cdb9b9b283a2407bcd48ff7aa7074c901b7c8bd961586090",
-  "name": "TGFoundation",
-  "symbol": "Telegram"
- },
- {
   "address": "0:16cbd75da90260c2d091f87e10b0f388719b2be793be3ba788e2c663dbc756ce",
   "name": "Ton Doge Coin",
   "symbol": "TonDoge"
@@ -24032,11 +24002,6 @@
   "address": "0:8719fb83fa3e34cba2b14e6c820b8ba5b6ecf42b73c4be0467afc532746b60fc",
   "name": "Tonio",
   "symbol": "Tonio"
- },
- {
-  "address": "0:de595f3fe390f831caec82340fa3afff1662f6f4b6fbbd6e68605aa2842066a7",
-  "name": "Trencher",
-  "symbol": "Trencher"
  },
  {
   "address": "0:7695bb76b3f8dd516dcea1421befef51a0ad947865e6802ec19cec202ba3ff25",
@@ -24264,11 +24229,6 @@
   "symbol": "eTON"
  },
  {
-  "address": "0:f5d50e913e6782006eb7669e7ad5c070ae981f6b31f2dc8c1e46a17e76f20d53",
-  "name": "giga horse",
-  "symbol": "gigahorse"
- },
- {
   "address": "0:1e7efbd8cbc6914c981bb12a6bc1620100a3ddfc04dc4c1528df4458907c25d4",
   "name": "00 Token",
   "symbol": "j00"
@@ -24422,11 +24382,6 @@
   "address": "0:2652d2278ec66d9c946988e3b21e89898879add8b4daaedd358a0324d148e395",
   "name": "\u0628\u0627\u0641\u0644 \u062f\u0648\u0631\u0648\u0641",
   "symbol": "\u0628\u0627\u0641\u0644 \u062f\u0648\u0631\u0648\u0641"
- },
- {
-  "address": "0:e597ba8665e0ed04daec57d275107361b4b60e397f53bb2dfc6c2ada3cbda120",
-  "name": "\u8001\u5b50",
-  "symbol": "\u8001\u5b50"
  },
  {
   "address": "0:e119110357de400343a670b3507ce9cd23049995fe5dd6b7c07cf96ac46492e5",
