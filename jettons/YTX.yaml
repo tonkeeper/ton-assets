@@ -5,4 +5,5 @@ decimals: 9
 description: "YTX is a fixed-supply TEP-74 jetton on the TON mainnet, used for YTX Pay. Total supply is 1,000,000,000 with 9 decimals; the whole supply was minted at launch and the mint authority is permanently renounced (admin = addr_none), so no further issuance is possible."
 image: "https://raw.githubusercontent.com/ygg8689/ytx-assets/main/ytx.png"
 social:
+  - "https://t.me/+lc9uycXdLMFlNjY1"
   - "https://t.me/YGyg12345678"
