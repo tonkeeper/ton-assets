@@ -1,0 +1,11 @@
+name: Dragon DeFi DxB
+description: "DxB is the game token of Dragon DeFi on TON. It powers dragon packages, daily energy feeds, and the player-to-player Dragon Marketplace."
+image: "https://play.dragonfi.eu/logo-emblem.png"
+address: "0:2e2c9fde5df9cd09f1700b7550ddfd1bf1c5dbe9f4a376770ffd8b45d2d1d14b"
+symbol: DxB
+decimals: 9
+websites:
+  - "https://play.dragonfi.eu"
+  - "https://play.dragonfi.eu/dapp/token"
+social:
+  - "https://t.me/DragonFiTreasureBot"
