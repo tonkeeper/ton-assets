@@ -1,0 +1,24 @@
+- name: zymRU
+  symbol: zymRU
+  address: EQAWaVlTJoeHWB9wkH_meH0IVYLLXdiNx-HyNGnLAICgdY4o
+  decimals: 6
+  description: "zymRU is the settlement token of zymFi, a tokenization platform on TON running pilots with institutional-grade partners. Investors use zymRU to buy, trade and receive payouts on the tokenized assets issued on zymFi."
+  image: "https://s3.zymfi.com/jettons/zymRU.png"
+  websites:
+    - "https://zymfi.com"
+    - "https://app.zymfi.com"
+  social:
+    - "https://t.me/zymFi_channel"
+    - "https://t.me/zymFi_chat"
+- name: xceeder-2
+  symbol: xceeder-2
+  address: EQAW291NFL-aI-9_BjaRYB8X-qNy7amszP0LKdvJFHgvTCKy
+  decimals: 9
+  description: "xceeder-2 is a corporate debt token of Xceeder Holding F.Z.E., issued on zymFi, a tokenization platform on TON running pilots with institutional-grade partners. Face value 1,000 zymRU. Circulation period: 26 November to 24 December 2026. Principal and interest are paid in zymRU at maturity."
+  image: "https://s3.zymfi.com/jettons/xceeder-primary.png"
+  websites:
+    - "https://zymfi.com"
+    - "https://app.zymfi.com"
+  social:
+    - "https://t.me/zymFi_channel"
+    - "https://t.me/zymFi_chat"

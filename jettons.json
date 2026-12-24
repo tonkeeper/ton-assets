@@ -27573,6 +27573,38 @@
   "symbol": "ZAZU"
  },
  {
+  "address": "0:16695953268787581f70907fe6787d085582cb5dd88dc7e1f23469cb0080a075",
+  "decimals": 6,
+  "description": "zymRU is the settlement token of zymFi, a tokenization platform on TON running pilots with institutional-grade partners. Investors use zymRU to buy, trade and receive payouts on the tokenized assets issued on zymFi.",
+  "image": "https://s3.zymfi.com/jettons/zymRU.png",
+  "name": "zymRU",
+  "social": [
+   "https://t.me/zymFi_channel",
+   "https://t.me/zymFi_chat"
+  ],
+  "symbol": "zymRU",
+  "websites": [
+   "https://zymfi.com",
+   "https://app.zymfi.com"
+  ]
+ },
+ {
+  "address": "0:16dbdd4d14bf9a23ef7f063691601f17faa372eda9acccfd0b29dbc914782f4c",
+  "decimals": 9,
+  "description": "xceeder-2 is a corporate debt token of Xceeder Holding F.Z.E., issued on zymFi, a tokenization platform on TON running pilots with institutional-grade partners. Face value 1,000 zymRU. Circulation period: 26 November to 24 December 2026. Principal and interest are paid in zymRU at maturity.",
+  "image": "https://s3.zymfi.com/jettons/xceeder-primary.png",
+  "name": "xceeder-2",
+  "social": [
+   "https://t.me/zymFi_channel",
+   "https://t.me/zymFi_chat"
+  ],
+  "symbol": "xceeder-2",
+  "websites": [
+   "https://zymfi.com",
+   "https://app.zymfi.com"
+  ]
+ },
+ {
   "address": "0:0e80bb061f112ded2c2e90c3009ddafc89150ddfcb4b9acc3e7df313e61b8cf4",
   "description": "https://vt.tiktok.com/ZS9PNtMn2 @alexandercex",
   "image": "ipfs://QmPADRy4vJrAiHiJWofjuHFPcU1SLEYmsdBK2KtxwTapr1",
