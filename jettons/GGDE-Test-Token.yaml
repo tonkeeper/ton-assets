@@ -1,0 +1,13 @@
+name: "GGDE Test Token (MUSDT)"
+symbol: GGDE
+address: EQAYynud_VDeRMHXKWzVTqhdbJWv7wxlRWIAhlVBe2nN8hq0
+decimals: 9
+description: >-
+  Public test only. No monetary value or redemption. MUSDT is a mock asset.
+  50% buy burn, 10% sell burn except exempt wallets. Pool minimum is before burn.
+  Transferred LP exits may burn 50% of GGDE.
+image: "https://app.ggde.cc/assets/tonconnect-icon-180.png"
+websites:
+  - "https://app.ggde.cc/"
+social:
+  - "https://t.me/GGDETestBot"
