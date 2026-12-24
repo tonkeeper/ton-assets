@@ -1,0 +1,10 @@
+name: My Trade Agents
+description: "MTA is the community token of MyTradeAgents, an app with AI trade agents, market signals and a paper-trading demo on TON. Fixed supply of 50,000,000 MTA: minting is revoked and 50% of the DeDust pool liquidity is permanently locked."
+image: "https://raw.githubusercontent.com/Robert692x/Algo-Terminal.doc/278feb8771b329df3cd667748fb6d6ee6bb31da1/assets/token/mta.png"
+address: EQBKwJkvc2BEgqYWL2VE6V8Ei1mttZKFItbyx_v0SmWdLLtt
+symbol: MTA
+websites:
+  - "https://mytradeagents.dev"
+social:
+  - "https://t.me/mytradeagents"
+  - "https://t.me/MyTradeAgents_bot"
