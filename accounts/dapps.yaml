@@ -12,3 +12,9 @@
   name: "PlayWallet Refunds"
   image: "https://playwallet.bot/logo512_512.png"
   
+- address: "EQD58qThgh0R_mL32L-Eawopuim-pASGnwDCSzUgFufqjTfr"
+  name: "stargate.zone: Bridge"
+  image: "https://stargate.zone/logo-512.png"
+- address: "EQDVvx1Gs3SP2I9uOoL3VMAW2WCOX_xAGx7JHl_tizQrphvL"
+  name: "stargate.zone: DEX Router"
+  image: "https://stargate.zone/logo-512.png"
