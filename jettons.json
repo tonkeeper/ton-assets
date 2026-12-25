@@ -9639,6 +9639,19 @@
   ]
  },
  {
+  "address": "0:290b0668bde7ba746f0e1205e7a9eb66c0b26e39ac56385b7729c7c042e08e6452cd",
+  "description": "RewZo is a TON-based ecosystem with approximately 75000 users.",
+  "name": "RewZo",
+  "social": [
+   "https://t.me/RewZoCommunity",
+   "https://t.me/RewzoBot"
+  ],
+  "symbol": "RWZ",
+  "websites": [
+   "https://dyor.io/ru/token/EQApCwZovee6dG8OEgXnqetmwLJuOaxWOFt3KcfAQuCOZFLN"
+  ]
+ },
+ {
   "address": "0:8e38d22a180b4e13a06937345fde38cfea103bec227f6824e646d4d6c16401e6",
   "decimals": 9,
   "description": "Rhiza Coin (#RZC) is the native utility and governance token of the RhizaCore ecosystem, a self-custody wallet on Gram.",
