@@ -1,0 +1,11 @@
+name: BitNova
+symbol: BNVA
+description: BitNova (BNVA) is a Jetton on TON. Mine 0.30/h. Halving every 2 years like Bitcoin.
+address: EQD2ukoIwg6w4HkNgyQxZgXfZEzBdsy3-u93WWtC3ikv3V6w
+decimals: 9
+image: https://bitnovatoken-ten.vercel.app/icon-512.png
+websites:
+    - https://bitnovatoken-ten.vercel.app/
+social:
+    - https://t.me/bitnovatoken
+    - https://x.com/bitnovatoken
