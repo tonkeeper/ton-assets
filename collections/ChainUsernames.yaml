@@ -1,0 +1,10 @@
+name: "Chain Usernames"
+description: "Wallet names on TON as NFTs. yourname.chainusernames.ton points to the owner's wallet through TON DNS. Independent project, not affiliated with Telegram; these are not Telegram usernames."
+image: "https://chainusernames.com/logo.png"
+address: "EQArrM18jgEoQROcqiZn7xU-VfeeBxW1PL_UtYsijjEYJibl"
+websites:
+  - "https://chainusernames.com"
+social:
+  - "https://t.me/chainusernames"
+  - "https://t.me/chainusernames_bot"
+  - "https://x.com/chainusernames"
