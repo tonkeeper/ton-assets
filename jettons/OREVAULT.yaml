@@ -1,0 +1,13 @@
+name: Orevault
+description: "Orevault is a mining app for earning ORE tokens. Learn more at https://orevault.top and join our community at https://t.me/OreVault_Official"
+image: "https://orevault.top/logo.jpg"
+address: EQCGpqj4Hi_ru4zkCN__NqzPdCpkd5AFWylAJ_RbHmxvzSPS
+symbol: ORE
+decimals: 9
+websites:
+  - "https://orevault.top"
+  - "https://app.ston.fi/pools/EQDDyD_hANORgpbRrHcpTLi3Skzp9_ppmZgeL9-bDQQePfgL"
+social:
+  - "https://t.me/OreVault_Official"
+  - "https://t.me/OreVaultMiningBot"
+  - "https://t.me/OreVault_Community"
