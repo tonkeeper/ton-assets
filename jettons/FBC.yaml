@@ -1,0 +1,9 @@
+
+name: FreeBallCoin
+symbol: FBC
+address: "0:d58951b0ea14c9011ef19eec80d9f8b283dac44881ce2f7dba22c1ec424d560a"
+decimals: 9
+description: "FreeBallCoin is a football-themed token designed for the FreeBallCoin ecosystem. No promise of financial return or clinical benefit."
+image: "https://www.freeballcoin.com/fbc/metadata/v1/logo-fab1bda74da9c3cc.webp"
+websites:
+  - "https://www.freeballcoin.com"
