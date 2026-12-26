@@ -11,7 +11,6 @@
 - address: "UQBO1jUl3DektX9nTtcs1AW3ABLw_hZauBoS1GiZNS3mkAfk"
   name: "PlayWallet Refunds"
   image: "https://playwallet.bot/logo512_512.png"
-
 - address: "UQCGLAZ5pOSBZuwiGkvO6nvah3cNz_hY3KjdC9Zh757KqT5w"
   name: "Peyvand Apps"
   require_memo: true
