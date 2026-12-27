@@ -1,0 +1,13 @@
+name: "Woof Company"
+description: "WOOF is the token of Woof Company, a dog mining mini app in Telegram on TON. Members earn WOOF in the app and withdraw it on-chain to their own TON wallet."
+image: "https://app.woofcompany.xyz/assets/icon-512.png"
+address: EQCmorMHkxMjaxM_zA0G8eaZiQPKIkZJ7fUdAtajN9yhCH0E
+symbol: WOOF
+decimals: 9
+websites:
+  - "https://woofcompany.xyz"
+  - "https://app.woofcompany.xyz"
+social:
+  - "https://t.me/WoofCompany"
+  - "https://t.me/WoofPayout"
+  - "https://t.me/WoofCompanyBot"
