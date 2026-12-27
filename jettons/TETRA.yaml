@@ -1,0 +1,11 @@
+name: "TetraCoin"
+symbol: "TETRA"
+address: "EQA4aj9C4uvBkHrDzyNZqVINs7EuJbPAnDHcwFN6O6pFsZzX"
+description: "TETRA is the coin of Tetra Tap, a Telegram game on TON. Supply is fixed at 100 million, withdrawals carry a 20% burn fee, and TETRA trades on STON.fi."
+image: "https://raw.githubusercontent.com/Aliop01/tetra-assets/main/logo-512.png"
+social:
+  - "https://t.me/TETRACOIN1"
+  - "https://x.com/TetraCoin01"
+  - "https://www.instagram.com/tetracoin01/"
+websites:
+  - "https://www.tetracoin.dpdns.org"
