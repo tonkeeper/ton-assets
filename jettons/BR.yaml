@@ -1,6 +1,10 @@
-
 name: "BrickRush"
 description: "BrickRush ecosystem token on TON"
-image: https://i.ibb.co.com/S2Fjs4T/brickrush-jetton-logo-512.png
+image: "https://i.ibb.co.com/S2Fjs4T/brickrush-jetton-logo-512.png"
 address: EQBOyuFq8mHsvw4jz4K5jFEQT49ppgFS7CE7IzZoRdE3sF4i
 symbol: "BR"
+websites:
+  - "https://brickrush.fun"
+social:
+  - "https://t.me/BrickRushBall"
+  - "https://x.com/BrickRushBall"
