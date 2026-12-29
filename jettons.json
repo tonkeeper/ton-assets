@@ -9988,6 +9988,21 @@
   "symbol": "SHWRM"
  },
  {
+  "address": "0:37248fc4db007ad7133207409b6e3b56e01f9f7ded36064911146ba29dd0b522",
+  "description": "SIGNAL (SIG) is the Signal Coin project's utility token on TON. GramVPN uses the SIG balance in a linked wallet to determine eligibility for unlimited access.",
+  "image": "https://signal-coin.xyz/sig-logo.jpg",
+  "name": "SIGNAL",
+  "social": [
+   "https://t.me/SignalNewsX",
+   "https://t.me/pumprdr_chat",
+   "https://x.com/signalhqnews"
+  ],
+  "symbol": "SIG",
+  "websites": [
+   "https://signal-coin.xyz/"
+  ]
+ },
+ {
   "address": "0:59d72bbeacaefed8e69efe071029bdb0ab0e0714182b6e9df93598d033c52c2e",
   "description": "The SINERIZE token is part of a design community that brings together professionals to deliver creative solutions of any complexity. With us, you gain access not just to design services, but to a powerful ecosystem of experts where every element of your project is refined to perfection",
   "image": "https://cdn.blum.codes/e3eb7c43-bc8d-4336-9362-9b9bb4d3a9c5/a078333c-b3f3-45fd-a1e2-d8ee97c2b497",
