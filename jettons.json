@@ -552,7 +552,7 @@
   ]
  },
  {
-  "address": "0:cd4aab1f3520d77421215350d92207d9524b5bc7721f329c56dc6adef5540f0b",
+  "address": "0:f57ea127315fa85fd9da54c353fd6e6f5c94a0cdd7c9415496dc13bef96a4b2b",
   "description": "Crazy narrative that have never been deployed before, it's literally Durov's BIO on VKontakte he put after VK was seized from him.  \u9053\u5fb7\u7d93",
   "image": "https://i.ibb.co/9mfGwJRJ/photo-2026-05-08-00-00-03.jpg",
   "name": "\u9053\u5fb7\u7d93",
@@ -3461,7 +3461,7 @@
   "symbol": "DUCK"
  },
  {
-  "address": "0:524b69d2b8efaf632f20d6480261503b322e21a5865a51bc06d592117ff28147",
+  "address": "0:1a1107e4a02f57bcbf519254ca2cc300f86cfd7d362e3d3ffb64844f3c73cd7f",
   "description": "DURIKOVICH is a meme coin inspired by Pavel Durov musical alter ego. Under this persona, he shares his original music compositions through his personal Telegram channel",
   "image": "https://i.ibb.co/NdgnGMpr/Durik.png",
   "name": "DURIKOVICH",
@@ -7730,7 +7730,7 @@
   "symbol": "MRSL"
  },
  {
-  "address": "0:ee1a0a9953bfc012088ec047be69ba3321e7eea1a8ab4d62cec9dedcfdff0687",
+  "address": "0:3fb914f75f4559987c8af65dd6cc097d877dce2e5b5d86cddec60c4dc68ae64e",
   "description": "based on the post by Durov \"https://t.me/durov/482\"",
   "image": "https://cdn.dexscreener.com/cms/images/1WQ1hE3OJZ-Yc9sC?width=800&height=800&fit=crop&quality=100&format=png",
   "name": "Make TON Great Again",
@@ -22452,6 +22452,11 @@
   "symbol": "GH"
  },
  {
+  "address": "0:262a29e0167984257761c341ef47e96784fe04bb8fc124ef986e434c9b12d3c2",
+  "name": "Ghost on TON",
+  "symbol": "GHOST"
+ },
+ {
   "address": "0:0ef4754f730ba1898c253816ac9d90fc877c87f6611600889cc0d361e09d2121",
   "name": "Durov Girls",
   "symbol": "GIRLS"
@@ -22830,6 +22835,11 @@
   "address": "0:741ce947015e65f7becd4c3df7ce483339a9f82010580af9832e30dff41d485f",
   "name": "Commander",
   "symbol": "MANDER"
+ },
+ {
+  "address": "0:26a527b6714e098623dd2fe44af1a8e620568ea4808e170257ce1848652062ba",
+  "name": "Steve Yun's Dog",
+  "symbol": "MANGO"
  },
  {
   "address": "0:63130f9239ef325769086c65591abb0fa4b4da6a800e13cec219723671ae1777",
@@ -24030,6 +24040,11 @@
   "address": "0:8719fb83fa3e34cba2b14e6c820b8ba5b6ecf42b73c4be0467afc532746b60fc",
   "name": "Tonio",
   "symbol": "Tonio"
+ },
+ {
+  "address": "0:26210bbf39fcef2190aab62ef3a9ae21f62c845f910cef2bca9e0275bd4e897b",
+  "name": "Ubaidullah",
+  "symbol": "UBD"
  },
  {
   "address": "0:7695bb76b3f8dd516dcea1421befef51a0ad947865e6802ec19cec202ba3ff25",

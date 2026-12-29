@@ -502,6 +502,9 @@
 - address: 0:1807ab429dc9efb20b06c63b45129d72e8ac3f721e1ae6e73a9e00082c468f38
   name: GiftHub
   symbol: GH
+- address: 0:262a29e0167984257761c341ef47e96784fe04bb8fc124ef986e434c9b12d3c2
+  name: Ghost on TON
+  symbol: GHOST
 - address: 0:0ef4754f730ba1898c253816ac9d90fc877c87f6611600889cc0d361e09d2121
   name: Durov Girls
   symbol: GIRLS
@@ -730,6 +733,9 @@
 - address: 0:741ce947015e65f7becd4c3df7ce483339a9f82010580af9832e30dff41d485f
   name: Commander
   symbol: MANDER
+- address: 0:26a527b6714e098623dd2fe44af1a8e620568ea4808e170257ce1848652062ba
+  name: Steve Yun's Dog
+  symbol: MANGO
 - address: 0:63130f9239ef325769086c65591abb0fa4b4da6a800e13cec219723671ae1777
   name: Margaritis
   symbol: MARGA
@@ -1451,6 +1457,9 @@
 - address: 0:8719fb83fa3e34cba2b14e6c820b8ba5b6ecf42b73c4be0467afc532746b60fc
   name: Tonio
   symbol: Tonio
+- address: 0:26210bbf39fcef2190aab62ef3a9ae21f62c845f910cef2bca9e0275bd4e897b
+  name: Ubaidullah
+  symbol: UBD
 - address: 0:7695bb76b3f8dd516dcea1421befef51a0ad947865e6802ec19cec202ba3ff25
   name: UNICORN
   symbol: UNIC
