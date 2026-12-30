@@ -1,4 +1,5 @@
 name: EU SOU O REI
 description: Token digital EU SOU O REI na blockchain TON.
-address: EQDKmBm-8XtdadZ1QtFgtevP3zcFpNQL8X00-5_1DrNEsznh
+address: "EQDKmBm-8XtdadZ1QtFgtevP3zcFpNQL8X00-5_1DrNEsznh"
 symbol: REI
+decimals: 9
