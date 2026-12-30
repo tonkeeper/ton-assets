@@ -6566,6 +6566,20 @@
   "symbol": "LAVE"
  },
  {
+  "address": "0:6fc5532627ac548372c24e06344af919bece8e0c988e8b8062369140ee63aa52",
+  "description": "LAZY ROCK is a community meme token on TON with a Telegram Miner game. Launched on sTONks, traded on DeDust. Admin rights renounced (zero address), DeDust LP burned, team tokens locked with Raff Lock until 18 January 2027.",
+  "image": "https://img.stonks.cash/c6b8bdbd-0421-4196-9f03-b6a76750b874.png",
+  "name": "LAZY ROCK",
+  "social": [
+   "https://t.me/lazy_rock_token",
+   "https://t.me/LazyRockBuyBot"
+  ],
+  "symbol": "LAZYROCK",
+  "websites": [
+   "https://lazyrock.fun"
+  ]
+ },
+ {
   "address": "0:26a10a83cfac28049d5dbf0165d783c7743e8213779531de7c20d1512a9de7f5",
   "description": "Not a vegetable.",
   "image": "https://raw.githubusercontent.com/GramLeek/Assets/refs/heads/main/Logo.png",
