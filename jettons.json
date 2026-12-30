@@ -3051,6 +3051,21 @@
   ]
  },
  {
+  "address": "0:2683fbe1f3741956f1fb8e65783aa14b4e075843078794c604331bec6f147883",
+  "description": "Account deleted. Cat stayed. The ghost kitten of TON.",
+  "image": "https://deletedcat.com/assets/icon-256.png",
+  "name": "Deleted Ghost Cat",
+  "social": [
+   "https://t.me/deletedghostcat",
+   "https://t.me/deletedghostcatchat",
+   "https://x.com/deletedghostcat"
+  ],
+  "symbol": "DGC",
+  "websites": [
+   "https://deletedcat.com"
+  ]
+ },
+ {
   "address": "0:0f26961d1d2fa83b48cb1e0931588625a3e2d1740ddd2de6a8835585b1576f66",
   "decimals": 9,
   "description": "Official coin of Dragon Gold Miner, a mining game on Telegram.",
