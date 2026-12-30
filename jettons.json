@@ -8680,6 +8680,20 @@
   ]
  },
  {
+  "address": "0:26033b0cc9efe6a4fdf1fffc3708ca9c98c1edaf83d502c30e323fcda694e67b",
+  "description": "Plush Fish ($PFISH), a token with no grand mission other than looking cute. A soft blue fish on TON made for memes, good moods and a cozy community.",
+  "image": "https://coin-media.tonfeed.fun/launchpad/images/25413d890adca268dc029d34813622cef2dcb658690f770ba93f2205c42b6759.jpg",
+  "name": "Plush Fish",
+  "social": [
+   "https://t.me/plushfishton",
+   "https://x.com/plushfishton"
+  ],
+  "symbol": "PFISH",
+  "websites": [
+   "https://plushfish.skin/"
+  ]
+ },
+ {
   "address": "0:711f73779c1c7ff8712f4366ecdafac2f8cebe5b180824a97536a684547d6c13",
   "description": "$PGC is the native token of PiggyPiggy, the first workplace simulation and social game launched on Telegram and TON.",
   "image": "https://restaurant.piggypiggy.io/piggycoin.png",
