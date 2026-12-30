@@ -3161,6 +3161,21 @@
   ]
  },
  {
+  "address": "0:44cadbaad8d2871213f3f0d950a2fb8b6f5e34743a2a119329cf96ac9176f1df",
+  "description": "Dictator Reward ($DTR) - reward token of the Dictator AI ecosystem on TON. Every buy and sell on the official DeDust pool pays a tax (12% buy, 18% sell): 90% of it is paid to holders in GRAM, 10% is burned. No admin, not mintable, liquidity locked forever.",
+  "image": "https://dictatorai.online/dtr/dtr-logo-512.png",
+  "name": "Dictator Reward",
+  "social": [
+   "https://t.me/dictatoraitrading",
+   "https://t.me/dictatorchats",
+   "https://x.com/DictatorssAI"
+  ],
+  "symbol": "DTR",
+  "websites": [
+   "https://dictatorai.online"
+  ]
+ },
+ {
   "address": "0:91522b63ede858bd2cd9293ca1ab4dbe1e96e12cd800be7305e48ec3c77d50c4",
   "description": "Owled Didi is an animated Telegram sticker pack featuring a cute purple owl. It is also shown on the Telegram home page.",
   "image": "https://fuchsia-patient-ocelot-485.mypinata.cloud/ipfs/bafkreihlpvy7cill346pou5hgka7dqtk5huixbaqrncdu5sl54db7kqfue",
