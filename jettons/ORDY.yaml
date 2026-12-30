@@ -1,0 +1,12 @@
+name: "ORDINARY COIN"
+description: "A community token on The Open Network (TON), part of the Ordinary Coin ecosystem."
+image: "https://getordinary.website/wp-content/uploads/2024/11/029e5485-7340-4adf-820e-c49a1c464f32.webp"
+address: "0:122e74ef3ff915ea9891759b1fc180c86f832330d4c69c5f20cd8eb2b45b9bcc"
+symbol: ORDY
+decimals: 9
+websites:
+  - "https://getordinary.website"
+  - "https://ton.app/app/ordy-ton-ecosystem"
+social:
+  - "https://t.me/OrdyTGGroup"
+  - "https://x.com/OrdinarySORDY"
