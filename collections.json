@@ -52,6 +52,18 @@
   "name": "StickerBox Crouching Tiger"
  },
  {
+  "address": "0:95dbdb31eda4844d48c1fa89441c2340f04ad045eb4fc4b6a81c3d5b9aadcc4c",
+  "description": "An access key to DYOR.io, TON analytics. Every key grants the same perks. Check a key and its terms at dyor.io/nft. DYOR never asks for your seed phrase.",
+  "image": "https://keys.dyor.io/nft/keys/media/collection-cover.85ef48f19e4c06d7.png",
+  "name": "DYOR Private Key",
+  "social": [
+   "https://t.me/dyorninja"
+  ],
+  "websites": [
+   "https://dyor.io/nft"
+  ]
+ },
+ {
   "address": "0:0e56583d0f14c409b2037f7e2ee786f23c99f02031506b7f4a984be79c62cd37",
   "description": "Degen is a collection dedicated to chemical elements and celestial bodies, as they affect and generate the physical world without using a single force,just as degenerate assets affect the digital financial world.",
   "name": "Degen",

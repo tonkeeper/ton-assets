@@ -268,6 +268,7 @@ Name           | Address
 [CITY Holder | Crystal Collection](https://tonviewer.com/0:6a2d41ed3529be50921a52fa4c4b2e10c36cbb8cade3baf823f494f5ec96fdc2) | EQBqLUHtNSm-UJIaUvpMSy4Qw2y7jK3juvgj9JT17Jb9wpxn
 [Crouching Tiger](https://tonviewer.com/0:b679515cfc1f44d7a314609c65216d243939142794b054a7b01655cccec69786) | EQC2eVFc_B9E16MUYJxlIW0kOTkUJ5SwVKewFlXMzsaXhi_3
 [DILS COIN GENESIS](https://tonviewer.com/0:c202dd4b9af103c981b880bdfc2872bd8473fc0606159278fdc40a2ae4f8d234) | EQDCAt1LmvEDyYG4gL38KHK9hHP8BgYVknj9xAoq5PjSNDB0
+[DYOR Private Key](https://tonviewer.com/0:95dbdb31eda4844d48c1fa89441c2340f04ad045eb4fc4b6a81c3d5b9aadcc4c) | EQCV29sx7aSETUjB-olEHCNA8ErQRetPxLaoHD1bmq3MTPhN
 [Degen](https://tonviewer.com/0:0e56583d0f14c409b2037f7e2ee786f23c99f02031506b7f4a984be79c62cd37) | EQAOVlg9DxTECbIDf34u54byPJnwIDFQa39KmEvnnGLNN-MQ
 [Degens Paradise](https://tonviewer.com/0:07c6e91e02c82fb7e2f603fd3a7bf007a67ec4f862efd4548a50e530c178b1a0) | EQAHxukeAsgvt-L2A_06e_AHpn7E-GLv1FSKUOUwwXixoDnq
 [Degrees](https://tonviewer.com/0:f2bd3b92c32358d75b6eb78e053e41b30fd3d46cd70f814ff005afb4aeecee1a) | EQDyvTuSwyNY11tut44FPkGzD9PUbNcPgU_wBa-0ruzuGiDf
