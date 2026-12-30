@@ -1,0 +1,11 @@
+name: Dictator Reward
+description: "Dictator Reward ($DTR) - reward token of the Dictator AI ecosystem on TON. Every buy and sell on the official DeDust pool pays a tax (12% buy, 18% sell): 90% of it is paid to holders in GRAM, 10% is burned. No admin, not mintable, liquidity locked forever."
+image: "https://dictatorai.online/dtr/dtr-logo-512.png"
+address: EQBEytuq2NKHEhPz8NlQovuLb140dDoqEZMpz5askXbx309P
+symbol: DTR
+websites:
+  - "https://dictatorai.online"
+social:
+  - "https://t.me/dictatoraitrading"
+  - "https://t.me/dictatorchats"
+  - "https://x.com/DictatorssAI"
