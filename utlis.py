@@ -13,6 +13,8 @@ def normalize_address(a, to_raw):
             raise Exception("invalid address %s" % a)
         workchain = int(parts[0])
         addr = bytearray.fromhex(parts[1])
+        if len(addr) != 32:
+            raise ValueError(f"invalid address {a}: expected 32 bytes, got {len(addr)}")
     else:
         raise Exception("invalid address %s" % a)
     if to_raw:
