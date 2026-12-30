@@ -2546,6 +2546,19 @@
   ]
  },
  {
+  "address": "0:26d6da1a434d87d6b3a9905849161eedb18ba7a774b788f4ebf2c0f37a935399",
+  "description": "CoinPress is a community game token on TON. Press your prediction, place multi-bets with friends, and let automations settle the fun on-chain. CPRESS is not a wagering balance, deposit, share, or promise of winnings. No asset backing, fixed value, or redemption right is represented.",
+  "name": "CoinPress",
+  "social": [
+   "https://t.me/cpress_fun",
+   "https://x.com/cpress_fun"
+  ],
+  "symbol": "CPRESS",
+  "websites": [
+   "https://cpress.fun"
+  ]
+ },
+ {
   "address": "0:3dcfa2856edba2ad61f2a6358ee2937b5fc4e4138a4e40465354b075fd8bb161",
   "description": "Cryptid Token (CPT) serves as the utility token for the Cryptid Hunter ecosystem, powering key in-game mechanics and driving the token economy. As the foundational currency within Cryptid Hunter, CPT is integral to the progression of gameplay, providing players with essential resources such as energy recovery for battles. The Cryptid Token not only fuels the gameplay experience but is also designed to increase in value over time through strategic token usage and innovative tokenomics.",
   "image": "https://cryptid-hunter-mini.s3.eu-central-1.amazonaws.com/icons/token/cpt.png",
