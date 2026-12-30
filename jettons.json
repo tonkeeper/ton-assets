@@ -286,6 +286,17 @@
   "symbol": "GWT"
  },
  {
+  "address": "0:268ffad000312ca840c4beb1a3fd9606383ba535de6e62a58f273bd5e7ee44ca",
+  "description": "Hana's DogFish (HDF)",
+  "image": "https://i.ibb.co/CKnfRGmn/Golden-HDF-Puppy-Coin.png",
+  "name": "Hana's DogFish",
+  "social": [
+   "https://t.me/Spider_Wealth",
+   "https://x.com/hdfonton"
+  ],
+  "symbol": "HDF"
+ },
+ {
   "address": "0:0fd2f0a8b86f4d387f57ed8f1dc6175fe9ef21734557508e73f302fe0bf8180b",
   "description": "The official utility token of the Hell Gems Telegram mini-game. Mine depths, merge skeleton armies, complete quests, and participate in community events to earn in-game rewards.",
   "image": "https://tg.hellgems.com/token.png",
