@@ -502,9 +502,6 @@
 - address: 0:1807ab429dc9efb20b06c63b45129d72e8ac3f721e1ae6e73a9e00082c468f38
   name: GiftHub
   symbol: GH
-- address: 0:262a29e0167984257761c341ef47e96784fe04bb8fc124ef986e434c9b12d3c2
-  name: Ghost on TON
-  symbol: GHOST
 - address: 0:0ef4754f730ba1898c253816ac9d90fc877c87f6611600889cc0d361e09d2121
   name: Durov Girls
   symbol: GIRLS

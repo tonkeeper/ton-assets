@@ -194,6 +194,17 @@
   ]
  },
  {
+  "address": "0:262a29e0167984257761c341ef47e96784fe04bb8fc124ef986e434c9b12d3c2",
+  "description": "got too deep into FISH, now I'm becoming a GHOST",
+  "image": "https://coin-media.tonfeed.fun/launchpad/images/b510e00b8e9ce25c393c8c39a6ccd9d3d487ba2f64affdc4233847d8502e2e7d.jpg",
+  "name": "Ghost",
+  "social": [
+   "https://t.me/ghost_on_ton",
+   "https://x.com/ghostonton"
+  ],
+  "symbol": "GHOST"
+ },
+ {
   "address": "0:5e9f1b4d4a61856d5f22707c57a525e4d8db6956cc9bf89134099b41bc803a1f",
   "description": "Telegram Gifts lotteries meet reward mechanics in a single token",
   "image": "https://i.ibb.co/7xNd4tt8/IMG-4487.png",
@@ -22516,11 +22527,6 @@
   "address": "0:1807ab429dc9efb20b06c63b45129d72e8ac3f721e1ae6e73a9e00082c468f38",
   "name": "GiftHub",
   "symbol": "GH"
- },
- {
-  "address": "0:262a29e0167984257761c341ef47e96784fe04bb8fc124ef986e434c9b12d3c2",
-  "name": "Ghost on TON",
-  "symbol": "GHOST"
  },
  {
   "address": "0:0ef4754f730ba1898c253816ac9d90fc877c87f6611600889cc0d361e09d2121",
