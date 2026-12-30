@@ -12392,6 +12392,21 @@
   "symbol": "VERT"
  },
  {
+  "address": "0:ae82907ea35ff7d938e65fd81a1fccd2df2107404b193e2f323a016dab173703",
+  "description": "VEXA is the reward token of the VEXA ecosystem on TON. Complete tasks, participate in challenges and competitions, and earn VEXA rewards.",
+  "image": "https://i.postimg.cc/prVhmJsd/file-00000000e06c82089168bfd648cc0f67.png",
+  "name": "VEXA",
+  "social": [
+   "https://t.me/VEXA1coin",
+   "https://t.me/VEXA1coinBOT",
+   "https://x.com/VEXA1coin"
+  ],
+  "symbol": "VEXA",
+  "websites": [
+   "https://vexacoin.replit.app/"
+  ]
+ },
+ {
   "address": "0:3eef98fda0a790a6c88fc65d8e540358b01d029c6872fbfbbd6a04f0c32a3e1b",
   "decimals": 9,
   "description": "Official Utility & Governance Token for VeonFox Social Platform Ecosystem.",
