@@ -1,0 +1,14 @@
+name: "EMJ Token"
+description: "EMJ is the native token of EMJ, a Telegram-based mining game on TON. Users can start mining, complete tasks, invite friends, and participate in the EMJ community."
+image: "https://raw.githubusercontent.com/imranalinur/image-host/main/EMJ_GitHub_Profile_Cropped.png"
+address: EQCRyGkSfbD8YwBUqLSLNJ4Ljs8Mju5kpC4JK08prUwGtXGk
+symbol: EMJ
+decimals: 9
+websites:
+  - "https://emj-token.pages.dev/"
+social:
+  - "https://t.me/EMJ_Coin"
+  - "https://t.me/EMJ_COIN_DISCUSS"
+  - "https://x.com/EMJ_Coin_Mining"
+  - "https://www.youtube.com/@emj_coin"
+  - "https://t.me/EMJ_Coin_bot"
