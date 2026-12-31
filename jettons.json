@@ -194,6 +194,17 @@
   ]
  },
  {
+  "address": "0:262a29e0167984257761c341ef47e96784fe04bb8fc124ef986e434c9b12d3c2",
+  "description": "got too deep into FISH, now I'm becoming a GHOST",
+  "image": "https://coin-media.tonfeed.fun/launchpad/images/b510e00b8e9ce25c393c8c39a6ccd9d3d487ba2f64affdc4233847d8502e2e7d.jpg",
+  "name": "Ghost",
+  "social": [
+   "https://t.me/ghost_on_ton",
+   "https://x.com/ghostonton"
+  ],
+  "symbol": "GHOST"
+ },
+ {
   "address": "0:5e9f1b4d4a61856d5f22707c57a525e4d8db6956cc9bf89134099b41bc803a1f",
   "description": "Telegram Gifts lotteries meet reward mechanics in a single token",
   "image": "https://i.ibb.co/7xNd4tt8/IMG-4487.png",
@@ -275,6 +286,17 @@
   "symbol": "GWT"
  },
  {
+  "address": "0:268ffad000312ca840c4beb1a3fd9606383ba535de6e62a58f273bd5e7ee44ca",
+  "description": "Hana's DogFish (HDF)",
+  "image": "https://i.ibb.co/CKnfRGmn/Golden-HDF-Puppy-Coin.png",
+  "name": "Hana's DogFish",
+  "social": [
+   "https://t.me/Spider_Wealth",
+   "https://x.com/hdfonton"
+  ],
+  "symbol": "HDF"
+ },
+ {
   "address": "0:0fd2f0a8b86f4d387f57ed8f1dc6175fe9ef21734557508e73f302fe0bf8180b",
   "description": "The official utility token of the Hell Gems Telegram mini-game. Mine depths, merge skeleton armies, complete quests, and participate in community events to earn in-game rewards.",
   "image": "https://tg.hellgems.com/token.png",
@@ -345,6 +367,18 @@
   ]
  },
  {
+  "address": "0:89734aae51e479461855ea44fea624990db199cbb92960cbc947898cc7b758f8",
+  "decimals": 9,
+  "description": "LZK \u2014 the native token of the LizzardKombat ecosystem, powering in-game rewards, platform utilities, and community engagement.",
+  "image": "https://storage.dyor.io/jettons/images/1793960410/24603654.jfif",
+  "name": "LizzardKombat",
+  "social": [
+   "https://t.me/lizzardkombat",
+   "https://t.me/lizzardrebot"
+  ],
+  "symbol": "LZK"
+ },
+ {
   "address": "0:3aeb1b3d716995585583c129701b97bc052d7f25f6f67365625ad4b17b59ec7d",
   "description": "We have a new baby. Deployed from topblast.lol.",
   "image": "https://i.ibb.co/TBShn10j/photo-2026-06-13-10-56-27.jpg",
@@ -390,6 +424,20 @@
    "https://onton.live",
    "https://t.me/theontonbot",
    "https://onion.tg"
+  ]
+ },
+ {
+  "address": "0:89c7654a5894e00f3cfffcbe06ee43bbbd7430eea35abe095ac63824a71e8d80",
+  "description": "Pepe is a fan token inspired by the original Pepe meme, created on the TON blockchain by the MEMES project. Not affiliated with Pepe.",
+  "image": "https://cdn.memesc.org/ipfs/bafkreiezbu6kuosro3dsalw3baqi6yzdwcxizrjfv3tv4tzzldh5s6snla",
+  "name": "Pepe",
+  "social": [
+   "https://t.me/memesxy",
+   "https://x.com/memeland_tg"
+  ],
+  "symbol": "PEPE",
+  "websites": [
+   "https://memesc.org"
   ]
  },
  {
@@ -526,7 +574,7 @@
   ]
  },
  {
-  "address": "0:cd4aab1f3520d77421215350d92207d9524b5bc7721f329c56dc6adef5540f0b",
+  "address": "0:f57ea127315fa85fd9da54c353fd6e6f5c94a0cdd7c9415496dc13bef96a4b2b",
   "description": "Crazy narrative that have never been deployed before, it's literally Durov's BIO on VKontakte he put after VK was seized from him.  \u9053\u5fb7\u7d93",
   "image": "https://i.ibb.co/9mfGwJRJ/photo-2026-05-08-00-00-03.jpg",
   "name": "\u9053\u5fb7\u7d93",
@@ -747,6 +795,21 @@
   "symbol": "ANDO",
   "websites": [
    "https://anubisdog.xyz"
+  ]
+ },
+ {
+  "address": "0:e19d74208e4ca6c760e06dc2d9aaf2c2972044b05000afe468b64ad785fd4e0f",
+  "decimals": 9,
+  "description": "Andy is the yellow dog from Boy's Club with the long ears and zero stress. Memes, friends, and a high five that never leaves you hanging. Up top, champ!",
+  "image": "https://andy.tg/andy-logo.png",
+  "name": "Andy",
+  "social": [
+   "https://x.com/AndyonTonchain",
+   "https://t.me/AndyOnTonCommunity"
+  ],
+  "symbol": "ANDY",
+  "websites": [
+   "https://andy.tg"
   ]
  },
  {
@@ -1295,6 +1358,16 @@
   "symbol": "BABYGROYP"
  },
  {
+  "address": "0:b9feb7d53326bac487f75fac839a082c4603d53bc8584dbda1bf4abea8a3b3f8",
+  "description": "First baby reward token from PUMP launchpad.",
+  "image": "https://i.postimg.cc/DytHnGJn/Baby-Redo.jpg",
+  "name": "Baby Resistance Doge",
+  "social": [
+   "https://t.me/BabyRedoge"
+  ],
+  "symbol": "BABYREDO"
+ },
+ {
   "address": "0:a3b4dc5157890fb190a34ca43c0504d12644c773444d383a654d070553d8226e",
   "description": "\ud83d\udc8e Baby Saphir \u2014 the successor to the legendary Saphir! \ud83d\udc8e Baby Saphir ($BSAPHIR) is a new step in the Saphir Capital ecosystem, created to unite the community, support holders, and promote creative ideas in the Web3 world. \ud83d\ude80 Project Mission: To create a powerful community around the Saphir brand, where every participant can be part of its growth\u2014from memes to real investments. \ud83d\udd25 Baby Saphir Features: \ud83d\udca0 Tied to the Saphir Capital ecosystem\u2014a younger brother with bigger ambitions \ud83c\udfaf An entertaining and community-oriented token \ud83d\udc8e Rewards for active holders and participants \ud83d\udc51 Baby Saphir \u2014 small, but with the potential to become a diamond in the crypto world.",
   "image": "https://i.ibb.co/KzX5jHwj/photo-2025-10-08-20-35-14.png",
@@ -1435,9 +1508,9 @@
  },
  {
   "address": "0:1b8526569875affce7d6eccf4c9b5f32f405cc8282ec812d0080bb34c58e4d91",
-  "description": "Bees coin is a Telegram bot-based project expanding into a decentralized platform",
-  "image": "https://cdn.beecoin.finance/logo.png",
-  "name": "BeesCoin",
+  "description": "Native utility token of the BeeCoin ecosystem on TON.",
+  "image": "https://beeecoin.github.io/beecoin/assets/icon.png",
+  "name": "BeeCoin",
   "social": [
    "https://t.me/Bee_coinbot",
    "https://t.me/beecoin_official",
@@ -1447,7 +1520,7 @@
   ],
   "symbol": "BEES",
   "websites": [
-   "https://beecoin.finance/"
+   "https://beecoin.app/"
   ]
  },
  {
@@ -1494,6 +1567,21 @@
   "symbol": "BFS",
   "websites": [
    "https://bananaforscale.tech/"
+  ]
+ },
+ {
+  "address": "0:c132b9e3c5ed05ad202a1c0d9f0b90af7aed84d074f946d5c1c7815c240b44c5",
+  "description": "Token of the Bumpkin Legends ecosystem. Holders earn $BPL every second in BGIFT Share, inside the BPL Gift Perps Telegram Mini App. Deployed from sTONks.",
+  "image": "https://img.stonks.cash/0e5a2672-231e-4fec-9afe-7c74eccdb8af.png",
+  "name": "BGIFT",
+  "social": [
+   "https://t.me/bpltradingiftbot",
+   "https://t.me/bumpkinlegendss",
+   "https://t.me/bumpkinlegendsss"
+  ],
+  "symbol": "BGIFT",
+  "websites": [
+   "https://bumpkinlegends.it/"
   ]
  },
  {
@@ -1886,6 +1974,17 @@
   "websites": [
    "https://buycrypt.com"
   ]
+ },
+ {
+  "address": "0:a09e9330b7c314b9d1b280fb273689ebc13f77f128b1d9f6eea8300a715e427f",
+  "description": "Hold BabyTermi and get TERMI.",
+  "image": "https://i.postimg.cc/d3RDpwT9/baby-termi-gotovo.png",
+  "name": "Baby Terminator",
+  "social": [
+   "https://t.me/termichator",
+   "https://t.me/termionton"
+  ],
+  "symbol": "BABYTERMI"
  },
  {
   "address": "0:bbbee28460b742ef6621516b77014540f8e8bae90d43c531d71fbafaa57695e7",
@@ -2287,6 +2386,22 @@
   ]
  },
  {
+  "address": "0:7f17f5fbdbc17bb3e781595f002354e20234cc77ba2024501d9d010dc4764426",
+  "decimals": 9,
+  "description": "CyberJoule (CKJ) is the currency of CyberKonquest, a strategy PvP game inside Telegram: players crack nodes with their device's computing power, and the nodes they hold produce CKJ. In the game it pays for cards and defenses; players withdraw it to their TON wallet or deposit it back at any time. CKJ is minted when a player withdraws it from the game and burned when it is deposited back.",
+  "image": "https://cyberkonquest.com/ckj.png",
+  "name": "CyberJoule",
+  "social": [
+   "https://t.me/CyberKonquest",
+   "https://x.com/CyberKonquest"
+  ],
+  "symbol": "CKJ",
+  "websites": [
+   "https://cyberkonquest.com",
+   "https://t.me/CyberKonquestBot/join?startapp=tonkeeper"
+  ]
+ },
+ {
   "address": "0:d5e767b48252546bf4049879a324b660726b3f5d94233e6da991cebf5b96ee62",
   "description": "\u041c\u043e\u043d\u0435\u0442\u0430 \u0434\u043b\u044f \u0447\u0435\u0441\u0442\u043d\u043e\u0433\u043e \u0441\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u0430 \u0445\u043e\u043b\u0434\u0435\u0440\u043e\u0432.",
   "image": "https://i.ibb.co/SXKQ6wsY/b7f8749d-b33d-4fe7-a9b1-2d260021f7c9.png",
@@ -2307,6 +2422,21 @@
   "symbol": "CLAY",
   "websites": [
    "https://t.me/claytoncoinbot"
+  ]
+ },
+ {
+  "address": "0:ddb4577b4cf58400a1e9e50b4a61c31c579ef792a4d87ce8e8db7d4aa757988e",
+  "decimals": 9,
+  "description": "\u0422\u043e\u043a\u0435\u043d \u044d\u043a\u043e\u0441\u0438\u0441\u0442\u0435\u043c\u044b Method Incredible. \u041f\u0430\u0441\u0441\u0438\u0432\u043d\u044b\u0439 \u0434\u043e\u0445\u043e\u0434, \u0438\u0433\u0440\u044b, NFT, \u0438 \u043a\u043e\u043d\u0442\u0435\u043d\u0442.",
+  "image": "https://methodincredible.ru/logoCLD.jpg",
+  "name": "Cloudy Crystal",
+  "social": [
+   "https://t.me/BrilliantToken",
+   "https://x.com/BrilliantToken"
+  ],
+  "symbol": "CLD",
+  "websites": [
+   "https://methodincredible.ru"
   ]
  },
  {
@@ -2435,6 +2565,19 @@
   "symbol": "COSA",
   "websites": [
    "https://crypto-cosanostra.io/"
+  ]
+ },
+ {
+  "address": "0:26d6da1a434d87d6b3a9905849161eedb18ba7a774b788f4ebf2c0f37a935399",
+  "description": "CoinPress is a community game token on TON. Press your prediction, place multi-bets with friends, and let automations settle the fun on-chain. CPRESS is not a wagering balance, deposit, share, or promise of winnings. No asset backing, fixed value, or redemption right is represented.",
+  "name": "CoinPress",
+  "social": [
+   "https://t.me/cpress_fun",
+   "https://x.com/cpress_fun"
+  ],
+  "symbol": "CPRESS",
+  "websites": [
+   "https://cpress.fun"
   ]
  },
  {
@@ -2846,6 +2989,22 @@
   "symbol": "DEDUSTFUND"
  },
  {
+  "address": "0:40ae631d6452aba5f8250af2811efaf7016e21ab1983b0fc5cc3344d9b1a0ce7",
+  "decimals": 9,
+  "description": "DENA is the token for Denaric, a mining crew game on Telegram. Players recruit workers and share each day's DENA rewards with their inviters.",
+  "image": "https://denaric.app/icon.png",
+  "name": "Denaric",
+  "social": [
+   "https://t.me/denaric_news",
+   "https://t.me/denaric_community",
+   "https://x.com/denaric_app"
+  ],
+  "symbol": "DENA",
+  "websites": [
+   "https://denaric.app"
+  ]
+ },
+ {
   "address": "0:4768a094c60f84aff884f87e54858ec2ae7930ce78904b914b4566c3ca5bc300",
   "description": "This token is a voice for promoting a healthy lifestyle and debunking myths in the fitness industry, medicine, and science. Let's make our token popular and actively bought and sold to spread the truth about the dangers of seed oils, microplastics, phytoestrogens, and oral contraceptives. Hail to Ray Peat and other independent scientists whose information is being canceled by big pharma and soy globalists! From Russia with LOVE! @deus_fit",
   "image": "https://lh3.googleusercontent.com/pw/AP1GczO6Sy736w9Ad-5SJaHJteaL9JmyHCa3sVk2xsVQyFgMtT2CK0wYfsmEVZTdQMwgkxQ1RLoH0Z1YlrqkYC43mDpEKS9wsmwAN08KkGs3LG01-mWx_Pj-t4ydsVg12rpsy6gaxR_U1Ky8061wY3TTCFLH=w640-h640-s-no-gm?authuser=0",
@@ -2903,6 +3062,37 @@
   ]
  },
  {
+  "address": "0:2683fbe1f3741956f1fb8e65783aa14b4e075843078794c604331bec6f147883",
+  "description": "Account deleted. Cat stayed. The ghost kitten of TON.",
+  "image": "https://deletedcat.com/assets/icon-256.png",
+  "name": "Deleted Ghost Cat",
+  "social": [
+   "https://t.me/deletedghostcat",
+   "https://t.me/deletedghostcatchat",
+   "https://x.com/deletedghostcat"
+  ],
+  "symbol": "DGC",
+  "websites": [
+   "https://deletedcat.com"
+  ]
+ },
+ {
+  "address": "0:0f26961d1d2fa83b48cb1e0931588625a3e2d1740ddd2de6a8835585b1576f66",
+  "decimals": 9,
+  "description": "Official coin of Dragon Gold Miner, a mining game on Telegram.",
+  "image": "https://dragonpixoficial.com.br/img/drago.png",
+  "name": "Dragon Gold Miner",
+  "social": [
+   "https://t.me/golddwartes",
+   "https://t.me/toppgamesworld"
+  ],
+  "symbol": "DGM",
+  "websites": [
+   "https://dragonpixoficial.com.br",
+   "https://t.me/GoldDwarves_bot"
+  ]
+ },
+ {
   "address": "0:421705bcb85521f9a99d466358f4dc9e0c469e0d85ddf608091ac89ca6a55c1e",
   "description": "Low fee dick-to-dick electronic cash alternative to Toncoin",
   "image": "https://raw.githubusercontent.com/DHDcoin/website/main/LOGO.png",
@@ -2942,6 +3132,47 @@
   "symbol": "DIAMOND",
   "websites": [
    "https://diamondhandston.com/"
+  ]
+ },
+ {
+  "address": "0:8160bf5935799507a2732e9c23ec7f82c3eb3a1d1524aa8c641d72ff9288f221",
+  "description": "Dictator ($DICTATOR) - community meme token on TON. Deployed from sTONks.",
+  "image": "https://img.stonks.cash/a74dc858-4829-49a8-aaa0-4e478d1257e8.jpg",
+  "name": "Dictator",
+  "social": [
+   "https://t.me/dictatoronton",
+   "https://x.com/DictatorOnTon"
+  ],
+  "symbol": "Dictator"
+ },
+ {
+  "address": "0:b26a2f3e487cac50d559f7537fe991422e6adc5978358ebf0214d7f4548d0a7a",
+  "description": "Dictator AI ($DAI) - token of the Dictator AI trading ecosystem on TON: six AI agents trading the TON market and the $DAI Miner in a Telegram Mini App. Deployed from sTONks.",
+  "image": "https://img.stonks.cash/b1543458-c59c-4871-840b-5ef29467ba5f.png",
+  "name": "Dictator AI",
+  "social": [
+   "https://t.me/dictatoraitrading",
+   "https://t.me/dictatorchats",
+   "https://x.com/DictatorssAI"
+  ],
+  "symbol": "DAI",
+  "websites": [
+   "https://dictatorai.online"
+  ]
+ },
+ {
+  "address": "0:44cadbaad8d2871213f3f0d950a2fb8b6f5e34743a2a119329cf96ac9176f1df",
+  "description": "Dictator Reward ($DTR) - reward token of the Dictator AI ecosystem on TON. Every buy and sell on the official DeDust pool pays a tax (12% buy, 18% sell): 90% of it is paid to holders in GRAM, 10% is burned. No admin, not mintable, liquidity locked forever.",
+  "image": "https://dictatorai.online/dtr/dtr-logo-512.png",
+  "name": "Dictator Reward",
+  "social": [
+   "https://t.me/dictatoraitrading",
+   "https://t.me/dictatorchats",
+   "https://x.com/DictatorssAI"
+  ],
+  "symbol": "DTR",
+  "websites": [
+   "https://dictatorai.online"
   ]
  },
  {
@@ -3059,6 +3290,20 @@
   "symbol": "DODU",
   "websites": [
    "https://dodumemecoin.com/"
+  ]
+ },
+ {
+  "address": "0:4ca3be780dcc1b6934f2bdfde828be3eec2e65d5453f50be3bd79a9b44008b00",
+  "description": "Dogecoin is a fan token inspired by the original Doge meme, created on the TON blockchain by the MEMES project. Not affiliated with Dogecoin.",
+  "image": "https://cdn.memesc.org/ipfs/bafkreighdsnrztz3g55zcayshxv4tn2pwhwyik37ywavgnhuqivivxukmi",
+  "name": "Dogecoin",
+  "social": [
+   "https://t.me/memesxy",
+   "https://x.com/memeland_tg"
+  ],
+  "symbol": "DOGE",
+  "websites": [
+   "https://memesc.org"
   ]
  },
  {
@@ -3205,7 +3450,7 @@
   "address": "0:2658456be820ea946999e854da53ec67f2eaf1913c2b28072fc54b7e19baf9c8",
   "decimals": 9,
   "description": "DRAM is a community-owned token on TON. Mine it for free in the DRAM Miner app.",
-  "image": "https://dram.faithton.online/dram-logo.png",
+  "image": "https://dram.faithton.online/dram-logo-v2.png",
   "name": "DRAM",
   "social": [
    "https://t.me/dram0fficial",
@@ -3281,7 +3526,7 @@
   "symbol": "DUCK"
  },
  {
-  "address": "0:524b69d2b8efaf632f20d6480261503b322e21a5865a51bc06d592117ff28147",
+  "address": "0:1a1107e4a02f57bcbf519254ca2cc300f86cfd7d362e3d3ffb64844f3c73cd7f",
   "description": "DURIKOVICH is a meme coin inspired by Pavel Durov musical alter ego. Under this persona, he shares his original music compositions through his personal Telegram channel",
   "image": "https://i.ibb.co/NdgnGMpr/Durik.png",
   "name": "DURIKOVICH",
@@ -3320,11 +3565,10 @@
  },
  {
   "address": "0:f3ec0b5d5a7c97da18bd14edecbf26e05638b6218a7e39061e56504f469035b3",
-  "description": "VOLYA embodies the free will and carries the mission of DUROV further by pumping this legendary meme to the moon and benefit holders with much wanted high quality DUROV NFT Stickers for even more degen plays or nice profile pictures.",
-  "image": "https://volya.world/images/ss1.png",
-  "name": "DUROV RESISTANCE",
+  "description": "Pavel Durov\u2019s free will in action. Follow the white airplane.",
+  "image": "https://app.volya.world/images/volya-token.png",
+  "name": "VOLYA",
   "social": [
-   "https://t.me/durovresistancearmy",
    "https://t.me/volya_ton",
    "https://x.com/volya_ton"
   ],
@@ -3585,6 +3829,19 @@
   ]
  },
  {
+  "address": "0:0efed6292db3eaf863977a061362d15a434b4c9312c1c73605f1c5021865808f",
+  "decimals": 9,
+  "name": "EGOR ZHGUN",
+  "social": [
+   "https://x.com/egorverse",
+   "https://t.me/egorverseportal"
+  ],
+  "symbol": "EGOR",
+  "websites": [
+   "https://www.egorverse.xyz/"
+  ]
+ },
+ {
   "address": "0:e967c692c5c82f09fc8a9831b1abefd68707c0141060288005edd8a66d599332",
   "description": "EK Token serves as the fundamental utility asset across the Escape Kingdom ecosystem, unifying value and access throughout all current and future projects. Through staking, holders gain enhanced winning probabilities, aligning long-term engagement with in-game rewards.",
   "image": "https://ipfs.geek.foundation/ipfs/bafybeifbhpzwkwloykfaijmcfajtttvrilabgyschpxp76kw77wdwcltju",
@@ -3685,6 +3942,19 @@
   ]
  },
  {
+  "address": "0:7fd60587f416624e81640329f34bed3b1d445471580f71050463ffbb40cd1719",
+  "decimals": 9,
+  "description": "EQB is a hold-to-earn mining token for Telegram Mini App. Connect your TON wallet, hold EQB on balance, and earn new tokens automatically as mining yield. The more you hold, the higher your mining rate.",
+  "image": "https://storage.dyor.io/jettons/EQB_1gWH9BZiToFkAynzS-07HURUcVgPcQUEY_-7QM0XGaIZ/image.png",
+  "name": "Earn Qualify Build",
+  "social": [
+   "https://t.me/Earn_Qualify_Build_Channel",
+   "https://t.me/Earn_Qualify_Build_Community",
+   "https://t.me/Earn_Qualify_Build_Bot"
+  ],
+  "symbol": "EQB"
+ },
+ {
   "address": "0:b8c8d5e28e1d8426a0e93ee9ec8e335e2c6ed540575b547eb84085f96a8c325f",
   "decimals": 9,
   "description": "SPERM (Safe Per Moon) - meme token of the MoonRaid ecosystem. Stake, play, and rise to the Moon on the TON blockchain.",
@@ -3748,12 +4018,12 @@
  {
   "address": "0:1225b93f51ef6c3198bcd02db5f63bc0638713869688bfe78cad15ac9c7a02c7",
   "description": "Eva Murket - your ticket to an AI wonderland of creativity and Telegram gifts.",
-  "image": "https://i.ibb.co/Y4Ctc1LZ/IMG-7236-jpeg.jpg",
+  "image": "https://i.ibb.co/WWxV05Vf/eva.jpg",
   "name": "Eva Murket",
   "social": [
    "https://t.me/EvaMurket",
-   "https://t.me/TheRabbitsLair",
-   "https://t.me/axiscat_bot/app"
+   "https://t.me/MurketEva",
+   "https://t.me/murket/app"
   ],
   "symbol": "EVA",
   "websites": [
@@ -4645,6 +4915,24 @@
   "symbol": "FROMG"
  },
  {
+  "address": "0:138190fe1aa002597c47cfcc3594db2005391cad48b37da32d45f7ccb5f0a055",
+  "decimals": 9,
+  "description": "FROST is the native token of FROST ZONE, a Telegram mining game. Fixed supply of 200,000,000 - mint closed, admin renounced, and 100% of the STON.fi pool liquidity burned forever.",
+  "image": "https://frostzone-app.vercel.app/assets/frost_icon.png",
+  "name": "FROST",
+  "social": [
+   "https://t.me/FrostZone_app",
+   "https://t.me/FrostZoneOfficial",
+   "https://t.me/FrostZonePay",
+   "https://t.me/FrostZoneChat",
+   "https://x.com/FrostZone_app"
+  ],
+  "symbol": "FROST",
+  "websites": [
+   "https://frostzone-app.vercel.app/"
+  ]
+ },
+ {
   "address": "0:351080eb477df380bdb5af00c87c6a3b8781135a279e9ed52f83b8c84fedda3f",
   "description": "FORT is a deflationary token designed to support sustainable growth, reward activity, and strengthen the Forton economy",
   "image": "https://forton.app/fort-logo.png",
@@ -4866,6 +5154,20 @@
   ]
  },
  {
+  "address": "0:26b466210c941aab4dafa0a150f6c0b718f72e5ea2b5a2204d00a5b2ef6c4101",
+  "description": "Meme coin on Uranus. Every hour the creator fee from trading is shared out as GRAM gifts to GGRAM holders, by a public script with public wallets.",
+  "image": "https://gift.faithton.online/logo-512.png",
+  "name": "Gift Gram",
+  "social": [
+   "https://x.com/romanaix80",
+   "https://t.me/+CjuULTqr7W80YTdi"
+  ],
+  "symbol": "GGRAM",
+  "websites": [
+   "https://gift.faithton.online"
+  ]
+ },
+ {
   "address": "0:387b04f019fbbba55402f998c8deca05c05e97ad724e36363a3261b32fca5608",
   "description": "$GH is the first jetton on TON, created by gamers for gamers. Built by https://gamehunters.pro",
   "name": "Game Hunters",
@@ -4971,6 +5273,21 @@
   "symbol": "GMC",
   "websites": [
    "https://greatmindsclassic.vip/"
+  ]
+ },
+ {
+  "address": "0:6ef6a280a271c37b16b90542ceddf7669fbbd6bc4c52a51e0b78dc9f401d9d62",
+  "description": "The token of Gamarium, the Telegram game studio. Hold $GMRM to mine more $GMRM in GMRM Miner. Fixed supply of 10,000,000,000.",
+  "image": "https://app.gamarium.io/assets/brand/gmrm_token_512.png",
+  "name": "Gamarium",
+  "social": [
+   "https://t.me/gamariumhub",
+   "https://t.me/gamariumchat",
+   "https://x.com/gamariumgames"
+  ],
+  "symbol": "GMRM",
+  "websites": [
+   "https://gamarium.io"
   ]
  },
  {
@@ -5308,6 +5625,37 @@
   "symbol": "GST"
  },
  {
+  "address": "0:399161023899e5b8848a675a784cf5a717c59608786d1117c626d0d35b19361e",
+  "description": "GiftKO Coin is the game token of the GiftKO project on TON. It is used for holder rewards and in-game mechanics in Telegram.",
+  "name": "GiftKO Coin",
+  "social": [
+   "https://t.me/giftkogame",
+   "https://t.me/giftkochat"
+  ],
+  "symbol": "GiftKO",
+  "websites": [
+   "https://giftkocoin.up.railway.app"
+  ]
+ },
+ {
+  "address": "0:8507e3c5bbb32dea43666f6bd4b9d3beeeff8c398c6f4ed2b342c18a24af802c",
+  "description": "True gold on the TON blockchain. 5 billion at launch, no minting, mined in the Gold Gram Telegram app. Every transfer pays a 10% fee: 5% is burned and 5% goes to the holders' fund.",
+  "image": "https://goldgram.app/coin/goldgram-256.png",
+  "name": "GoldGram",
+  "social": [
+   "https://t.me/TheGoldGram",
+   "https://t.me/GoldGramX",
+   "https://t.me/TheGoldGrambot",
+   "https://t.me/GoldGramAgent",
+   "https://x.com/thegoldgram"
+  ],
+  "symbol": "GoldGram",
+  "websites": [
+   "https://goldgram.me",
+   "https://goldgram.app"
+  ]
+ },
+ {
   "address": "0:02f9290a86b2fb374b94c508fed97ca27eb669bb9bab225d4457068b3eb3bfb7",
   "decimals": 9,
   "description": "Gold Nugs is the Dig It rewards token. Play to earn at https://digitgoldgame.com",
@@ -5480,6 +5828,22 @@
   "symbol": "HEDGE"
  },
  {
+  "address": "0:e733280c9a0c62d4e6254a919c51be54586ced528dbcc37c39e3eb3fc523d785",
+  "description": "HEIST is the reward token of Raccoon Heist, a puzzle game inside Telegram. Players earn HEIST by cracking grids, from daily check-ins and from invites, and withdraw it to their own TON wallet. Fixed supply of 1,000,000,000 HEIST; minting is off and the admin is revoked.",
+  "image": "https://raccoon-heist.pages.dev/heist-token.png",
+  "name": "Raccoon Heist",
+  "social": [
+   "https://t.me/RaccoonHeistGame",
+   "https://t.me/RaccoonHeistChat",
+   "https://x.com/RaccoonHeistBot"
+  ],
+  "symbol": "HEIST",
+  "websites": [
+   "https://raccoon-heist.com",
+   "https://t.me/RaccoonHeistGameBot"
+  ]
+ },
+ {
   "address": "0:116d552a66cb7f6ba5d530e8217e2fb9d2a827b39fce43c967bd9c5af40a4d40",
   "description": "It's just a $HEX token, probably needed for something.",
   "image": "https://cdn.hexcube.io/jettons/EQARbVUqZst_a6XVMOghfi-50qgns5_OQ8lnvZxa9ApNQCET/hex.png",
@@ -5639,6 +6003,30 @@
   "websites": [
    "https://dexscreener.com/ton/EQCW11OnNtFIAfi3hTtfzLuThRh7_3aYCklwrPB2acr7_Fd_",
    "https://t.me/blum/app?startapp=memepadjetton_IDIOT_JFpP2-ref_Soh9rWskxj"
+  ]
+ },
+ {
+  "address": "0:7d2868677743c0d349a5fde5d9a15ad0296adcc51bf734ddcb356a10a7f46a0d",
+  "decimals": 9,
+  "image": "https://fahwaofficial.github.io/images/logo-ifc.jpg?v=20261227",
+  "name": "IFZI",
+  "social": [
+   "https://t.me/fahwaofficial",
+   "https://x.com/fahwaofficial",
+   "https://www.instagram.com/fahwaofficial/",
+   "https://www.tiktok.com/@fahwaofficial",
+   "https://www.youtube.com/@fahwaofficial",
+   "https://soundcloud.com/fahwaofficial"
+  ],
+  "symbol": "IFZI",
+  "websites": [
+   "https://fahwaofficial.github.io/IFZI.html",
+   "https://open.spotify.com/artist/6qOw3MNO2ngGLW17HquCQK",
+   "https://music.apple.com/mx/artist/fahwa/1813073821",
+   "https://music.amazon.it/artists/B0F7RW3YL2/fahwa",
+   "https://fahwa.bandcamp.com/",
+   "https://genius.com/artists/Fahwa",
+   "https://musicbrainz.org/artist/85623249-de16-4582-ab32-a73b7aff093a"
   ]
  },
  {
@@ -5813,6 +6201,23 @@
   "symbol": "JETTON",
   "websites": [
    "https://jetton.fan"
+  ]
+ },
+ {
+  "address": "0:9a3c9d1c6f904f06f11a4a846cb0538c8fa02ab9be07090d5ab7fb5b8ea939be",
+  "decimals": 9,
+  "description": "JETX is the utility token of JetX Ocean, a maritime fishing and fleet GameFi ecosystem in Telegram Mini App on TON. Players catch deep-sea fish at marine buoys, upgrade ships across 25 equipment levels with 70% on-chain token burn, and trade vessels on the Port P2P Auction.",
+  "image": "https://jetxocean.com/jetx-logo-v2.png",
+  "name": "JetX Ocean",
+  "social": [
+   "https://t.me/jetxOceanOfficial",
+   "https://t.me/JetxOceanChat",
+   "https://t.me/Jetxoceangamebot"
+  ],
+  "symbol": "JETX",
+  "websites": [
+   "https://jetxocean.com",
+   "https://t.me/Jetxoceangamebot/app"
   ]
  },
  {
@@ -6250,6 +6655,20 @@
   "symbol": "LAVE"
  },
  {
+  "address": "0:6fc5532627ac548372c24e06344af919bece8e0c988e8b8062369140ee63aa52",
+  "description": "LAZY ROCK is a community meme token on TON with a Telegram Miner game. Launched on sTONks, traded on DeDust. Admin rights renounced (zero address), DeDust LP burned, team tokens locked with Raff Lock until 18 January 2027.",
+  "image": "https://img.stonks.cash/c6b8bdbd-0421-4196-9f03-b6a76750b874.png",
+  "name": "LAZY ROCK",
+  "social": [
+   "https://t.me/lazy_rock_token",
+   "https://t.me/LazyRockBuyBot"
+  ],
+  "symbol": "LAZYROCK",
+  "websites": [
+   "https://lazyrock.fun"
+  ]
+ },
+ {
   "address": "0:26a10a83cfac28049d5dbf0165d783c7743e8213779531de7c20d1512a9de7f5",
   "description": "Not a vegetable.",
   "image": "https://raw.githubusercontent.com/GramLeek/Assets/refs/heads/main/Logo.png",
@@ -6275,6 +6694,21 @@
   "symbol": "LEMONIA",
   "websites": [
    "https://redoifoundation.org"
+  ]
+ },
+ {
+  "address": "0:f56c0aae11740c7d41f025422036aa727801265f0d64d6469481034caa8ada40",
+  "description": "LEVY is the reward token of LEVY Game, a mining tycoon on Telegram. Play, earn LEVY and withdraw it to your TON wallet.",
+  "image": "https://levygame.site/levy/levy-token-v2.png",
+  "name": "LEVY",
+  "social": [
+   "https://t.me/LevyGame_News",
+   "https://t.me/LevyGame_Chat",
+   "https://x.com/LevyGameApp"
+  ],
+  "symbol": "LEVY",
+  "websites": [
+   "https://levygame.site"
   ]
  },
  {
@@ -6974,7 +7408,7 @@
   "address": "0:a93f91bbeb39d931a09e2798991fa5208bc18e64d59d37444b996f58977e3ac2",
   "decimals": 7,
   "description": "Community-driven token supporting decentralized media on TON",
-  "image": "https://wjm4lsfc7cebmh6zmcghc7dx2eemdpl6avhbeamx5nriixem4piq.arweave.net/slnFyKL4iBYf2WCMcXx30QjBvX4FThIBl-tihFyM49E/logo.png",
+  "image": "https://wjm4lsfc7cebmh6zmcghc7dx2eemdpl6avhbeamx5nriixem4piq.arweave.net/uGxIIWyUIumXbdJrJ3flYCQo97mYT760o412tWHtv-Q/logo.png",
   "name": "MEDUZA",
   "social": [
    "https://t.me/meduza_eng",
@@ -7399,7 +7833,7 @@
   "symbol": "MRSL"
  },
  {
-  "address": "0:ee1a0a9953bfc012088ec047be69ba3321e7eea1a8ab4d62cec9dedcfdff0687",
+  "address": "0:3fb914f75f4559987c8af65dd6cc097d877dce2e5b5d86cddec60c4dc68ae64e",
   "description": "based on the post by Durov \"https://t.me/durov/482\"",
   "image": "https://cdn.dexscreener.com/cms/images/1WQ1hE3OJZ-Yc9sC?width=800&height=800&fit=crop&quality=100&format=png",
   "name": "Make TON Great Again",
@@ -7804,6 +8238,23 @@
   ]
  },
  {
+  "address": "0:ef3be87483a9b948dfc437e8a4b1e15db63b6f113ff2b4a4429b6036eaa5da21",
+  "decimals": 9,
+  "description": "NovaPoints (NOVAP) is the airdrop token of the NOVA Telegram Mini App. Fixed supply of 100,000,000 (minting revoked on-chain at deploy); 60% distributed to users via Merkle claims, 15% liquidity (LP locked 12 months), founder 10% in a 2-of-3 vesting escrow.",
+  "image": "https://nova.codiologism.com/nova-points.png",
+  "name": "NovaPoints",
+  "social": [
+   "https://t.me/NovaPointsAirdropBot",
+   "https://t.me/novapoints",
+   "https://x.com/NovaPointsApp"
+  ],
+  "symbol": "NOVAP",
+  "websites": [
+   "https://nova-points.com",
+   "https://nova-points.com/token"
+  ]
+ },
+ {
   "address": "0:7328860ffd6567612e640dbcfedf36adf7c86d3425d05157e691a1fb7cb75c11",
   "description": "This is not just another meme coin. A unique features of our token is its long-term potential, designed to last for decades.",
   "image": "https://github.com/Makssimus/KPUR/blob/main/NPV.png?raw=true",
@@ -8078,8 +8529,8 @@
  {
   "address": "0:87a40a1ccced702093c9d1fdbc2d8addcab4b6bd919d29160fa5a2d756c98bd2",
   "decimals": 9,
-  "description": "Is meme coin designed to bring together padel enthusiasts and users with similar interests.",
-  "image": "https://cdn.prod.blum.codes/14cc6286-3248-4b33-9cb8-f12e9ac5955c/8cdf0613-ef5e-44b7-b917-f429c0de685d",
+  "description": "This is Padel AI project coin. We analyzes padel match videos, creates highlights, tracks player stats, and helps players improve.",
+  "image": "https://raw.githubusercontent.com/DriveCoin/padel/refs/heads/main/padelIcon256.png",
   "name": "Padel",
   "social": [
    "https://t.me/padelco",
@@ -8224,6 +8675,13 @@
   ]
  },
  {
+  "address": "0:9c965c65f569b7fdfce5fe8a737d06ecc84043931defa02b5b49fbba1b5372f1",
+  "description": "\u0422\u043e\u043a\u0435\u043d PERUN \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u0434\u043e\u0445\u043e\u0434\u043d\u044b\u043c \u0438 \u0434\u0435\u0444\u043b\u044f\u0446\u0438\u043e\u043d\u043d\u044b\u043c, \u043f\u0440\u043e\u0446\u0435\u043d\u0442 \u043e\u0442 \u043f\u043e\u043a\u0443\u043f\u043a\u0438 \u0438 \u043f\u0440\u043e\u0434\u0430\u0436\u0438 \u0440\u0430\u0441\u043f\u0440\u0435\u0434\u0435\u043b\u044f\u0435\u0442\u0441\u044f \u043c\u0435\u0436\u0434\u0443 \u0432\u0441\u0435\u043c\u0438 \u0445\u043e\u043b\u0434\u0435\u0440\u0430\u043c\u0438 \u0442\u043e\u043a\u0435\u043d\u0430, \u0430 10% \u043e\u0442 \u043a\u043e\u043c\u0438\u0441\u0441\u0438\u0438 \u0441\u0436\u0438\u0433\u0430\u0435\u0442\u0441\u044f, \u0441\u043e\u043a\u0440\u0430\u0449\u0430\u044f \u043e\u0431\u0449\u0443\u044e \u044d\u043c\u0438\u0441\u0441\u0438\u044e.",
+  "image": "https://i.ibb.co/35S69kD4/Perun-500-jpg.jpg",
+  "name": "PERUN",
+  "symbol": "PERUN"
+ },
+ {
   "address": "0:3ebb001ff040ff689197d8126f7b8fc46aab87805890c942a8a508ee70bc98fc",
   "description": "Pew Lending platform bounty distribution token",
   "image": "https://cdn.notwise.co/pew/jetton/logo.jpg",
@@ -8234,6 +8692,20 @@
   "symbol": "PEW",
   "websites": [
    "https://pew.tg"
+  ]
+ },
+ {
+  "address": "0:26033b0cc9efe6a4fdf1fffc3708ca9c98c1edaf83d502c30e323fcda694e67b",
+  "description": "Plush Fish ($PFISH), a token with no grand mission other than looking cute. A soft blue fish on TON made for memes, good moods and a cozy community.",
+  "image": "https://coin-media.tonfeed.fun/launchpad/images/25413d890adca268dc029d34813622cef2dcb658690f770ba93f2205c42b6759.jpg",
+  "name": "Plush Fish",
+  "social": [
+   "https://t.me/plushfishton",
+   "https://x.com/plushfishton"
+  ],
+  "symbol": "PFISH",
+  "websites": [
+   "https://plushfish.skin/"
   ]
  },
  {
@@ -8371,6 +8843,21 @@
    "https://x.com/poolpepehold"
   ],
   "symbol": "PLPP"
+ },
+ {
+  "address": "0:a3d5c40a3855222579363513e20ca92941b18b49f733c88d8398286d3b23653f",
+  "description": "PULSAR (PLSR) is the coin of PULSAR, a mining game on Telegram: https://t.me/PulsarMinerBot",
+  "image": "https://pulsarmining.github.io/mining-app/plsr.png",
+  "name": "PULSAR",
+  "social": [
+   "https://t.me/PulsarMinerNews",
+   "https://t.me/PulsarMinerPayouts",
+   "https://t.me/PulsarMinerChat"
+  ],
+  "symbol": "PLSR",
+  "websites": [
+   "https://t.me/PulsarMinerBot"
+  ]
  },
  {
   "address": "0:9051b314a9c9ba358afa41d7c8977477484dbcc14a685f9d596bad38c7d0526c",
@@ -8810,8 +9297,8 @@
   ]
  },
  {
-  "address": "0:cf72c510a237fe0ab527c01bd3a2a54ee2cb06a2433bad4ff55dca2bf40c0120",
-  "description": "Quark \u2014 is the in-game currency and serves as a part of economy of the game. The player can mine it through virtual mining in Empire's Battle universe.",
+  "address": "0:ba61fde0bd19ad51f184df9746e475b3e2a08a29f2500661285c21430d688f39",
+  "description": "Quark (QRK) plays an important role in the Empire's Battle in-game economy. It can be mined in the Mine and used for various in-game activities and mechanics, including item synthesis.",
   "image": "https://yellow-narrow-turkey-189.mypinata.cloud/ipfs/bafkreigu3xti73ge2xeejjzimysgk6sczrcxwwil6sgtwbilifnmy24vx4",
   "name": "QUARK",
   "social": [
@@ -8853,6 +9340,22 @@
   "symbol": "QUESTPL",
   "websites": [
    "https://questpl.com/"
+  ]
+ },
+ {
+  "address": "0:cf13ee80b1fe0e18687b869b17e63f8d090ec1313dd68afbfcf3853c9ae8b076",
+  "decimals": 9,
+  "description": "Quantum Yield Voyage is a rocket-themed Telegram Mini App featuring mining, level progression, task rewards, referrals, and mining reward sharing.",
+  "image": "https://web.quantumyieldvoyage.top/qyv-coin.png",
+  "name": "Quantum Yield Voyage",
+  "social": [
+   "https://x.com/QuantumYieldV",
+   "https://www.youtube.com/@QuantumYieldVoyage",
+   "https://t.me/QuantumYieldVoyage"
+  ],
+  "symbol": "QYV",
+  "websites": [
+   "https://home.quantumyieldvoyage.top/"
   ]
  },
  {
@@ -9268,6 +9771,36 @@
   ]
  },
  {
+  "address": "0:290b0668bde7ba746f0e1205e7a9eb66c0b26e39ac56385b7729c7c042e08e64",
+  "description": "RewZo is a TON-based ecosystem with approximately 75000 users.",
+  "name": "RewZo",
+  "social": [
+   "https://t.me/RewZoCommunity",
+   "https://t.me/RewzoBot"
+  ],
+  "symbol": "RWZ",
+  "websites": [
+   "https://dyor.io/ru/token/EQApCwZovee6dG8OEgXnqetmwLJuOaxWOFt3KcfAQuCOZFLN"
+  ]
+ },
+ {
+  "address": "0:8e38d22a180b4e13a06937345fde38cfea103bec227f6824e646d4d6c16401e6",
+  "decimals": 9,
+  "description": "Rhiza Coin (#RZC) is the native utility and governance token of the RhizaCore ecosystem, a self-custody wallet on Gram.",
+  "image": "https://rhizacore.xyz/RZC.png",
+  "name": "RhizaCore",
+  "social": [
+   "https://x.com/RhizaCore",
+   "https://t.me/RhizaCoreNews"
+  ],
+  "symbol": "RZC",
+  "websites": [
+   "https://rhizacore.xyz",
+   "https://rhizacore.online",
+   "https://rhizacore.xyz/mint-policy"
+  ]
+ },
+ {
   "address": "0:48feec2dafa6861a1f9aea05d957d4710955fd32583a856c2a5b0174385ebf31",
   "description": "Rockets (your preferred stickers) and more - https://t.me/rocket_on_ton",
   "image": "https://i.ibb.co/q9D7Vb0/Rocket.png",
@@ -9424,6 +9957,23 @@
   ]
  },
  {
+  "address": "0:3b314a88da34fbcbdfd289526edc83059ac3267b4ccba231712c44f70b33aa5f",
+  "description": "SEN is the native currency of Zen, a Telegram wallet for payments, games and community on TON.",
+  "image": "https://myzen.today/token/sen.png",
+  "name": "SEN",
+  "social": [
+   "https://t.me/zenwallet",
+   "https://t.me/SendZenBot",
+   "https://t.me/gramzonetrade",
+   "https://t.me/cryptospaceBull",
+   "https://x.com/MyZenWallet"
+  ],
+  "symbol": "SEN",
+  "websites": [
+   "https://myzen.today"
+  ]
+ },
+ {
   "address": "0:8f794cca9279de32503551b8af10bc5df2515403fa1a397f66f4f3dce1dea51d",
   "decimals": 9,
   "description": "SerpoCoin is a DeFi Web3 utility token built on the TON blockchain, inspired by the legendary Serpo exchange \u2014 a story of connection between humans and an advanced alien civilization.",
@@ -9498,6 +10048,20 @@
    "https://t.me/ShhhToshiChat"
   ],
   "symbol": "SHHHT"
+ },
+ {
+  "address": "0:632a184214901e0f1f95a3feb7f12127140c46b52260a94e214f344f87cddb0e",
+  "description": "Shiba Inu is a fan token inspired by the original Shiba Inu meme, created on the TON blockchain by the MEMES project. Not affiliated with Shiba Inu.",
+  "image": "https://cdn.memesc.org/ipfs/bafkreigtpbhfbe4rkxp64urg42btn7ekt4d2xqpyq33h3t3booi6lznun4",
+  "name": "Shiba Inu",
+  "social": [
+   "https://t.me/memesxy",
+   "https://x.com/memeland_tg"
+  ],
+  "symbol": "SHIB",
+  "websites": [
+   "https://memesc.org"
+  ]
  },
  {
   "address": "0:2e584f9b551eced5b4a4c0dfe63ddca2be92b0e657d6738eec82fb9ccf2cd9e3",
@@ -9677,6 +10241,21 @@
   "symbol": "SNOOP",
   "websites": [
    "https://snoopton.xyz"
+  ]
+ },
+ {
+  "address": "0:25e112ea4dace9c5c1ddd72d205a067d04f813031fd5de6ae91f611fbe936cfc",
+  "description": "SNOW is the reward token of SNOW, a Christmas earn game on Telegram. Play, earn SNOW and withdraw it to your TON wallet.",
+  "image": "https://snowearn.site/brand/snow-coin-512.png",
+  "name": "SNOW",
+  "social": [
+   "https://t.me/SnowEarnOfficialChannel",
+   "https://t.me/SnowEarnOfficialGroup"
+  ],
+  "symbol": "SNOW",
+  "websites": [
+   "https://snowearn.site",
+   "https://t.me/SnowEarnApp/play"
   ]
  },
  {
@@ -10262,6 +10841,21 @@
   ]
  },
  {
+  "address": "0:ae873a40b9f3c5aaf2158ad660f29fcda78f1150f1b6196324bf9265722c6fc1",
+  "description": "SYN is the token of Syndicate Miner, a mining game in Telegram on TON. Every SYN is backed by Gram held in an on-chain treasury: the floor price equals the reserve divided by the supply, and the contract never lets it fall. At most 1,000,000 SYN can circulate, issued on a schedule that halves every six months.",
+  "image": "https://syndicate-backend-production-c797.up.railway.app/syn/logo.jpg",
+  "name": "Syndicate Miner Token",
+  "social": [
+   "https://t.me/syndicateminer",
+   "https://t.me/Syndicatesguad"
+  ],
+  "symbol": "SYN",
+  "websites": [
+   "https://t.me/Syndicate_miner_bot/app",
+   "https://syndicateminer.com"
+  ]
+ },
+ {
   "address": "0:04972ad5df6536d17c2e07723522e92abe91552f04f4977c292c2ff5f1a500a9",
   "description": "Sapphire Token promises to be very successful, the token has very good investors who will help the token develop. You will not regret buying the token",
   "image": "https://cdn.blum.codes/9df2bac3-10c4-4e29-af64-afaa1f8e486b/a4832155-366b-4954-81ce-ebf7f4973242",
@@ -10414,19 +11008,19 @@
   ]
  },
  {
-  "address": "0:289f694243d4efd349caf285f7492e4a089ff81d43b934d26005b03483caba60",
-  "description": "The TONBINGO ecosystem's utility token on the TON blockchain",
-  "image": "https://raw.githubusercontent.com/locazia/assets/refs/heads/main/talon-logo.png",
+  "address": "0:35c72109a0c4168b100c40925f45cb589d43129ab80c1f103fe12c2bb9edc14f",
+  "description": "The DIGITAL LAW ecosystem's utility token on the TON blockchain",
+  "image": "https://raw.githubusercontent.com/delpydoc/images/a33f0d8f3e8bc9910ebbd502a7890ff5f2cff542/talon-logo-transparent.png",
   "name": "TALON",
   "social": [
-   "https://t.me/tonbingonews",
-   "https://t.me/tonbingoworld",
-   "https://youtube.com/@tonbingo"
+   "https://x.com/digitallawclub",
+   "https://www.youtube.com/@digitallawclub",
+   "https://t.me/digitallawnews",
+   "https://t.me/digitallawworld"
   ],
   "symbol": "TALON",
   "websites": [
-   "https://taloncoin.io/",
-   "https://tonbingo.com/"
+   "https://talon.club/"
   ]
  },
  {
@@ -10578,6 +11172,17 @@
   "symbol": "TCOIN",
   "websites": [
    "https://tcoin.tech"
+  ]
+ },
+ {
+  "address": "0:16aad68a72c08d93dca99cd66f2368f8ee7c48659f38bf7a0633b6a4fea025b5",
+  "description": "TEACOIN (TEA) is a TON Jetton issued for the DAVIDTEA ecosystem. Planned uses include customer loyalty rewards, payments at partner stores, cargo shipping from China, airport transfers, and tours in Hainan. These integrations are not yet live.",
+  "image": "https://davidtea.ru/image/catalog/teacoin_tea.png",
+  "name": "Teacoin",
+  "symbol": "TEA",
+  "websites": [
+   "https://davidtea.ru",
+   "https://davidtea.ru/teacoin.html"
   ]
  },
  {
@@ -10862,7 +11467,7 @@
   "address": "0:11b84c232ea6bf8ecc678d5ddc0faddedd291b29b4f9789ed2788e2660a79e0c",
   "decimals": 9,
   "description": "TIME is the utility token of Stellarium, a live Telegram Mini App with collectible on-chain planets, protocol-level demurrage, and a transparent three-level referral system.",
-  "image": "https://memetimeton.fun/logo.png",
+  "image": "https://stellarium.fun/logo.png",
   "name": "TIME",
   "social": [
    "https://t.me/Timegalaxy_bot",
@@ -10870,7 +11475,7 @@
   ],
   "symbol": "TIME",
   "websites": [
-   "https://memetimeton.fun/"
+   "https://stellarium.fun/"
   ]
  },
  {
@@ -10922,10 +11527,46 @@
   ]
  },
  {
-  "address": "0:ed140aeccf74a27911457b191e1e7577743b646e9d933b5c0f45678ae6644005",
-  "description": "TMK is TONMarket.io\u2019s utility token for rewards, participation, and future staking.",
+  "address": "0:a430ae1bacb2cf5008f3088a7c69867f3eb934b075c2c22bb4e1b986f97ad97f",
+  "description": "These jettons confirm ownership of TVERLOFT staked on JVault",
+  "image": "https://jvault.xyz/media/staking_v2/images/mainnet_TLOFT-USDT.webp",
+  "name": "TLOFT staked on JVault.xyz-180D",
+  "social": [
+   "https://t.me/tverloft",
+   "https://t.me/+X1xtthQXyfhiNTcy",
+   "https://t.me/tverloftbot",
+   "https://dexscreener.com/ton/EQDnY9OB8vss3wtEZ3BgCuDoFopw7wqpE8397yc8RM2CCsEQ",
+   "https://app.ston.fi/swap?chartVisible=false&ft=TON&tt=EQBvfpasf82aAQUkdGZBuAxlcUR3Al7vY1T7ifC6UXAnnhhA&referral_address=UQAlq03heorB3yKmezCnaMVO7fJuiz0PYNqh5rG4i8hFEJHj"
+  ],
+  "symbol": "0 st-TLOFT-180D",
+  "websites": [
+   "https://tverloft.ru",
+   "https://tverloft.ru/web3/"
+  ]
+ },
+ {
+  "address": "0:a8f014913cd83f3a72127d03605ae33e7ae2802eb34bd7f24b838d3a633f945e",
+  "description": "These jettons confirm ownership of TVERLOFT staked on JVault",
+  "image": "https://jvault.xyz/media/staking_v2/images/mainnet_TLOFT-USDT.webp",
+  "name": "TLOFT staked on JVault.xyz-90D",
+  "social": [
+   "https://t.me/tverloft",
+   "https://t.me/+X1xtthQXyfhiNTcy",
+   "https://t.me/tverloftbot",
+   "https://dexscreener.com/ton/EQDnY9OB8vss3wtEZ3BgCuDoFopw7wqpE8397yc8RM2CCsEQ",
+   "https://app.ston.fi/swap?chartVisible=false&ft=TON&tt=EQBvfpasf82aAQUkdGZBuAxlcUR3Al7vY1T7ifC6UXAnnhhA&referral_address=UQAlq03heorB3yKmezCnaMVO7fJuiz0PYNqh5rG4i8hFEJHj"
+  ],
+  "symbol": "0 st-TLOFT-90D",
+  "websites": [
+   "https://tverloft.ru",
+   "https://tverloft.ru/web3/"
+  ]
+ },
+ {
+  "address": "0:f5aa82013244f2ca6c5b38bfb019bcd62c158ddf569cbb84a2fce6c2eec32cfa",
+  "description": "TMK is TonMarket.io\u2019s utility token for rewards, participation, and future staking.",
   "image": "https://tonmarket.io/logo.png",
-  "name": "TONMarket Token",
+  "name": "TMK",
   "social": [
    "https://t.me/TonMarket_Prediction"
   ],
@@ -11226,6 +11867,32 @@
   ]
  },
  {
+  "address": "0:9c5cac181820999f3423f6fc3083c63e17777c1fb728c3e330823f294c5aee05",
+  "description": "WEB3 producer for content creators (content monetization platform). TRIBE is a multimedia blockchain marketplace specifically for creators (digital artists) of quality content, who make their NFTs available for use by buyers and collectors.",
+  "image": "https://tribeton.io/pitch/assets/logo.png",
+  "name": "Tribe",
+  "social": [
+   "https://t.me/tribe_ton",
+   "https://t.me/tribeton",
+   "https://t.me/tribes_ton",
+   "https://x.com/tribeton",
+   "https://youtube.com/@tribe_ton",
+   "https://linkedin.com/company/tribe-ton"
+  ],
+  "symbol": "TRIBE",
+  "websites": [
+   "https://tribeton.io",
+   "https://doc.tribeton.io"
+  ]
+ },
+ {
+  "address": "0:b87c08e4618a23a89315df9c5aee5dbd0f8c6c5731c6e8d2de5c8a7e276ffd58",
+  "description": "Fixed-supply utility token of the Wizard Trend ecosystem.",
+  "image": "https://wiztrnd.info/token/trnd-logo-v1.png",
+  "name": "Wizard Trend",
+  "symbol": "TRND"
+ },
+ {
   "address": "0:147ff83eb90302a89630cbdc46515c2b3262b6d14b14257553df18c4ebbd7bf5",
   "description": "TROCK is the utility token of the TonRocket ecosystem on TON. Users can mine tokens, collect NFTs, and participate in community activities through the TonRocket Telegram bot.",
   "name": "TonRocket",
@@ -11437,7 +12104,7 @@
  },
  {
   "address": "0:487afc4d395ab77aada45930046d0d7a6d9501eb085d9b66fb1cdf1b9e856567",
-  "description": "Deployed from sTONks",
+  "description": "\ud83d\udc8e \u0421\u043e\u0437\u0434\u0430\u043d \u0434\u043b\u044f \u0434\u0435\u0444\u0438\u0446\u0438\u0442\u0430. $MB \u0434\u043e\u0431\u044b\u0432\u0430\u0435\u0442\u0441\u044f \u043a\u0430\u043a \u0442\u043e\u043a\u0435\u043d \u0432\u043e\u0437\u043d\u0430\u0433\u0440\u0430\u0436\u0434\u0435\u043d\u0438\u044f, \u0430 \u043f\u0440\u0438 \u043a\u0430\u0436\u0434\u043e\u0439 \u043f\u043e\u043a\u0443\u043f\u043a\u0435 \u0438\u043b\u0438 \u043f\u0440\u043e\u0434\u0430\u0436\u0435 15 \u043f\u0440\u043e\u0446\u0435\u043d\u0442\u043e\u0432 \u0442\u043e\u043a\u0435\u043d\u043e\u0432 \u0441\u0436\u0438\u0433\u0430\u044e\u0442\u0441\u044f \u043d\u0430\u0432\u0441\u0435\u0433\u0434\u0430, \u043f\u043e\u0441\u0442\u0435\u043f\u0435\u043d\u043d\u043e \u0441\u043e\u043a\u0440\u0430\u0449\u0430\u044f \u043e\u0431\u0449\u0435\u0435 \u043f\u0440\u0435\u0434\u043b\u043e\u0436\u0435\u043d\u0438\u0435. t.me/MusicMiningMB_Bot",
   "image": "https://i.ibb.co/1Y4Mnkm3/1000087656-jpg.jpg",
   "name": "The musical bomb",
   "social": [
@@ -11521,18 +12188,19 @@
  },
  {
   "address": "0:89928f462604157349faca1b37a5924fd3e8393523c901c10102d7f007697c06",
-  "description": "UCB - \u044d\u0442\u043e \u0441\u0438\u043c\u0432\u043e\u043b \u043d\u0430\u0448\u0435\u0433\u043e \u043a\u0440\u0438\u043f\u0442\u043e-\u0431\u0440\u0430\u0442\u0441\u0442\u0432\u0430. \u041c\u044b \u0441\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u043e \u0442\u0440\u0435\u0439\u0434\u0435\u0440\u043e\u0432 \u0438 \u043d\u043e\u0432\u0430\u0442\u043e\u0440\u043e\u0432, \u043e\u0431\u044a\u0435\u0434\u0438\u043d\u0435\u043d\u043d\u044b\u0445 \u0446\u0435\u043b\u044c\u044e \u043f\u043e\u043a\u043e\u0440\u0438\u0442\u044c \u043c\u0438\u0440 \u043a\u0440\u0438\u043f\u0442\u043e\u0432\u0430\u043b\u044e\u0442 \u0432\u043c\u0435\u0441\u0442\u0435",
-  "image": "https://bidask.finance/api/image/download/358f77ea7bd33d8ada403048f36c211a",
+  "description": "UCB - this is a symbol of our crypto brotherhood. We are a community of traders and innovators united by the goal of conquering the world of cryptocurrencies together",
+  "image": "https://raw.githubusercontent.com/2434027-source/2434027-source.github.io/refs/heads/main/Logo_UCB.jpg",
   "name": "United Crypto Boys",
   "social": [
    "https://t.me/United_Crypto_Boys",
    "https://t.me/unitedcryptoboyschat",
    "https://www.youtube.com/@UnitedCryptoBoys",
-   "https://x.com/UnitedCryptoBoy"
+   "https://x.com/UnitedCryptoBoy",
+   "https://www.instagram.com/unitedcryptoboys.ucb"
   ],
   "symbol": "UCB",
   "websites": [
-   "https://unitedcryptoboys.online"
+   "https://unitedcryptoboys.com"
   ]
  },
  {
@@ -11712,6 +12380,20 @@
   ]
  },
  {
+  "address": "0:1c8124ed5789551d371861969f872ba50f981bea1873491c1c0d12aa094198c2",
+  "description": "UTYAN - Telegram's little companion. A community token inspired by the experimental 3D duck companion found in Telegram's open-source iOS repository. Deployed from sTONks.",
+  "image": "https://img.stonks.cash/fcd27fd4-02c8-4f2f-956d-10005cd64ef3.webp",
+  "name": "UTYAN",
+  "social": [
+   "https://t.me/UtyanAii",
+   "https://x.com/utyanai"
+  ],
+  "symbol": "UTYAN",
+  "websites": [
+   "https://utyan.best/"
+  ]
+ },
+ {
   "address": "0:1b12eb7baeb51a4a690db86f2c7cf9aab704cb766b332fe9674228e609788b43",
   "decimals": 9,
   "description": "Due to current market conditions I now identify as a memecoin.  \n\nThe ticker is $UWU.",
@@ -11795,6 +12477,13 @@
   ]
  },
  {
+  "address": "0:981c44190fe5a9e09de7837c8926299a2509a2387f269f9d794c2526dfd826b5",
+  "description": "\u0422\u043e\u043a\u0435\u043d $VELES \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u0434\u043e\u0445\u043e\u0434\u043d\u044b\u043c \u0438 \u0434\u0435\u0444\u043b\u044f\u0446\u0438\u043e\u043d\u043d\u044b\u043c, \u043f\u0440\u043e\u0446\u0435\u043d\u0442 \u043e\u0442 \u043f\u043e\u043a\u0443\u043f\u043a\u0438 \u0438 \u043f\u0440\u043e\u0434\u0430\u0436\u0438 \u0440\u0430\u0441\u043f\u0440\u0435\u0434\u0435\u043b\u044f\u0435\u0442\u0441\u044f \u043c\u0435\u0436\u0434\u0443 \u0432\u0441\u0435\u043c\u0438 \u0445\u043e\u043b\u0434\u0435\u0440\u0430\u043c\u0438 \u0442\u043e\u043a\u0435\u043d\u0430, \u0430 10% \u043e\u0442 \u043a\u043e\u043c\u0438\u0441\u0441\u0438\u0438 \u0441\u0436\u0438\u0433\u0430\u0435\u0442\u0441\u044f, \u0441\u043e\u043a\u0440\u0430\u0449\u0430\u044f \u043e\u0431\u0449\u0443\u044e \u044d\u043c\u0438\u0441\u0441\u0438\u044e.",
+  "image": "https://i.ibb.co/hPs6fh9/1000025363-jpg.jpg",
+  "name": "VELES",
+  "symbol": "VELES"
+ },
+ {
   "address": "0:df8257eb7f43acdfc70a3c768e2aa41e9c9a65b36b3471ecbc69c4058cf0bf54",
   "description": "VERT is a utility token designed to power the Vertus ecosystem, simplifying cryptocurrency access through Web3 integration on Telegram.",
   "image": "https://api.thevertus.app/assets/vert_coin.png",
@@ -11804,6 +12493,21 @@
    "https://x.com/the_vertus"
   ],
   "symbol": "VERT"
+ },
+ {
+  "address": "0:ae82907ea35ff7d938e65fd81a1fccd2df2107404b193e2f323a016dab173703",
+  "description": "VEXA is the reward token of the VEXA ecosystem on TON. Complete tasks, participate in challenges and competitions, and earn VEXA rewards.",
+  "image": "https://i.postimg.cc/prVhmJsd/file-00000000e06c82089168bfd648cc0f67.png",
+  "name": "VEXA",
+  "social": [
+   "https://t.me/VEXA1coin",
+   "https://t.me/VEXA1coinBOT",
+   "https://x.com/VEXA1coin"
+  ],
+  "symbol": "VEXA",
+  "websites": [
+   "https://vexacoin.replit.app/"
+  ]
  },
  {
   "address": "0:3eef98fda0a790a6c88fc65d8e540358b01d029c6872fbfbbd6a04f0c32a3e1b",
@@ -11828,6 +12532,24 @@
    "https://youtube.com/@victorscompany"
   ],
   "symbol": "VIC",
+  "websites": [
+   "https://victors.company"
+  ]
+ },
+ {
+  "address": "0:e3a65933a97b5e4e0ad162ded7b6f5f1a13f9cb0bc612ad09bb066660c0b660f",
+  "decimals": 9,
+  "description": "VICX is the native token of Victor's Company, a Proof-of-Holding mining game on TON inside Telegram. It replaces the original VIC token. Hold VICX to level up, mine every 24 hours, play the Arcade and earn VICX, with payouts landing on-chain.",
+  "image": "https://victors.company/assets/vicx.webp",
+  "name": "Victor's Company",
+  "social": [
+   "https://t.me/victors_company",
+   "https://t.me/VictorsCompanyChat",
+   "https://x.com/VictorsCompany",
+   "https://youtube.com/@victorscompany",
+   "https://t.me/Victors_Company_bot/app"
+  ],
+  "symbol": "VICX",
   "websites": [
    "https://victors.company"
   ]
@@ -11896,7 +12618,7 @@
   "image": "https://raw.githubusercontent.com/mR-vnukICH/art/main/logo/logo.png",
   "name": "VNUK",
   "social": [
-   "https://t.me/vnukton"
+   "https://t.me/VNUKonTON"
   ],
   "symbol": "VNUK",
   "websites": [
@@ -11973,6 +12695,20 @@
   "symbol": "WAAO",
   "websites": [
    "https://www.waao.io"
+  ]
+ },
+ {
+  "address": "0:d5da3c743c784d2f335ea9ff8448eb2812c7d6da8fb2461c5945b1bfa13464d0",
+  "description": "WAG community token on TON, the Telegram mini app.",
+  "image": "https://walhouse.xyz/assets/wag-token.png",
+  "name": "WAG",
+  "social": [
+   "https://t.me/wag_house",
+   "https://x.com/waghouses"
+  ],
+  "symbol": "WAG",
+  "websites": [
+   "https://walhouse.xyz"
   ]
  },
  {
@@ -12576,6 +13312,23 @@
   "symbol": "ZOICH"
  },
  {
+  "address": "0:98f0b9c07ebd0d320c34486051912ca446e632e5f0a4aefbb84d4c6dfcef8547",
+  "decimals": 9,
+  "description": "Join our ZOMBIE MINER bot on Telegram to mine the ZOM coin and earn daily profits",
+  "image": "https://i.ibb.co/ch5N9v4B/IMG-20261110-190957-352.jpg",
+  "name": "ZOM",
+  "social": [
+   "https://t.me/ZOMBIE_MINER_bot",
+   "https://t.me/ZOMBI_UPDATE",
+   "https://t.me/ZOMBI_PAYMENTS",
+   "https://t.me/ZOMBI_COMMUNITY"
+  ],
+  "symbol": "ZOM",
+  "websites": [
+   "https://zombie-mine.vercel.app/"
+  ]
+ },
+ {
   "address": "0:54f5925daff803c9f6f6abb77be4ff36d53cea2b6d4049fd42247a7803154668",
   "description": "ZTX909 is a utility token that will serve as the key to our upcoming marketplace. We are preparing to offer Telegram Premium, Stars, and NFT gifts at some of the lowest prices on the market exclusively for holders. Hold ZTX909 and get the best Telegram perks for a fraction of the price! \ud83d\ude80",
   "image": "https://i.ibb.co/Zp86hqwp/photo-2026-03-14-19-34-58.jpg",
@@ -12714,6 +13467,11 @@
    "https://aravt.io",
    "https://app.aravt.io"
   ]
+ },
+ {
+  "address": "0:30a3395df44cecb0977d238f2fd61c2ce30160ffc0ee86407b61e36aff6de12c",
+  "name": "Xetra-Gold xStock",
+  "symbol": "4GLDx"
  },
  {
   "address": "0:14d5f5e4d9d343db5d97e52cc78fa1fd2b1d97d05d8e133b3e0fe74a9463054f",
@@ -12899,6 +13657,11 @@
   "address": "0:6681d535a453dbe254d74cf982ff0fe16b6e60f074a800b10b6a0f71ea4106fb",
   "name": "American Electric Power xStock",
   "symbol": "AEPx"
+ },
+ {
+  "address": "0:88a4d37fc87ab0078ffd833c8ceee2023ac58f709dd627ae2f2611cea45b3f96",
+  "name": "The AES xStock",
+  "symbol": "AESx"
  },
  {
   "address": "0:55939acc689d6562f87901d99cd3f3c931bee217e662e3598addd017fbde54b3",
@@ -13146,6 +13909,11 @@
   "symbol": "ANTOx"
  },
  {
+  "address": "0:5f6223160940ef15dcdf56dfb441cb1430e5134254ba1dd34a878dbd8ecab802",
+  "name": "Anthropic xStock",
+  "symbol": "ANTx"
+ },
+ {
   "address": "0:01a2ebc4e5eb3a95ab117505edff39db5ba8fcf49c953af3f08f0c736f6abb6f",
   "name": "AutoNation xStock",
   "symbol": "ANx"
@@ -13216,6 +13984,11 @@
   "symbol": "AREx"
  },
  {
+  "address": "0:fb9eaf4a17dde3e138c76e29dcc855dbdbaa00750f3eda2e79bdf07062d9b782",
+  "name": "ARK Blockchain & Fintech Innovation ETF xStock",
+  "symbol": "ARKFx"
+ },
+ {
   "address": "0:037d812d1906c1a1b9decd4a3724b2b49e3dad944ea0bde2cf46b5a66a09ffcc",
   "name": "Aramark xStock",
   "symbol": "ARMKx"
@@ -13259,6 +14032,11 @@
   "address": "0:67d90a7735d6fc9c1752c896986e12773da467ba68e55eebd23d3f39725cd206",
   "name": "ASMPT xStock",
   "symbol": "ASMPTx"
+ },
+ {
+  "address": "0:f3fca2b86a59c029fa38a7ae31c7d1a783d6d1068a7a9d40b069396e06bdf70a",
+  "name": "Ascendis Pharma A/S xStock",
+  "symbol": "ASNDx"
  },
  {
   "address": "0:19664ea2f9da7df9d9edcbd1721ed949d247816cf98641b2c6da3efa4fb394c4",
@@ -13531,6 +14309,11 @@
   "symbol": "BENx"
  },
  {
+  "address": "0:7cfd03e6446592660f8c2704c8a3fdc65742e6241e4e9c560fb89fc83b54fb4c",
+  "name": "BeOne Medicines xStock",
+  "symbol": "BEONEx"
+ },
+ {
   "address": "0:2f112e0f71010f95c6ab5ff5bf9af299992be18a71e0d97591fa56808d129c43",
   "name": "Brookfield Renewable xStock",
   "symbol": "BEPCx"
@@ -13601,6 +14384,11 @@
   "symbol": "BIOx"
  },
  {
+  "address": "0:bbb970e6a570dcf95273e471bea6ec918793699996e63746bbe776a3708d78c6",
+  "name": "Birkenstock xStock",
+  "symbol": "BIRKx"
+ },
+ {
   "address": "0:3c0693d9b2add7e723df3c031edf7ecc7d5d968bed20e8bf0a6ba11d548ddefc",
   "name": "Volatility Shares 2x Bitcoin Strategy xStock",
   "symbol": "BITXx"
@@ -13639,6 +14427,11 @@
   "address": "0:e15267fa686cf578498fbe4b51ea364cce507726fcdcd637997e39ca16d45efd",
   "name": "Bullish xStock",
   "symbol": "BLSHx"
+ },
+ {
+  "address": "0:e11d2f2c5db183351ab3be8d4c962ee3c501cc8259e1fd553070bcd93e36b4c2",
+  "name": "BitMine Immersion Technologies Series A Perpetual Preferred xStock",
+  "symbol": "BMNPx"
  },
  {
   "address": "0:2f2fe596845939d4313376713b7ec916a62a7d105655f094c902365f1b181822",
@@ -13806,6 +14599,11 @@
   "symbol": "BWAx"
  },
  {
+  "address": "0:1d515d5e19d98b616cef72dc6a790218ae6272601e9c0053a979e453773c69ca",
+  "name": "Breakwave Tanker Shipping xStock",
+  "symbol": "BWETx"
+ },
+ {
   "address": "0:8fec0a1bb2d9a74826694ccc2782743940806ddaace7535f72ea3e5a66f2fcfe",
   "name": "BWX Technologies xStock",
   "symbol": "BWXTx"
@@ -13906,9 +14704,19 @@
   "symbol": "CAVAx"
  },
  {
+  "address": "0:b4558fbcb56072a2e448475e9ab2ceb0a92a54ee7ee1c2e23b53e8951809d503",
+  "name": "Central Bancompany xStock",
+  "symbol": "CBCx"
+ },
+ {
   "address": "0:7b35aa2e5e88c93dd17e09e05e392424afdf798aac8f22991502791a096eea02",
   "name": "Commerzbank xStock",
   "symbol": "CBK.DEx"
+ },
+ {
+  "address": "0:eba1d5b60257585a201df13dedec9fc484282702e7365b88b126f00181d9cc4e",
+  "name": "Cboe Global Markets xStock",
+  "symbol": "CBOEx"
  },
  {
   "address": "0:3521a18f7896ac9084bde005157808adf7b47476f027f293998a831f7e5fdc1c",
@@ -14176,6 +14984,11 @@
   "symbol": "CMIx"
  },
  {
+  "address": "0:764fe0b8f8c922d6c33b97d8b9f6200d041d730035d0f58dc6500215e2d2622f",
+  "name": "China Mobile xStock",
+  "symbol": "CMOBIx"
+ },
+ {
   "address": "0:9f4768fc97086936bacdf47ed67e291c3a77341dd3b41705068cdbeea221a704",
   "name": "CMS Energy xStock",
   "symbol": "CMSx"
@@ -14196,9 +15009,19 @@
   "symbol": "CNCx"
  },
  {
+  "address": "0:b44ba9b098b97234f37ccf589ea2df616c31b7f82be44af504172ab5edd8f3b2",
+  "name": "CNH Industrial xStock",
+  "symbol": "CNHx"
+ },
+ {
   "address": "0:8155371ba43c3bb839792e5dee5be1d20097eba65797b8a4636cf9025583a634",
   "name": "Core & Main xStock",
   "symbol": "CNMx"
+ },
+ {
+  "address": "0:c098c5657f80c39decdc601a04f79e4adda4013c586387a63eb56f4a3271c6ed",
+  "name": "CNOOC xStock",
+  "symbol": "CNOOCx"
  },
  {
   "address": "0:7c0af9edf8613182f538bf45e32df4696aada9edb643091fa1b08537cdc58a9b",
@@ -14219,6 +15042,11 @@
   "address": "0:af9383aada5e58b6cfd2ed0e23d3c7c1f45b73c77218fbb508d40aacb322860e",
   "name": "Coinbase xStock",
   "symbol": "COINx"
+ },
+ {
+  "address": "0:227f7b42fdf93d25ef2695a6ada855ef25a271c52f474f3ba15decdc3d37edbf",
+  "name": "Coca-Cola Consolidated xStock",
+  "symbol": "COKEx"
  },
  {
   "address": "0:50c073db99e5583b501f465849822aec468f281d33faf262c390c5481f86d9f0",
@@ -14364,6 +15192,16 @@
   "address": "0:a5d4404ce906adcd58f890a3fe26fe8a578b6267cfb640874fe1d40c56bcf87f",
   "name": "CRH xStock",
   "symbol": "CRHx"
+ },
+ {
+  "address": "0:3411ba9beb27fff1e3d88ea664211bcae0df799722d7ef815e14afcd0595a4d4",
+  "name": "Charles River Laboratories International xStock",
+  "symbol": "CRLx"
+ },
+ {
+  "address": "0:88faee569c645fe21db3c21b2eca5e13081b32fb6ff3287d54fddc451aff816d",
+  "name": "Critical Metals xStock",
+  "symbol": "CRMLx"
  },
  {
   "address": "0:67b74bc29d9562d9874592f80ce605dcc4cda4c8fd147f8dbde6228e18265196",
@@ -14526,6 +15364,11 @@
   "symbol": "CWx"
  },
  {
+  "address": "0:6cf952954809e401850cc657f89a09548a16ca8fe1e2109c25632d91fc5562e9",
+  "name": "Cypherpunk Technologies xStock",
+  "symbol": "CYPHx"
+ },
+ {
   "address": "0:2f9f98838abce3fcc4772c71c8e6daeac9bf656a7e8c0522d33decf7a2233067",
   "name": "Caesars Entertainment xStock",
   "symbol": "CZRx"
@@ -14574,6 +15417,11 @@
   "address": "0:4fd18fe694edc280be94c055c7ac7836c3a9b1e1a924a87da2afa0a603717c26",
   "name": "Donaldson xStock",
   "symbol": "DCIx"
+ },
+ {
+  "address": "0:20ef2e811303abf057e5b3826fe4d72cffc61f60d36092c66af0e3ca694d3f22",
+  "name": "DDC Enterprise xStock",
+  "symbol": "DDCx"
  },
  {
   "address": "0:5d0686ec473c888f2c097b933d16744106584b9fb6c4b30d072d7c0c80e1d0eb",
@@ -14716,6 +15564,11 @@
   "symbol": "DOWx"
  },
  {
+  "address": "0:6bb8aff3840f01373755347771c47f62062ecbacedfce26c2337374026a297cd",
+  "name": "Amdocs xStock",
+  "symbol": "DOXx"
+ },
+ {
   "address": "0:100f06e3e010b54587ebda10bb9cb016f0bbe760f1735f7d6870d42c16fa4a47",
   "name": "Diploma xStock",
   "symbol": "DPLMx"
@@ -14824,6 +15677,11 @@
   "address": "0:27ed7915dfcfe0350e9845a71635fbc4c7aa4e5fa96e3ed47f96b6a095adf0e9",
   "name": "Everus Construction xStock",
   "symbol": "ECGx"
+ },
+ {
+  "address": "0:7ae5fdaabc227f57c944ec1a8ba0a4e344a2ec4751dd9bf0950469432086a833",
+  "name": "EchoStar xStock",
+  "symbol": "ECHOx"
  },
  {
   "address": "0:c9c29cd7109ae718edf6db4e354b3679714dae56ab3af1375d04aae675f862e6",
@@ -15306,6 +16164,11 @@
   "symbol": "FLNCx"
  },
  {
+  "address": "0:8b2b6740adf89f940db737fb12e29410a8253d071a6553ca8a768ef20615ee60",
+  "name": "iShares Floating Rate Bond xStock",
+  "symbol": "FLOTx"
+ },
+ {
   "address": "0:b3bfd6c1f82511c9920c5599d0341c36d360380b22f6c43277bbe27a0c924738",
   "name": "Franklin U.S. Mid Cap Multi-Factor xStock",
   "symbol": "FLQMx"
@@ -15364,6 +16227,11 @@
   "address": "0:a179e9754877e65c93ce0e51fb10814d887fb3fbc94d8c26144771261ccbbbc3",
   "name": "Shift4 Payments xStock",
   "symbol": "FOURx"
+ },
+ {
+  "address": "0:c46ee41ad65b8a83884cf83882377e7ea0ec979538705c2e3df0c7f918e13736",
+  "name": "Fox xStock",
+  "symbol": "FOXAx"
  },
  {
   "address": "0:6f46aada6468392d1fd25c5ac3ef47e08b20172df4f1ae5580e97b1025dd711a",
@@ -15434,6 +16302,11 @@
   "address": "0:cf9f361d470b9e3f7679ce3b7da531cc3b1fdd6467a5e1f7b87efd2e535c4cab",
   "name": "Fortive xStock",
   "symbol": "FTVx"
+ },
+ {
+  "address": "0:f1a11399c8b07674794c32129d134b0b642b0d3f25139ae2a9d8bf9c59abb772",
+  "name": "Furukawa Electric xStock",
+  "symbol": "FURKWx"
  },
  {
   "address": "0:d328f16cd541d5683e95d4f6086a2ec92640070012b1f72d2a78c04f6d6dd432",
@@ -15691,6 +16564,11 @@
   "symbol": "GTLBx"
  },
  {
+  "address": "0:b2a09fa628cdfa9a7e41a6cb88f8ff2b1adb1843c468f817af916203b863e514",
+  "name": "ZoomInfo Technologies xStock",
+  "symbol": "GTMx"
+ },
+ {
   "address": "0:f6ef14b288d744a526ee62935e078d5a759ef5064bdf2fd328ce22ffc0169f2a",
   "name": "Guidewire Software xStock",
   "symbol": "GWREx"
@@ -15731,6 +16609,16 @@
   "symbol": "HALx"
  },
  {
+  "address": "0:8b1363983046d39b43f03b70ee40ae5b125d29920424349cb0722836bd7ffc76",
+  "name": "HANMI Semiconductor xStock",
+  "symbol": "HANMSx"
+ },
+ {
+  "address": "0:a4375930e0e6ed67eecc9cc89dd260f9bd1be3396c41b908ca7a1c9b66a1805f",
+  "name": "Hanwha Systems xStock",
+  "symbol": "HANWHAx"
+ },
+ {
   "address": "0:4b53d8df04c17501b2ab4e956c09dc24c3ceca5b5b4930bc9c30bb1ebaef22f4",
   "name": "Hasbro xStock",
   "symbol": "HASx"
@@ -15754,6 +16642,11 @@
   "address": "0:3d6bd895abd54cf3e2aea005e192eefa76921b5c4d8672101ef439c482d67cd3",
   "name": "HCA Healthcare xStock",
   "symbol": "HCAx"
+ },
+ {
+  "address": "0:86b99fbdbd0315893b2ae38112d136c04c62358ba70267c2a89eb2e21a2048dd",
+  "name": "HD Korea Shipbuilding & Offshore Engineering xStock",
+  "symbol": "HDKSOx"
  },
  {
   "address": "0:bfd9349cfada0ab67e69b07e0b158671b5c31712e37110f1fd4485c1c575b8cd",
@@ -15811,6 +16704,11 @@
   "symbol": "HIMSx"
  },
  {
+  "address": "0:ee9f7af4ee2638076943ceed49a8c93474c668387c2481af4541e0954d81a49d",
+  "name": "Hitachi xStock",
+  "symbol": "HITACHx"
+ },
+ {
   "address": "0:3ac6e362192d27f253d4f7c399600a6758585f21dbdbf619ceb97ec82192dea0",
   "name": "Hong Kong and China Gas xStock",
   "symbol": "HKCGAx"
@@ -15864,6 +16762,11 @@
   "address": "0:f863fe29f59edfeb99daa75344ae98f350381edb45656e773d1093ec187cf90e",
   "name": "Harley-Davidson xStock",
   "symbol": "HOGx"
+ },
+ {
+  "address": "0:da9b743f6eb10f143ac484445720f8595ec95bbf14a413b99b9e6e19fe6d6253",
+  "name": "Honeywell Aerospace xStock",
+  "symbol": "HONAx"
  },
  {
   "address": "0:807606491d414b82d280dc8bc992c675f88571a6b82b760c77a7097675dd1933",
@@ -15991,6 +16894,11 @@
   "symbol": "HXLx"
  },
  {
+  "address": "0:0216e57a1b616d4c14519e76f1ad6c327bffdec3623b32d2762a1976851fec48",
+  "name": "Hyundai Motor xStock",
+  "symbol": "HYUNDx"
+ },
+ {
   "address": "0:fe0eb4ae70599935ddd7931db207836685646beee99c8006820b65b52336b78a",
   "name": "Hyatt Hotels xStock",
   "symbol": "Hx"
@@ -16001,9 +16909,19 @@
   "symbol": "IAG.GBx"
  },
  {
+  "address": "0:c796dbae9b3362cb3c052981c5102e08def241b07bd6317c9d4d88bf0adcb8c5",
+  "name": "Iambic Therapeutics xStock",
+  "symbol": "IAMx"
+ },
+ {
   "address": "0:2ec85a94481abebb67988897cd093a66a3e0d5ce3b196b85656eb2a5dc8efeb0",
   "name": "Iberdrola xStock",
   "symbol": "IBEx"
+ },
+ {
+  "address": "0:fea73963b4bf720f1efea37f9b95753f972a10e1b6a2b33bc8ed83bbbdc5b16c",
+  "name": "Ibiden xStock",
+  "symbol": "IBIDENx"
  },
  {
   "address": "0:ff742472439be932c5daeb96c63d41fda1f38cb1ce7f94ef903cbf84fbe83657",
@@ -16054,11 +16972,6 @@
   "address": "0:0784f683c91c97263c060d70419e0b66092987162aa94cba93ddcebba2e0e68e",
   "name": "Core MSCI Emerging Markets xStock",
   "symbol": "IEMGx"
- },
- {
-  "address": "0:f3a995fe31a8811f64947b15d74916dea3ebb45430d0ab24e099470c5c3b41c1",
-  "name": "Icahn Enterprises xStock",
-  "symbol": "IEPx"
  },
  {
   "address": "0:fec2daecf36da39303fd70539b199dbe1860054e1edbade15ef098189b13b538",
@@ -16301,6 +17214,11 @@
   "symbol": "JAZZx"
  },
  {
+  "address": "0:e3bcc3e3b176256e0b31a41916784c21b3749da79cdfad83abd36d0db36b5941",
+  "name": "Janus Henderson B-BBB CLO xStock",
+  "symbol": "JBBBx"
+ },
+ {
   "address": "0:6190430be522be3712b83e39e87f9a7b52e6001ed8b5d35ad8bea48c393f1c7b",
   "name": "JB Hunt Transport Services xStock",
   "symbol": "JBHTx"
@@ -16309,6 +17227,11 @@
   "address": "0:a231c1ad8e0f4ddee4c3bce1e7bb5433044aa1e598033f88744356c62f88ed3d",
   "name": "Jabil xStock",
   "symbol": "JBLx"
+ },
+ {
+  "address": "0:7b96b3bcf3c8009cbe7bd6fd5c08662d0e4f5813c9e78cc48ab3d47f2fd0dd55",
+  "name": "JBS xStock",
+  "symbol": "JBSx"
  },
  {
   "address": "0:6f721c5dfd6031969235088e78c8f17d2663b55495b17cee24a40c6153c7bf6c",
@@ -16339,6 +17262,11 @@
   "address": "0:a9a32a4dd6de783c4df84f686c24a00bb73f420c16c11d387bd5b11dbcb95f4d",
   "name": "Jefferies Financial xStock",
   "symbol": "JEFx"
+ },
+ {
+  "address": "0:f770dfb5bdb105eb05ef126ba99237400a8d2e020d4361b5e0ccc807ececb0d8",
+  "name": "James Hardie Industries xStock",
+  "symbol": "JHXx"
  },
  {
   "address": "0:6c4542b6d1cc19d0dbf83d4415a509b719705e911984ef7aa4763aeda9e9428e",
@@ -16381,9 +17309,19 @@
   "symbol": "Jx"
  },
  {
+  "address": "0:a570ced859d709a7ac75626977d81408314263d3fdee4d18d5aa770c51510483",
+  "name": "Kakao xStock",
+  "symbol": "KAKAOx"
+ },
+ {
   "address": "0:34b41a600e3f13ae135811cd96ed6ac745816a6e12519fcde3d3fd9d7b219a91",
   "name": "KBC xStock",
   "symbol": "KBCx"
+ },
+ {
+  "address": "0:27f5a42780e5162ca60841f8550e2c2e6ed5398fa59981348917a66f8e0f752f",
+  "name": "Kingboard Laminates xStock",
+  "symbol": "KBLAMx"
  },
  {
   "address": "0:c119788db7a0ae64d5897254003ea1d7b89548af026a443b1298b445047257ef",
@@ -16511,6 +17449,11 @@
   "symbol": "KRx"
  },
  {
+  "address": "0:ec12e6e5b0a8d5224cf2a3e42cc4a5144335521ca7fc3e39e34b82ff9a48464f",
+  "name": "KraneShares China Technology & Semiconductor STAR 50 Index xStock",
+  "symbol": "KSTRx"
+ },
+ {
   "address": "0:57c911ede781a2172e031d08d1c49ece2fb2c5c478df58f7a23c424b7aea7688",
   "name": "Kratos Defense & Security Solutions xStock",
   "symbol": "KTOSx"
@@ -16534,6 +17477,11 @@
   "address": "0:291755d8787ae74ab73f2d8d117695bc1d8ed5f89b361df70b93efb69ce7d5ae",
   "name": "Klaviyo xStock",
   "symbol": "KVYOx"
+ },
+ {
+  "address": "0:e26841f0357048efc4accad2263d6978f1504c81e10c0174fb26943623b71054",
+  "name": "Kyivstar xStock",
+  "symbol": "KYIVx"
  },
  {
   "address": "0:6ceb9a9189b2a71b716cb619ca9d855c962d4a7b36aef4ad40146bef97d4447c",
@@ -16606,14 +17554,39 @@
   "symbol": "LFUSx"
  },
  {
+  "address": "0:b6a60dc61e7287b07e26e24f10eee95160d47ba122539461b646d66753755563",
+  "name": "LG Chem xStock",
+  "symbol": "LGCHEx"
+ },
+ {
+  "address": "0:6e109acd17195a7693d9cd5a67aaf504736ed168cd9b2e9af6513032404815fd",
+  "name": "LG Electronics xStock",
+  "symbol": "LGELCx"
+ },
+ {
   "address": "0:62517aaca045051c79bcfccb5c156c8ed58f690840f24e98610f76ffdc2075a6",
   "name": "Legal & General xStock",
   "symbol": "LGENx"
  },
  {
+  "address": "0:e0526eaf1d0256131a726d00048bc29767da4a0b9923ceed86e5c82f45259226",
+  "name": "LG Energy Solution xStock",
+  "symbol": "LGESLx"
+ },
+ {
   "address": "0:7544aeda1ca0f523871eed3b9e400a4b3d30ee6bb42dfd42d5e32bebb461df90",
   "name": "L3Harris Technologies xStock",
   "symbol": "LHXx"
+ },
+ {
+  "address": "0:0f02febd2b2e52776a62b70794efa15d4eb2dd49aa766e1e936958e89640eafe",
+  "name": "Labcorp xStock",
+  "symbol": "LHx"
+ },
+ {
+  "address": "0:99507e2edf8c4573e7935be77b15e21ff61bd2aabe371143a5af4179e89dbbc3",
+  "name": "Li Auto xStock",
+  "symbol": "LIAUTOx"
  },
  {
   "address": "0:2c74e06d4304eff73679a240821e9ae86afa2fcf85f40c53e552a2f4fb78c7f9",
@@ -16886,6 +17859,11 @@
   "symbol": "MEITx"
  },
  {
+  "address": "0:ad843dce9c1098e056656452cbd22d8649a8076f02f4c19f03e5c136567d5bac",
+  "name": "MercadoLibre xStock",
+  "symbol": "MELIx"
+ },
+ {
   "address": "0:f7720420e37d81882491962fa132cc2856ebcd9cee3616e31d73e017a9df3749",
   "name": "Meta xStock",
   "symbol": "METAx"
@@ -16919,6 +17897,16 @@
   "address": "0:89504b592080168eba2255995258f9fb954adebdb408fda9242dc0d4ce15e1fc",
   "name": "The Middleby xStock",
   "symbol": "MIDDx"
+ },
+ {
+  "address": "0:33f6e27a7e80cbd7f9700e557cf42161ea7ea1d925cfa2fc8be5ce9b68d330e4",
+  "name": "MiniMax xStock",
+  "symbol": "MINIMAXx"
+ },
+ {
+  "address": "0:d4a708026f324d3942435aeaa3fbfe2af447afa6ec4a11b59137b35fd2ba0b71",
+  "name": "Mitsubishi Heavy Industries xStock",
+  "symbol": "MITSHIx"
  },
  {
   "address": "0:697f74b8155afa2205983d8094668f98cdb5332c9574489450d23b8b3009c70c",
@@ -16994,6 +17982,11 @@
   "address": "0:9a779109f64e35532df8c687b27f5903ab9b2e1f78655a6a5ecbbf2bbe044dc4",
   "name": "Modine Manufacturing xStock",
   "symbol": "MODx"
+ },
+ {
+  "address": "0:a9ff6db6f1ccef2d2bf25fce7153b816f0edd345e2684b0dd5ff6b3545129fe8",
+  "name": "Molina Healthcare xStock",
+  "symbol": "MOHx"
  },
  {
   "address": "0:7ee422f955d576ed5ced28515d694205f1868a22203d990d7614953bb0024feb",
@@ -17111,6 +18104,11 @@
   "symbol": "MSTRx"
  },
  {
+  "address": "0:c36ceeeae55b61f85f2531e3eb781fdcffce7deb29cee78e126258ae0c282e7e",
+  "name": "T-REX 2X Long MSTR Daily Target xStock",
+  "symbol": "MSTUx"
+ },
+ {
   "address": "0:b23e511af7e4b85ce4c5d2b08e65457fc69d5fcf6a2db5775d9b7aec480aa6a7",
   "name": "Morgan Stanley xStock",
   "symbol": "MSx"
@@ -17171,6 +18169,16 @@
   "symbol": "MTx"
  },
  {
+  "address": "0:23a6d11b2ee8d7d8b4048fea1856ef0c67c82e4e67dafbc6a4cf5b73782960ed",
+  "name": "Mitsubishi UFJ Financial xStock",
+  "symbol": "MUFGJPx"
+ },
+ {
+  "address": "0:b02a6012ce6e703b3d8a7d7f0bff7f0970247286da6d4b7f955e9ae84976465c",
+  "name": "Murata Manufacturing xStock",
+  "symbol": "MURATAx"
+ },
+ {
   "address": "0:5d76a27c8396c41eac27762ae397456b26f26e6b62bc6c977eadfcd6f2b7aa8f",
   "name": "Murphy USA xStock",
   "symbol": "MUSAx"
@@ -17204,6 +18212,11 @@
   "address": "0:6735c4586da99d8e260f39087f32f303184db53d75a62bd7221c45a55a86a3a5",
   "name": "Macy's xStock",
   "symbol": "Mx"
+ },
+ {
+  "address": "0:d54cb9560b435c6312886b1e628812b1afeb669bcad329489f3ff325af26d151",
+  "name": "NAVER xStock",
+  "symbol": "NAVERx"
  },
  {
   "address": "0:93e212d82784314f53abcf85f5ffe3465a6e76bb470bd3d799c11bdd77ad9234",
@@ -17279,6 +18292,11 @@
   "address": "0:0e53d512d1998f85146826f617ccd4926f089c692d363bfb77240334955ef567",
   "name": "National Grid xStock",
   "symbol": "NG.GBx"
+ },
+ {
+  "address": "0:90ae5fe1d3ba8a79ccbfb8a2092d1d6651f1078ac6116e00dd64cc440894d79e",
+  "name": "NielsenIQ xStock",
+  "symbol": "NIQx"
  },
  {
   "address": "0:0d9dcf640b324f48107885b8b04d2fc8f549b6f326b2a6567da573a790e436a0",
@@ -17379,6 +18397,11 @@
   "address": "0:ae6d863d0ab81755a65caef501df1d82cfdaa9b6fd079320ed305a04b7d0ddae",
   "name": "Northern Trust xStock",
   "symbol": "NTRSx"
+ },
+ {
+  "address": "0:02b2c73ecf55ed926848169a1e5c8e493a99d033dd6506d9e67cc95f6a2cd89c",
+  "name": "NTT xStock",
+  "symbol": "NTTJPx"
  },
  {
   "address": "0:fd39ca65d92b66420f09ebbd0e4ec8946003759e7c2887e4d449f101cb25c953",
@@ -17531,6 +18554,11 @@
   "symbol": "ONDSx"
  },
  {
+  "address": "0:122bb3d1ba45e4cbb4e4e74a6ce6ff28ff8b46aeb31b43f08dd1b3494872ca21",
+  "name": "On xStock",
+  "symbol": "ONONx"
+ },
+ {
   "address": "0:b924497bc5d0a5ff2691049129cd4e107a9a0cbd730661b32c4f499e28048f4f",
   "name": "Onto Innovation xStock",
   "symbol": "ONTOx"
@@ -17616,6 +18644,11 @@
   "symbol": "Ox"
  },
  {
+  "address": "0:b7e64b6fbef1a10c0abb8a793b34bb57c0c061bc321fe7ca7510c4a7f2792eea",
+  "name": "PGIM AAA CLO xStock",
+  "symbol": "PAAAx"
+ },
+ {
   "address": "0:51ff7083ccd9d2877b5f0e0ed2bbe9a25455e49bc62af77b05d092a7272d0d3a",
   "name": "Penske Automotive xStock",
   "symbol": "PAGx"
@@ -17624,6 +18657,11 @@
   "address": "0:2e91b550068168d47056617011d1b38b20c9b3b4a73319f07dca94d2578e5e9b",
   "name": "abrdn Physical Palladium Shares xStock",
   "symbol": "PALLx"
+ },
+ {
+  "address": "0:bb4c37c79917f1f3fdb5cf9d6d1f510757dbf81eca62efa117fe20c93bde07f8",
+  "name": "Panasonic xStock",
+  "symbol": "PANSNCx"
  },
  {
   "address": "0:fc7168fc4ff3b7681a83104b2952e4f37009fa1d9e4554dbf9dd7f881277b753",
@@ -17704,6 +18742,11 @@
   "address": "0:934fe0b9277740fd697771e3b84653effa0b90d6a3c9eaffa825ecb1ad37efaa",
   "name": "PepsiCo xStock",
   "symbol": "PEPx"
+ },
+ {
+  "address": "0:f9f2b186ee53245b978b25d5fb850428ef0a8d738a6d80c4a988089be93c4a04",
+  "name": "PetroChina xStock",
+  "symbol": "PETRCHx"
  },
  {
   "address": "0:b52111031cc4185bf1d40b55b820071a0a682a9f78932715ffbf81c44176d502",
@@ -18039,6 +19082,11 @@
   "address": "0:dc45087ca58c495bf92f7c718d3721dc08db646e382d189bd97d459e61e87a7d",
   "name": "uniQure xStock",
   "symbol": "QUREx"
+ },
+ {
+  "address": "0:748550fd433a357edc8b539d870576216eb2ed2072a02e72ddf6da079538f8cf",
+  "name": "QXO xStock",
+  "symbol": "QXOx"
  },
  {
   "address": "0:1c37f1a8ce14117587dc5b79a383bdbe77d08a0dab6d7e66baa18a0e430cba39",
@@ -18476,6 +19524,11 @@
   "symbol": "SEBx"
  },
  {
+  "address": "0:50c19709ce786159f7c02d99b38719689c917168de4508b232d511167d9d4d81",
+  "name": "Securitize xStock",
+  "symbol": "SECZx"
+ },
+ {
   "address": "0:ccc84701752e6abe9c86db7d5814cbc5a3065068bbdd1edf086163783b838635",
   "name": "SEI Investments xStock",
   "symbol": "SEICx"
@@ -18621,6 +19674,11 @@
   "symbol": "SKHYx"
  },
  {
+  "address": "0:7709c2cfdfc456b0b105f975b3181b0505056cf7257355062df3b61efad2c0a9",
+  "name": "SK xStock",
+  "symbol": "SKINCx"
+ },
+ {
   "address": "0:ffb10f6447aee2e1669f1e57ce9a3f2d8c926668d4a6d12bfbcb6ff7b7610798",
   "name": "GraniteShares 2x Long SK Hynix Daily ETF xStock",
   "symbol": "SKUUx"
@@ -18656,6 +19714,11 @@
   "symbol": "SMCIx"
  },
  {
+  "address": "0:ef5990052f112c69c39afcdf713fed60f7c2f0b53c413ebfbc1df26a53aa6d5c",
+  "name": "Samsung Electro-Mechanics xStock",
+  "symbol": "SMEMCx"
+ },
+ {
   "address": "0:4ffa2074dc4f3142b5ff139283e472e3f22252c420355a0d41be7ec6686e1c03",
   "name": "The Scotts Miracle Gro xStock",
   "symbol": "SMGx"
@@ -18684,6 +19747,11 @@
   "address": "0:7a993e000bba1f37b1f849bd8111978a626ab51878f2ca15ca23f5f63c5f427b",
   "name": "NuScale Power Corporation xStock",
   "symbol": "SMRx"
+ },
+ {
+  "address": "0:f11a109abe0d7bcf66606fde29d01ad9bf66126280abd034fa06a24b102304b7",
+  "name": "Samsung Electronics xStock",
+  "symbol": "SMSNGx"
  },
  {
   "address": "0:bba96b54a5e94f7a994ac1e34dc0df8bd0d2dc4709a9f201a73abb1938ae9170",
@@ -18756,9 +19824,19 @@
   "symbol": "SOFIx"
  },
  {
+  "address": "0:d15ad1836d7be5e4b484b091bd8bda2a09a6b2e832b6fa402258774c6cbcdb38",
+  "name": "SoftBank xStock",
+  "symbol": "SOFTBx"
+ },
+ {
   "address": "0:a92e39f96847594f81deb461358843de4f140f8ab0156e1aa5119dafc57892dc",
   "name": "Solstice Advanced Materials xStock",
   "symbol": "SOLSx"
+ },
+ {
+  "address": "0:405ef466162e4c8f4872ef5dc141ba9cf57238f58a7a5200ec9eaf2227a8ed4e",
+  "name": "Solventum xStock",
+  "symbol": "SOLVx"
  },
  {
   "address": "0:fefa53276aaa9ffa7d7321efe61c6af0726c3098f4d6d824bb0afe97fae3ef7f",
@@ -18866,6 +19944,11 @@
   "symbol": "SRG.ITx"
  },
  {
+  "address": "0:5d6e7fba7fd72248e85f32db232ac3c06330c0e9dd3547d7b04913f6f59c55d3",
+  "name": "State Street Blackstone Senior Loan xStock",
+  "symbol": "SRLNx"
+ },
+ {
   "address": "0:fc50788b9c0c517ee882a68c2d525b2b48ca1ff6daf87588b9d60b5c3ef7c221",
   "name": "SouthState Bank xStock",
   "symbol": "SSBx"
@@ -18946,6 +20029,11 @@
   "symbol": "STZx"
  },
  {
+  "address": "0:489c6eb314e888ea7d46dd9af443db2e9ff40f63d88a110d913c1ed6dda95c80",
+  "name": "Sensata Technologies xStock",
+  "symbol": "STx"
+ },
+ {
   "address": "0:517156d273320f9069f2488e3737d660393efd4f96253b775071e421a3a56394",
   "name": "Schneider Electric xStock",
   "symbol": "SU.FRx"
@@ -18954,6 +20042,11 @@
   "address": "0:c0f256d22d27465cd9f4198361ca1c7e8685723999a1fd62670a6d83e58466c6",
   "name": "Sun Communities xStock",
   "symbol": "SUIx"
+ },
+ {
+  "address": "0:7cf7edb138402271964e0912a4aa29ad98c58f67d7626867e52b183b5e8a4584",
+  "name": "Sunbelt Rentals xStock",
+  "symbol": "SUNBx"
  },
  {
   "address": "0:994be083e55adb53248ae85912253364d62cc8db3e88e53e1769bb42c8e08c84",
@@ -18969,6 +20062,11 @@
   "address": "0:a8ed4d03c8f2d3e8a03f49aa0e2f064034fe002123e7cb595265069f01cc94c8",
   "name": "Severn Trent xStock",
   "symbol": "SVTx"
+ },
+ {
+  "address": "0:bbd94bf3a5a4a8993ef1330a366f07cdb430a9e682a592606747227dd2e8a252",
+  "name": "Skyworks Solutions xStock",
+  "symbol": "SWKSx"
  },
  {
   "address": "0:d7de716254006f42e5d00d525a49298f3ebc44452eebac3fd34dc34888801c59",
@@ -19056,6 +20154,11 @@
   "symbol": "TEAMx"
  },
  {
+  "address": "0:687d351447b8a00b91834ec122900fbca9dfed082838cda799f6e5f3b2399aaa",
+  "name": "Bio-Techne xStock",
+  "symbol": "TECHx"
+ },
+ {
   "address": "0:d23a37e232ba6615f05bbe6bb95a3718d8b1a9a453d0e09a2ba7a045e5539347",
   "name": "Telefonica xStock",
   "symbol": "TEFx"
@@ -19079,6 +20182,11 @@
   "address": "0:7c59185dfaa283e0a02efa59370a24780d689f7abba592b924a39407e4de9280",
   "name": "Truist Financial xStock",
   "symbol": "TFCx"
+ },
+ {
+  "address": "0:6007fc44243365d302d40fca5363429f0bd01d659d3b1be5abaa2e5ee3b9e8bd",
+  "name": "iShares Treasury Floating Rate Bond xStock",
+  "symbol": "TFLOx"
  },
  {
   "address": "0:517398823fed23a458a40defcd20239ee2b9e751321bd963f48e14db8bfddc2b",
@@ -19111,6 +20219,11 @@
   "symbol": "THOx"
  },
  {
+  "address": "0:220137f36a5f30c0628a91bc95ace0d0f0d778c875616155f11d5716c6813258",
+  "name": "Millicom International Cellular xStock",
+  "symbol": "TIGOx"
+ },
+ {
   "address": "0:af5d5ce3091cb282cf9bd46623e41c3bc25decc5b567a94aeeb615b42f025a6c",
   "name": "TJX Companies xStock",
   "symbol": "TJXx"
@@ -19129,6 +20242,11 @@
   "address": "0:9072b879dda307722c624de05b6b1ac8d1f902c562dada0de58ad187e48ce1f2",
   "name": "Talen Energy xStock",
   "symbol": "TLNx"
+ },
+ {
+  "address": "0:e632809a984d12f75169bd657c697fb4a98ad6362aad01c4a329594f36a6d851",
+  "name": "iShares 20+ Year Treasury Bond xStock",
+  "symbol": "TLTx"
  },
  {
   "address": "0:e7759031487810abd6e233a730d213e4985fce94a21048840ffb9948f0632ace",
@@ -19174,6 +20292,11 @@
   "address": "0:d348cbb5b9e66b49193d0d3ef583228da5bc0183692c985990e54a8f70446a78",
   "name": "Toast xStock",
   "symbol": "TOSTx"
+ },
+ {
+  "address": "0:4420b99df76112045b4e349e986b686b2781018fa4d3b2ce80ec2c7de38f9c8a",
+  "name": "Toyota Motor xStock",
+  "symbol": "TOYOTAx"
  },
  {
   "address": "0:066bc40fd57f354ab5ee6a1e085928cacc6c5971f80c2477870cedf15ced49f7",
@@ -19411,6 +20534,11 @@
   "symbol": "ULVRx"
  },
  {
+  "address": "0:618ae9bfbb9f181d86e0e47d55523f05ad609a794c369c8be497a70797d75121",
+  "name": "United Microelectronics xStock",
+  "symbol": "UMCx"
+ },
+ {
   "address": "0:8f6652ca2a9b56c4133e29e7f6706a514214d6c8f1b2a1e3f2cc5ee269ce872f",
   "name": "Universal Music xStock",
   "symbol": "UMGx"
@@ -19464,6 +20592,11 @@
   "address": "0:b6d70d21bfb9842521aa42cba3158aa44bf716a9acbb3dbb786cef5cca47eceb",
   "name": "US Foods xStock",
   "symbol": "USFDx"
+ },
+ {
+  "address": "0:9be4393e62efb08a778a55d09b36fe24522d356a54dbb24ce181f2800536d3ae",
+  "name": "WisdomTree Floating Rate Treasury xStock",
+  "symbol": "USFRx"
  },
  {
   "address": "0:df7f43bf094c36b59f7012c87c58a921070d11a728e07224008d460953d72418",
@@ -19771,6 +20904,11 @@
   "symbol": "WFCx"
  },
  {
+  "address": "0:1446788b40afa130f569eb8497d4ea6dae8f1cf323a64006849891e975013687",
+  "name": "Weatherford International xStock",
+  "symbol": "WFRDx"
+ },
+ {
   "address": "0:a5e88bcdb7b79102544b42520871234686005bbd6a06cdd986d7c8508c270db6",
   "name": "GeneDx xStock",
   "symbol": "WGSx"
@@ -19926,6 +21064,11 @@
   "symbol": "WWDx"
  },
  {
+  "address": "0:f19c9302f6faa2ea235fce991393ddc597fb80f6771f9ff69cb51f490085c3fd",
+  "name": "WuXi AppTec xStock",
+  "symbol": "WXAPTx"
+ },
+ {
   "address": "0:0b19ea3f1d649989bb3cc1e6e929ea88acb67c3ee65d94a982fbe9315621941b",
   "name": "WuXi XDC Cayman xStock",
   "symbol": "WXXDCx"
@@ -19974,6 +21117,11 @@
   "address": "0:9bc320d41aa14238f7155fc7af6cc9813e553bd1ad0ed2ce22f25467465d05f9",
   "name": "Energy Select Sector SPDR Fund xStock",
   "symbol": "XLEx"
+ },
+ {
+  "address": "0:fafb082bbd54b278cd57402144fae5076c741486b69adf3a4699613da37379ce",
+  "name": "State Street Health Care Select Sector SPDR xStock",
+  "symbol": "XLVx"
  },
  {
   "address": "0:b869381323270118e36b6cfeef13be6545d563fa5cb3f2a61773c8ec316676a4",
@@ -20031,6 +21179,11 @@
   "symbol": "YUMx"
  },
  {
+  "address": "0:6d13435c792d6039a367f6e85650e81e405ecaee3672a1ffadba6f0dc1f8b160",
+  "name": "Z.AI xStock",
+  "symbol": "Z.AIx"
+ },
+ {
   "address": "0:08dd256312d3833cd362847305a51cb98524eca1645e4bf7dfe47e259bbaba3f",
   "name": "Zalando xStock",
   "symbol": "ZAL.DEx"
@@ -20064,6 +21217,11 @@
   "address": "0:54ad6472f05f86c99270e1087ffad4c149082bf15c015934f804ebe797ee5b4c",
   "name": "Zijin Gold International xStock",
   "symbol": "ZJGLDx"
+ },
+ {
+  "address": "0:2c97f40ba818b12513bea27e7f259bc8b45a8e26f488e76a55922dfe2069d97d",
+  "name": "Zhongji Innolight xStock",
+  "symbol": "ZJINNOx"
  },
  {
   "address": "0:49994270c8e75c671492fc206c2a39cdb80f90cacaa021a3a699b5f0f6b4029a",
@@ -20466,6 +21624,21 @@
   "symbol": "GROYP"
  },
  {
+  "address": "0:1b66940e3e45dfb762f4e251715baf7fe3a7ba0bcd38ca2e81aa533ba841a11c",
+  "image": "https://raw.githubusercontent.com/f69t9tmwyh-cyber/GTA6/refs/heads/main/IMG_6170.jpeg",
+  "name": "Gram TON Asset 6",
+  "social": [
+   "https://t.me/PepesEpicNews",
+   "https://t.me/pepeschat",
+   "https://x.com/kikabilkoff",
+   "https://tiktok.com/@pepes.epic.news"
+  ],
+  "symbol": "GTA6",
+  "websites": [
+   "https://getgems.io/pepesepicnews"
+  ]
+ },
+ {
   "address": "0:53ada28c7d40ae9bbb8b57a76c588643d2cf50351843c4807c0fb4b6b4516110",
   "description": "HEXOIN is the utility token powering HexDrop \u2014 a hexagonal merge puzzle game on Telegram built on TON blockchain",
   "name": "HEXOIN",
@@ -20621,11 +21794,6 @@
   "symbol": "3CATS"
  },
  {
-  "address": "0:11a1656e1903656c6275a5635e469000cc8db902fffa35fde4c3a6a410b3cfc5",
-  "name": "5TON",
-  "symbol": "5TON"
- },
- {
   "address": "0:d3061b39da35c0f52ecfdf1b92bc2a21818a9b92541d2502d0f7c03736577b40",
   "name": "SIXSEVEN",
   "symbol": "67"
@@ -20691,11 +21859,6 @@
   "symbol": "ALWIN"
  },
  {
-  "address": "0:e19d74208e4ca6c760e06dc2d9aaf2c2972044b05000afe468b64ad785fd4e0f",
-  "name": "Andy",
-  "symbol": "ANDY"
- },
- {
   "address": "0:effb2af8d7f099daeae0da07de8157dae383c33e320af45f8c8a510328350886",
   "name": "ANON",
   "symbol": "ANON"
@@ -20721,19 +21884,9 @@
   "symbol": "ART"
  },
  {
-  "address": "0:8577fd6518da7c97a040d7b2142d933eb3feb25980f3d91751c12a9bb77e5e5c",
-  "name": "Agentic Wallets",
-  "symbol": "AW"
- },
- {
   "address": "0:a3dad6e0a29a58ab0eedfc22dc8f79d99d184e0c840395c1ef2690fb8e5d23a2",
   "name": "Azure",
   "symbol": "AZURE"
- },
- {
-  "address": "0:6b13f8073488178981e8031b45305780d3bc4db585a959cedbaa48108784be6d",
-  "name": "Acton",
-  "symbol": "Acton"
  },
  {
   "address": "0:160f2c40452977a25d86d5130b3307a9af7bfa4deaf996cde388096178ab2182",
@@ -20779,11 +21932,6 @@
   "address": "0:f1443f8d5f4c6db2eda2774b6e7d92ddc4136888a9338c042a061eb9671ab620",
   "name": "Baby Notcoin",
   "symbol": "BBNOT"
- },
- {
-  "address": "0:f9bb6809fddcaa1f422f1016ccc6a47a0cb4a44e81ccfba65db46a1cb22a896e",
-  "name": "black cherry",
-  "symbol": "BCHERRY"
  },
  {
   "address": "0:2d62f45d3f29bf54fe372424e169fcd38631b3f0e55b1a7cbfc1359a69e97aef",
@@ -21296,29 +22444,14 @@
   "symbol": "EGG"
  },
  {
-  "address": "0:0efed6292db3eaf863977a061362d15a434b4c9312c1c73605f1c5021865808f",
-  "name": "EGOR ZHGUN",
-  "symbol": "EGOR"
- },
- {
   "address": "0:f8a29f023ef28da575718f49f3123b185857d49167d3c2ed4bb498c447aee184",
   "name": "eTON NFT",
   "symbol": "ENFT"
  },
  {
-  "address": "0:4be7c707fc67c785f768a4f7dc016e7d7499903e2646faaa2478998bdd5e1c8a",
-  "name": "Emoji Stake",
-  "symbol": "ES"
- },
- {
   "address": "0:3ad10c34748a5da67916cfbc023de6fcf3b57447fee8ea5ef49096e52cae7784",
   "name": "ex TON",
   "symbol": "EXTON"
- },
- {
-  "address": "0:92f7803fecf6d24db86b35900687a138af2ad1a645a1337784d6cb3479737651",
-  "name": "Exit",
-  "symbol": "Exit"
  },
  {
   "address": "0:eba6fc79fafa071aeef5eda28432c33c864ebb169287e9750f59dba8d2aa99ce",
@@ -21516,11 +22649,6 @@
   "symbol": "GRAND"
  },
  {
-  "address": "0:714b940b57df65eeacc6129133d795a79f2eae088c7a66fde7fc8aed22346036",
-  "name": "Mr Greene",
-  "symbol": "GREENE"
- },
- {
   "address": "0:b8ef4f77a17e5785bd31ba4da50abd91852f2b8febee97ad6ee16d941f939198",
   "name": "Grm",
   "symbol": "GRM"
@@ -21676,14 +22804,14 @@
   "symbol": "JOG"
  },
  {
-  "address": "0:798ea1e8c59f1a8997739df55be0046bafbb014849d37595e628336ee5338826",
-  "name": "JOOBI",
-  "symbol": "JOOBI"
- },
- {
   "address": "0:264f6d90d9a3f22de4cf9a4cdb082d280e83ac2f14e349b4765ef5a5b5be3d16",
   "name": "Steamy Julia",
   "symbol": "JULIA"
+ },
+ {
+  "address": "-1:bf7e01ea11ccc2b302e99c112822f832aee254be7fd00ede5046379c63cc3796",
+  "name": "Jury Token",
+  "symbol": "JURY"
  },
  {
   "address": "0:bc16864c941719859e8fafdb071b21f3905bfdcb60795fdb4deb546fb9c2d1cc",
@@ -21761,11 +22889,6 @@
   "symbol": "LEDO"
  },
  {
-  "address": "0:35f6810b89fc5c016bd1e5ae1d20f426238be0f6583b8dc323986862f3ccaecc",
-  "name": "LEOPOLD",
-  "symbol": "LEOPOLD"
- },
- {
   "address": "0:39f86edd8c5f3a91096ca6712ee112361cdfb382ef350dc13f6a9d32b80f387d",
   "name": "CAT LESHA",
   "symbol": "LESHA"
@@ -21774,6 +22897,11 @@
   "address": "0:8f8eefbd24dd1f2b8053a0ebc0e9a3dd0724790a6cab346a9e321b91cf7e5913",
   "name": "Lets Fuckin Go",
   "symbol": "LFGO"
+ },
+ {
+  "address": "0:03fdc24e01d66c6236de4958151218f90cff56cb0d5f3023e19d52d88ad867d3",
+  "name": "LIAR",
+  "symbol": "LIAR"
  },
  {
   "address": "0:ff2a93b6fa215e1cf4f8745d2eafd13488016db367f08694762a3c009982a971",
@@ -21834,6 +22962,11 @@
   "address": "0:741ce947015e65f7becd4c3df7ce483339a9f82010580af9832e30dff41d485f",
   "name": "Commander",
   "symbol": "MANDER"
+ },
+ {
+  "address": "0:26a527b6714e098623dd2fe44af1a8e620568ea4808e170257ce1848652062ba",
+  "name": "Steve Yun's Dog",
+  "symbol": "MANGO"
  },
  {
   "address": "0:63130f9239ef325769086c65591abb0fa4b4da6a800e13cec219723671ae1777",
@@ -21939,11 +23072,6 @@
   "address": "0:ef2d322b96fb09cd51113037f1fbae0afe286df1d7a3aff38563b11af99e661a",
   "name": "Mr. MeMe",
   "symbol": "MMM"
- },
- {
-  "address": "0:d9cab9fdf7b7dc7250ed5634651bb07d10907fcc3e2b6bbe8964915140b1d468",
-  "name": "Monk",
-  "symbol": "MONK"
  },
  {
   "address": "0:7ae10db5f371fd5eab2b47d87ab55f37027465157f3a30959108c425b20414db",
@@ -22426,11 +23554,6 @@
   "symbol": "RETRUMP"
  },
  {
-  "address": "0:3178234f2e54b7c8b7ad9c5777e09b61c537c69ba0763e40857e5369c3d4a0e4",
-  "name": "REX",
-  "symbol": "REX"
- },
- {
   "address": "0:3afe1b0df89dcc98b6a824f31437e83688de1f1bb487b13403969b89ef22640a",
   "name": "Rio Global Invest Club",
   "symbol": "RIC"
@@ -22534,11 +23657,6 @@
   "address": "0:db8aa9762abf6d1d37de0d19abe6c3878cd5c5921a66de9930aba36b98e9c88a",
   "name": "Tony Tontana",
   "symbol": "SCAR"
- },
- {
-  "address": "0:4a0ff8cac3d697f98305e3c2232065d2b6e72b64e1546cbbf13281c266bb3b9f",
-  "name": "Scuffy",
-  "symbol": "SCUFFY"
  },
  {
   "address": "0:2dc2608849eb55de771945bd500e21dc6d281fa3e637efeccf2fa36179d18719",
@@ -22746,6 +23864,11 @@
   "symbol": "TELEBTC"
  },
  {
+  "address": "0:2654edbe01d5e180fdcb2bdc04a6a4f3fdff83e383521aca37a8a536ac1681bc",
+  "name": "Telecat",
+  "symbol": "TELECAT"
+ },
+ {
   "address": "0:26f87ef64ba34c68edca10fee31573e7ba9b203b4b3e9a080e296f3d974f7c94",
   "name": "telegram.dog",
   "symbol": "TELEDOG"
@@ -22931,11 +24054,6 @@
   "symbol": "TONSCAM"
  },
  {
-  "address": "0:e83c2004242e0d3c190635af4dfbccdf3ac403a410a321ee9b6f394f22822a5d",
-  "name": "TONSKI",
-  "symbol": "TONSKI"
- },
- {
   "address": "0:0ea7f189bd775ff8a3b2af3c1757951fd0fcdbb1ce505cb44fc0f73a763d589e",
   "name": "Tony McDuck",
   "symbol": "TONY"
@@ -22969,11 +24087,6 @@
   "address": "0:75eaf886eac262deb45aac0ed385e1a3101ce2e69565c0895cdf47ef37799226",
   "name": "TON REX",
   "symbol": "TREX"
- },
- {
-  "address": "0:9c5cac181820999f3423f6fc3083c63e17777c1fb728c3e330823f294c5aee05",
-  "name": "Tribe",
-  "symbol": "TRIBE"
  },
  {
   "address": "0:deeae17163fd6b5a91b02472ef2cd159d09fd89a6b1500c13d5c886a3748b665",
@@ -23041,16 +24154,6 @@
   "symbol": "TYVM"
  },
  {
-  "address": "0:f4d53c04d69958a582af47058e2f0033cc025a0cac290766d1de77e0fb090927",
-  "name": "Teleclaw",
-  "symbol": "Teleclaw"
- },
- {
-  "address": "0:55deb55e94c3b9b6cdb9b9b283a2407bcd48ff7aa7074c901b7c8bd961586090",
-  "name": "TGFoundation",
-  "symbol": "Telegram"
- },
- {
   "address": "0:16cbd75da90260c2d091f87e10b0f388719b2be793be3ba788e2c663dbc756ce",
   "name": "Ton Doge Coin",
   "symbol": "TonDoge"
@@ -23066,14 +24169,9 @@
   "symbol": "Tonio"
  },
  {
-  "address": "0:de595f3fe390f831caec82340fa3afff1662f6f4b6fbbd6e68605aa2842066a7",
-  "name": "Trencher",
-  "symbol": "Trencher"
- },
- {
-  "address": "0:ad989ac0a8b3b9b7bcc8556f8e465ef1f6ceb6428659e449a9183a47fcb234ee",
-  "name": "Ton Ton Ton Sahur",
-  "symbol": "TripleTon"
+  "address": "0:26210bbf39fcef2190aab62ef3a9ae21f62c845f910cef2bca9e0275bd4e897b",
+  "name": "Ubaidullah",
+  "symbol": "UBD"
  },
  {
   "address": "0:7695bb76b3f8dd516dcea1421befef51a0ad947865e6802ec19cec202ba3ff25",
@@ -23173,11 +24271,6 @@
  {
   "address": "0:dd0a16bf2be67dee52a5e7df4ed060c0b74a72d9952ea27b385ae7fce6daba35",
   "name": "Du Rove\u2019s Wall",
-  "symbol": "WALL"
- },
- {
-  "address": "0:8303360ca7c202b97389c200022e1c0a47dab33e1ad8bd5b3c9af301f762860c",
-  "name": "VTONTAKTE",
   "symbol": "WALL"
  },
  {
@@ -23304,11 +24397,6 @@
   "address": "0:22a54fff31b0e715983011c7630917f00e437f4e28c2b3bb266892109d461f27",
   "name": "ETON BITLAB",
   "symbol": "eTON"
- },
- {
-  "address": "0:f5d50e913e6782006eb7669e7ad5c070ae981f6b31f2dc8c1e46a17e76f20d53",
-  "name": "giga horse",
-  "symbol": "gigahorse"
  },
  {
   "address": "0:1e7efbd8cbc6914c981bb12a6bc1620100a3ddfc04dc4c1528df4458907c25d4",
@@ -23464,16 +24552,6 @@
   "address": "0:2652d2278ec66d9c946988e3b21e89898879add8b4daaedd358a0324d148e395",
   "name": "\u0628\u0627\u0641\u0644 \u062f\u0648\u0631\u0648\u0641",
   "symbol": "\u0628\u0627\u0641\u0644 \u062f\u0648\u0631\u0648\u0641"
- },
- {
-  "address": "0:e597ba8665e0ed04daec57d275107361b4b60e397f53bb2dfc6c2ada3cbda120",
-  "name": "\u8001\u5b50",
-  "symbol": "\u8001\u5b50"
- },
- {
-  "address": "0:c10d5cd47e6b52d4c46548f4870c64e5c14a12b93418054ece7fee26315e3707",
-  "name": "\u9e2d\u9e2d Token",
-  "symbol": "\u9e2d\u9e2d"
  },
  {
   "address": "0:e119110357de400343a670b3507ce9cd23049995fe5dd6b7c07cf96ac46492e5",
@@ -26082,6 +27160,21 @@
   "symbol": "\u041f\u0451\u043d\u044f"
  },
  {
+  "address": "0:6fa4ab29999e9693a1dcf55669b5f1dd8761cfa161554d08bda19108717977ff",
+  "decimals": 9,
+  "description": "RIFT powers Rifty Mining on TON: mining rewards, station upgrades and module crafting, with a mintable supply and no fixed maximum.",
+  "image": "https://rifty.run.place/assets/rift-token-v1.jpg",
+  "name": "Rifty",
+  "social": [
+   "https://t.me/riftycommunity",
+   "https://t.me/riftycoinbot"
+  ],
+  "symbol": "RIFT",
+  "websites": [
+   "https://rifty.run.place/"
+  ]
+ },
+ {
   "address": "0:885d09fde3444d70e93a1b34a8ad14a203d5990bdc54cfeea5ca197a029ea76b",
   "decimals": 9,
   "name": "Shards of Notcoin NFT bond",
@@ -26147,6 +27240,24 @@
   "symbol": "st-STORM-30D",
   "websites": [
    "https://storm.tg"
+  ]
+ },
+ {
+  "address": "0:eded1404f4bf205c31615e8241cccd3153819564f3c0f31fc5c14a98310156db",
+  "description": "These jettons confirm ownership of TVERLOFT staked on JVault",
+  "image": "https://jvault.xyz/media/staking_v2/images/mainnet_TLOFT-USDT.webp",
+  "name": "TLOFT staked on JVault.xyz",
+  "social": [
+   "https://t.me/tverloft",
+   "https://t.me/+X1xtthQXyfhiNTcy",
+   "https://t.me/tverloftbot",
+   "https://dexscreener.com/ton/EQDnY9OB8vss3wtEZ3BgCuDoFopw7wqpE8397yc8RM2CCsEQ",
+   "https://app.ston.fi/swap?chartVisible=false&ft=TON&tt=EQBvfpasf82aAQUkdGZBuAxlcUR3Al7vY1T7ifC6UXAnnhhA&referral_address=UQAlq03heorB3yKmezCnaMVO7fJuiz0PYNqh5rG4i8hFEJHj"
+  ],
+  "symbol": "st-TLOFT-30D",
+  "websites": [
+   "https://tverloft.ru",
+   "https://tverloft.ru/web3/"
   ]
  },
  {
@@ -26425,6 +27536,11 @@
   ]
  },
  {
+  "address": "0:59a68c9f29d93a333252dd1f6c6fbcb9ac6bc5ac975147d8ac7d662c0f30d49d",
+  "name": "Telegram Staked Gram",
+  "symbol": "stGram"
+ },
+ {
   "address": "0:6292ec4e9cc914e173525464026e0e3a964e5df2fba1cc342d70338939c8da22",
   "description": "Telegram Monk is not just a meme, but a concept of life. It is freedom.",
   "image": "https://raw.githubusercontent.com/durachio/assets/main/pictures/tmonk.jpg",
@@ -26625,6 +27741,38 @@
   "address": "0:ce0f496164c3f68aed4946af071008b2be4f91d68b2f43fbfa53c6ccf9d02a3c",
   "name": "Zazulova Respect",
   "symbol": "ZAZU"
+ },
+ {
+  "address": "0:16695953268787581f70907fe6787d085582cb5dd88dc7e1f23469cb0080a075",
+  "decimals": 6,
+  "description": "zymRU is the settlement token of zymFi, a tokenization platform on TON running pilots with institutional-grade partners. Investors use zymRU to buy, trade and receive payouts on the tokenized assets issued on zymFi.",
+  "image": "https://s3.zymfi.com/jettons/zymRU.png",
+  "name": "zymRU",
+  "social": [
+   "https://t.me/zymFi_channel",
+   "https://t.me/zymFi_chat"
+  ],
+  "symbol": "zymRU",
+  "websites": [
+   "https://zymfi.com",
+   "https://app.zymfi.com"
+  ]
+ },
+ {
+  "address": "0:16dbdd4d14bf9a23ef7f063691601f17faa372eda9acccfd0b29dbc914782f4c",
+  "decimals": 9,
+  "description": "xceeder-2 is a corporate debt token of Xceeder Holding F.Z.E., issued on zymFi, a tokenization platform on TON running pilots with institutional-grade partners. Face value 1,000 zymRU. Circulation period: 26 November to 24 December 2026. Principal and interest are paid in zymRU at maturity.",
+  "image": "https://s3.zymfi.com/jettons/xceeder-primary.png",
+  "name": "xceeder-2",
+  "social": [
+   "https://t.me/zymFi_channel",
+   "https://t.me/zymFi_chat"
+  ],
+  "symbol": "xceeder-2",
+  "websites": [
+   "https://zymfi.com",
+   "https://app.zymfi.com"
+  ]
  },
  {
   "address": "0:0e80bb061f112ded2c2e90c3009ddafc89150ddfcb4b9acc3e7df313e61b8cf4",

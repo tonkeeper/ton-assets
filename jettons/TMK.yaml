@@ -1,7 +1,7 @@
-name: TONMarket Token
-description: TMK is TONMarket.io’s utility token for rewards, participation, and future staking.
+name: TMK
+description: TMK is TonMarket.io’s utility token for rewards, participation, and future staking.
 image: "https://tonmarket.io/logo.png"
-address: EQDtFArsz3SieRFFexkeHnV3dDtkbp2TO1wPRWeK5mRABYtR
+address: EQD1qoIBMkTyymxbOL-wGbzWLBWN31acu4Si_ObC7sMs-po9
 symbol: TMK
 websites:
   - "https://tonmarket.io/"

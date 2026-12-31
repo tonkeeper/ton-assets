@@ -4,3 +4,11 @@
 - address: "EQC98_qAmNEptUtPc7W6xdHh_ZHrBUFpw5Ft_IzNU20QAJav"
   name: "Tonstakers master"
   image: "https://tonstakers.com/jetton/logo.svg"
+- address: "UQA5RrADLBwMioYTPbCt9c_6Jx3YHXOLqY78CRxZf3QBKlTl"
+  name: "PlayWallet"
+  require_memo: true
+  image: "https://playwallet.bot/logo512_512.png"
+- address: "UQBO1jUl3DektX9nTtcs1AW3ABLw_hZauBoS1GiZNS3mkAfk"
+  name: "PlayWallet Refunds"
+  image: "https://playwallet.bot/logo512_512.png"
+  

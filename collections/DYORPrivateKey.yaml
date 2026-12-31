@@ -1,0 +1,8 @@
+name: "DYOR Private Key"
+description: "An access key to DYOR.io, TON analytics. Every key grants the same perks. Check a key and its terms at dyor.io/nft. DYOR never asks for your seed phrase."
+image: "https://keys.dyor.io/nft/keys/media/collection-cover.85ef48f19e4c06d7.png"
+address: "0:95dbdb31eda4844d48c1fa89441c2340f04ad045eb4fc4b6a81c3d5b9aadcc4c"
+websites:
+  - "https://dyor.io/nft"
+social:
+  - "https://t.me/dyorninja"

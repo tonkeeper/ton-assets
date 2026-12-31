@@ -52,6 +52,18 @@
   "name": "StickerBox Crouching Tiger"
  },
  {
+  "address": "0:95dbdb31eda4844d48c1fa89441c2340f04ad045eb4fc4b6a81c3d5b9aadcc4c",
+  "description": "An access key to DYOR.io, TON analytics. Every key grants the same perks. Check a key and its terms at dyor.io/nft. DYOR never asks for your seed phrase.",
+  "image": "https://keys.dyor.io/nft/keys/media/collection-cover.85ef48f19e4c06d7.png",
+  "name": "DYOR Private Key",
+  "social": [
+   "https://t.me/dyorninja"
+  ],
+  "websites": [
+   "https://dyor.io/nft"
+  ]
+ },
+ {
   "address": "0:0e56583d0f14c409b2037f7e2ee786f23c99f02031506b7f4a984be79c62cd37",
   "description": "Degen is a collection dedicated to chemical elements and celestial bodies, as they affect and generate the physical world without using a single force,just as degenerate assets affect the digital financial world.",
   "name": "Degen",
@@ -193,7 +205,7 @@
    "https://t.me/time_meme_chat"
   ],
   "websites": [
-   "https://memetimeton.fun/"
+   "https://stellarium.fun/"
   ]
  },
  {
@@ -225,6 +237,38 @@
    "https://t.me/Victors_Company",
    "https://t.me/VictorsCompanyChat",
    "https://t.me/VictorsCompanyBot/app"
+  ],
+  "websites": [
+   "https://victors.company"
+  ]
+ },
+ {
+  "address": "0:5e8b15f899bb610e30a3783d4e599050d807d0c046ee787f70bb5b62c2d2ed67",
+  "description": "Soulbound compensation vouchers of Victor's Company for wallets that lost their own money in the VIC crash of 29 October 2026. Each listed wallet claims one voucher; its amount ($1 lost = 1,000 VIC) is fixed by the collection contract and stored in the voucher itself. Vouchers cannot be transferred.",
+  "image": "https://victors.company/assets/voucher/loss-collection.png",
+  "name": "Victor's Company \u00b7 Loss Voucher",
+  "social": [
+   "https://t.me/victors_company",
+   "https://t.me/VictorsCompanyChat",
+   "https://x.com/VictorsCompany",
+   "https://youtube.com/@victorscompany",
+   "https://t.me/Victors_Company_bot/app"
+  ],
+  "websites": [
+   "https://victors.company"
+  ]
+ },
+ {
+  "address": "0:998843f9463c665e5473703a7348e34624818895ed3ac50454b9037794320287",
+  "description": "Soulbound passes of Victor's Company, the Telegram mining game on TON. Each Mine Pass is minted once, for one miner, and can never be sold or transferred: it proves that its wallet belongs to the miner who holds it. It opens claiming, withdrawals and the Arcade.",
+  "image": "https://server.victors.company/api/public/pass/collection.png",
+  "name": "Victor's Company \u00b7 Mine Pass",
+  "social": [
+   "https://t.me/victors_company",
+   "https://t.me/VictorsCompanyChat",
+   "https://x.com/VictorsCompany",
+   "https://youtube.com/@victorscompany",
+   "https://t.me/Victors_Company_bot/app"
   ],
   "websites": [
    "https://victors.company"

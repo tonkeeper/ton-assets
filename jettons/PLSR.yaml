@@ -1,0 +1,11 @@
+name: "PULSAR"
+symbol: "PLSR"
+address: "EQCj1cQKOFUiJXk2NRPiDKkpQbGLSfczyI2DmChtOyNlP7OL"
+description: "PULSAR (PLSR) is the coin of PULSAR, a mining game on Telegram: https://t.me/PulsarMinerBot"
+image: "https://pulsarmining.github.io/mining-app/plsr.png"
+websites:
+  - "https://t.me/PulsarMinerBot"
+social:
+  - "https://t.me/PulsarMinerNews"
+  - "https://t.me/PulsarMinerPayouts"
+  - "https://t.me/PulsarMinerChat"

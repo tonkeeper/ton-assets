@@ -28,9 +28,6 @@
 - address: 0:42102ad1f4c0860fd0d12d331d0786075d7cf5bf78de4013856ce5fd0660689a
   name: 3CATS in a Trench Coat
   symbol: 3CATS
-- address: 0:11a1656e1903656c6275a5635e469000cc8db902fffa35fde4c3a6a410b3cfc5
-  name: 5TON
-  symbol: 5TON
 - address: 0:d3061b39da35c0f52ecfdf1b92bc2a21818a9b92541d2502d0f7c03736577b40
   name: SIXSEVEN
   symbol: '67'
@@ -70,9 +67,6 @@
 - address: 0:cdecb5f1e82e13581e2a3287b56793b5d78acfc3d25aaf6fa83a159746fadce0
   name: ALWIN AirDrop
   symbol: ALWIN
-- address: 0:e19d74208e4ca6c760e06dc2d9aaf2c2972044b05000afe468b64ad785fd4e0f
-  name: Andy
-  symbol: ANDY
 - address: 0:effb2af8d7f099daeae0da07de8157dae383c33e320af45f8c8a510328350886
   name: ANON
   symbol: ANON
@@ -88,15 +82,9 @@
 - address: 0:81771a4409f10f1f6c14c62d5ae9088e9127fee6a0e3516a8b094b8ab43f862c
   name: Art Coin
   symbol: ART
-- address: 0:8577fd6518da7c97a040d7b2142d933eb3feb25980f3d91751c12a9bb77e5e5c
-  name: Agentic Wallets
-  symbol: AW
 - address: 0:a3dad6e0a29a58ab0eedfc22dc8f79d99d184e0c840395c1ef2690fb8e5d23a2
   name: Azure
   symbol: AZURE
-- address: 0:6b13f8073488178981e8031b45305780d3bc4db585a959cedbaa48108784be6d
-  name: Acton
-  symbol: Acton
 - address: 0:160f2c40452977a25d86d5130b3307a9af7bfa4deaf996cde388096178ab2182
   name: AquaUSD
   symbol: AquaUSD
@@ -124,9 +112,6 @@
 - address: 0:f1443f8d5f4c6db2eda2774b6e7d92ddc4136888a9338c042a061eb9671ab620
   name: Baby Notcoin
   symbol: BBNOT
-- address: 0:f9bb6809fddcaa1f422f1016ccc6a47a0cb4a44e81ccfba65db46a1cb22a896e
-  name: black cherry
-  symbol: BCHERRY
 - address: 0:2d62f45d3f29bf54fe372424e169fcd38631b3f0e55b1a7cbfc1359a69e97aef
   name: Boys Club
   symbol: BCLUB
@@ -433,21 +418,12 @@
 - address: 0:c20231f183249c50f4be026ff69c01fb0b95d63387dcd97f5d5725a91601d71b
   name: EggsWisdom
   symbol: EGG
-- address: 0:0efed6292db3eaf863977a061362d15a434b4c9312c1c73605f1c5021865808f
-  name: EGOR ZHGUN
-  symbol: EGOR
 - address: 0:f8a29f023ef28da575718f49f3123b185857d49167d3c2ed4bb498c447aee184
   name: eTON NFT
   symbol: ENFT
-- address: 0:4be7c707fc67c785f768a4f7dc016e7d7499903e2646faaa2478998bdd5e1c8a
-  name: Emoji Stake
-  symbol: ES
 - address: 0:3ad10c34748a5da67916cfbc023de6fcf3b57447fee8ea5ef49096e52cae7784
   name: ex TON
   symbol: EXTON
-- address: 0:92f7803fecf6d24db86b35900687a138af2ad1a645a1337784d6cb3479737651
-  name: Exit
-  symbol: Exit
 - address: 0:eba6fc79fafa071aeef5eda28432c33c864ebb169287e9750f59dba8d2aa99ce
   name: F
   symbol: F
@@ -565,9 +541,6 @@
 - address: 0:44e80f4f7fb0c670e5639f3a11fe41288b4b86812051553e0632c6c4a88a1309
   name: GRAND
   symbol: GRAND
-- address: 0:714b940b57df65eeacc6129133d795a79f2eae088c7a66fde7fc8aed22346036
-  name: Mr Greene
-  symbol: GREENE
 - address: 0:b8ef4f77a17e5785bd31ba4da50abd91852f2b8febee97ad6ee16d941f939198
   name: Grm
   symbol: GRM
@@ -661,12 +634,12 @@
 - address: 0:80e1ad1f8b908290aa307d954049839c6b3f6726185623b0e28d4dafb2887230
   name: JogjaTON
   symbol: JOG
-- address: 0:798ea1e8c59f1a8997739df55be0046bafbb014849d37595e628336ee5338826
-  name: JOOBI
-  symbol: JOOBI
 - address: 0:264f6d90d9a3f22de4cf9a4cdb082d280e83ac2f14e349b4765ef5a5b5be3d16
   name: Steamy Julia
   symbol: JULIA
+- address: -1:bf7e01ea11ccc2b302e99c112822f832aee254be7fd00ede5046379c63cc3796
+  name: Jury Token
+  symbol: JURY
 - address: 0:bc16864c941719859e8fafdb071b21f3905bfdcb60795fdb4deb546fb9c2d1cc
   name: JVault Token
   symbol: JVT
@@ -712,15 +685,15 @@
 - address: 0:38277a3f5d37562f3a99e5c7ca74a333200a38ddaaf0f557cb6c2e31a256884a
   name: Lego Resistance Dog
   symbol: LEDO
-- address: 0:35f6810b89fc5c016bd1e5ae1d20f426238be0f6583b8dc323986862f3ccaecc
-  name: LEOPOLD
-  symbol: LEOPOLD
 - address: 0:39f86edd8c5f3a91096ca6712ee112361cdfb382ef350dc13f6a9d32b80f387d
   name: CAT LESHA
   symbol: LESHA
 - address: 0:8f8eefbd24dd1f2b8053a0ebc0e9a3dd0724790a6cab346a9e321b91cf7e5913
   name: Lets Fuckin Go
   symbol: LFGO
+- address: 0:03fdc24e01d66c6236de4958151218f90cff56cb0d5f3023e19d52d88ad867d3
+  name: LIAR
+  symbol: LIAR
 - address: 0:ff2a93b6fa215e1cf4f8745d2eafd13488016db367f08694762a3c009982a971
   name: "\u0416\u042E"
   symbol: LIFEYT
@@ -757,6 +730,9 @@
 - address: 0:741ce947015e65f7becd4c3df7ce483339a9f82010580af9832e30dff41d485f
   name: Commander
   symbol: MANDER
+- address: 0:26a527b6714e098623dd2fe44af1a8e620568ea4808e170257ce1848652062ba
+  name: Steve Yun's Dog
+  symbol: MANGO
 - address: 0:63130f9239ef325769086c65591abb0fa4b4da6a800e13cec219723671ae1777
   name: Margaritis
   symbol: MARGA
@@ -820,9 +796,6 @@
 - address: 0:ef2d322b96fb09cd51113037f1fbae0afe286df1d7a3aff38563b11af99e661a
   name: Mr. MeMe
   symbol: MMM
-- address: 0:d9cab9fdf7b7dc7250ed5634651bb07d10907fcc3e2b6bbe8964915140b1d468
-  name: Monk
-  symbol: MONK
 - address: 0:7ae10db5f371fd5eab2b47d87ab55f37027465157f3a30959108c425b20414db
   name: Morfey
   symbol: MORFEY
@@ -1111,9 +1084,6 @@
 - address: 0:6e7822dacd1b40ab0cfa20f4a8caeb4bb4335d6b92be00570ea51ee2a5b18c1e
   name: Resistance Trump
   symbol: RETRUMP
-- address: 0:3178234f2e54b7c8b7ad9c5777e09b61c537c69ba0763e40857e5369c3d4a0e4
-  name: REX
-  symbol: REX
 - address: 0:3afe1b0df89dcc98b6a824f31437e83688de1f1bb487b13403969b89ef22640a
   name: Rio Global Invest Club
   symbol: RIC
@@ -1177,9 +1147,6 @@
 - address: 0:db8aa9762abf6d1d37de0d19abe6c3878cd5c5921a66de9930aba36b98e9c88a
   name: Tony Tontana
   symbol: SCAR
-- address: 0:4a0ff8cac3d697f98305e3c2232065d2b6e72b64e1546cbbf13281c266bb3b9f
-  name: Scuffy
-  symbol: SCUFFY
 - address: 0:2dc2608849eb55de771945bd500e21dc6d281fa3e637efeccf2fa36179d18719
   name: SEED
   symbol: SEED
@@ -1303,6 +1270,9 @@
 - address: 0:715de91762ac613a8864307e6aaa9626777f4ed98604925be097618826c1badb
   name: TeleBTC
   symbol: TELEBTC
+- address: 0:2654edbe01d5e180fdcb2bdc04a6a4f3fdff83e383521aca37a8a536ac1681bc
+  name: Telecat
+  symbol: TELECAT
 - address: 0:26f87ef64ba34c68edca10fee31573e7ba9b203b4b3e9a080e296f3d974f7c94
   name: telegram.dog
   symbol: TELEDOG
@@ -1415,9 +1385,6 @@
 - address: 0:4c5ca453220098c6ac81841c77ddbd56750b720a73a28bb28d425fcfc3c67b3b
   name: TON SCAM
   symbol: TONSCAM
-- address: 0:e83c2004242e0d3c190635af4dfbccdf3ac403a410a321ee9b6f394f22822a5d
-  name: TONSKI
-  symbol: TONSKI
 - address: 0:0ea7f189bd775ff8a3b2af3c1757951fd0fcdbb1ce505cb44fc0f73a763d589e
   name: Tony McDuck
   symbol: TONY
@@ -1439,9 +1406,6 @@
 - address: 0:75eaf886eac262deb45aac0ed385e1a3101ce2e69565c0895cdf47ef37799226
   name: TON REX
   symbol: TREX
-- address: 0:9c5cac181820999f3423f6fc3083c63e17777c1fb728c3e330823f294c5aee05
-  name: Tribe
-  symbol: TRIBE
 - address: 0:deeae17163fd6b5a91b02472ef2cd159d09fd89a6b1500c13d5c886a3748b665
   name: Part Time Troll
   symbol: TROLL
@@ -1481,12 +1445,6 @@
 - address: 0:1a01717de3cb8ad63022e11c8ce72c1dfe08088f1f2e64ae162f91995fa1e590
   name: Tiny Verse Matter
   symbol: TYVM
-- address: 0:f4d53c04d69958a582af47058e2f0033cc025a0cac290766d1de77e0fb090927
-  name: Teleclaw
-  symbol: Teleclaw
-- address: 0:55deb55e94c3b9b6cdb9b9b283a2407bcd48ff7aa7074c901b7c8bd961586090
-  name: TGFoundation
-  symbol: Telegram
 - address: 0:16cbd75da90260c2d091f87e10b0f388719b2be793be3ba788e2c663dbc756ce
   name: Ton Doge Coin
   symbol: TonDoge
@@ -1496,12 +1454,9 @@
 - address: 0:8719fb83fa3e34cba2b14e6c820b8ba5b6ecf42b73c4be0467afc532746b60fc
   name: Tonio
   symbol: Tonio
-- address: 0:de595f3fe390f831caec82340fa3afff1662f6f4b6fbbd6e68605aa2842066a7
-  name: Trencher
-  symbol: Trencher
-- address: 0:ad989ac0a8b3b9b7bcc8556f8e465ef1f6ceb6428659e449a9183a47fcb234ee
-  name: Ton Ton Ton Sahur
-  symbol: TripleTon
+- address: 0:26210bbf39fcef2190aab62ef3a9ae21f62c845f910cef2bca9e0275bd4e897b
+  name: Ubaidullah
+  symbol: UBD
 - address: 0:7695bb76b3f8dd516dcea1421befef51a0ad947865e6802ec19cec202ba3ff25
   name: UNICORN
   symbol: UNIC
@@ -1561,9 +1516,6 @@
   symbol: VWS
 - address: 0:dd0a16bf2be67dee52a5e7df4ed060c0b74a72d9952ea27b385ae7fce6daba35
   name: "Du Rove\u2019s Wall"
-  symbol: WALL
-- address: 0:8303360ca7c202b97389c200022e1c0a47dab33e1ad8bd5b3c9af301f762860c
-  name: VTONTAKTE
   symbol: WALL
 - address: 0:0e2856c65af25304c4961dc25481a1fb405eabacede2b549521916d0eba3114c
   name: George WashingTON
@@ -1640,9 +1592,6 @@
 - address: 0:22a54fff31b0e715983011c7630917f00e437f4e28c2b3bb266892109d461f27
   name: ETON BITLAB
   symbol: eTON
-- address: 0:f5d50e913e6782006eb7669e7ad5c070ae981f6b31f2dc8c1e46a17e76f20d53
-  name: giga horse
-  symbol: gigahorse
 - address: 0:1e7efbd8cbc6914c981bb12a6bc1620100a3ddfc04dc4c1528df4458907c25d4
   name: 00 Token
   symbol: j00
@@ -1736,9 +1685,3 @@
 - address: 0:2652d2278ec66d9c946988e3b21e89898879add8b4daaedd358a0324d148e395
   name: "\u0628\u0627\u0641\u0644 \u062F\u0648\u0631\u0648\u0641"
   symbol: "\u0628\u0627\u0641\u0644 \u062F\u0648\u0631\u0648\u0641"
-- address: 0:e597ba8665e0ed04daec57d275107361b4b60e397f53bb2dfc6c2ada3cbda120
-  name: "\u8001\u5B50"
-  symbol: "\u8001\u5B50"
-- address: 0:c10d5cd47e6b52d4c46548f4870c64e5c14a12b93418054ece7fee26315e3707
-  name: "\u9E2D\u9E2D Token"
-  symbol: "\u9E2D\u9E2D"
