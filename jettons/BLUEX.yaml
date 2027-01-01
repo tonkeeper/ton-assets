@@ -1,0 +1,10 @@
+name: BlueCoin
+symbol: BLUEX
+address: EQCUcgi1T0zSOvRIIM4ucj83GI2xqTxrLhaAlwaH8tOw9oTJ
+decimals: 9
+description: BlueCoin (BLUEX) is a community jetton on TON mainnet. Its master reports 100 million tokens issued, minting disabled and no administrator.
+image: "https://raw.githubusercontent.com/hazhanhasani/BULECOIN-GRAM/main/bluecoin-logo.png"
+websites:
+  - "https://hazhanhasani.github.io/BULECOIN-GRAM/"
+  - "https://github.com/hazhanhasani/BULECOIN-GRAM"
+  - "https://app.ston.fi/pools/EQAJTo3VcLriSaMj-HdTzeEX6NJoQCyzG59bdvMW0k9956WX"
