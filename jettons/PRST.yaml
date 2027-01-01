@@ -1,0 +1,10 @@
+name: PROSTO
+description: "Community club token of Sergey Malinkin. Fixed supply of 1,000,000 PRST, mintable=false (admin rights revoked on-chain). Not a payment method, security, or investment."
+image: "https://malinkin.pro/images/prosto-logo-256.png"
+address: EQCyjHzirkd9qycZwOIHYi2GqZ3W5KVVC3BmsK5h62ORgUso
+symbol: PRST
+websites:
+  - "https://malinkin.pro/prosto/"
+social:
+  - "https://t.me/malinkin_prosto_bot"
+  - "https://github.com/sergeymalinkin/ton-prosto-token"
