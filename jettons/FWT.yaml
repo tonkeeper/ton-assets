@@ -1,0 +1,11 @@
+name: Fishing World Token
+symbol: FWT
+description: The official utility token of Fishing World, an online fishing adventure in Telegram.
+address: EQB2dLH90mvOnvetluyNzUx8jdp-NyMVNYXCQgF9AIW47Oi9
+decimals: 9
+websites:
+  - "https://fishing-world.legko.mobi/"
+social:
+  - "https://t.me/fishingworldmobi_bot"
+  - "https://t.me/fishing_world_mobi"
+  image: "https://raw.githubusercontent.com/GraphAizen/ton-assets/main/FWT_logo_256.png"
