@@ -1,0 +1,11 @@
+name: OG Club
+image: "https://ogclub.ogclubapp.workers.dev/ogc-logo.png"
+address: EQCA3OA7RBbBALLCjG0ktzPv9iT2l0z2K5vxIvBjsK04yEK7
+symbol: OGC
+decimals: 9
+websites:
+  - "https://ogclub.ogclubapp.workers.dev/"
+social:
+  - "https://t.me/OGClubapp"
+  - "https://x.com/OGClubApp"
+  - "https://github.com/OGClubApp/og-club"
